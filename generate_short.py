@@ -50,15 +50,20 @@ SR = A.SR
 
 HOST_BADGE_CSS = """
     .host-strip {
-      position: absolute; left: 140px; top: 205px; width: 800px; z-index: 8; pointer-events: none;
+      position: absolute; left: 140px; top: 228px; width: 800px; z-index: 8; pointer-events: none;
       display: flex; justify-content: center;
     }
     .host-pill {
-      display: inline-flex; align-items: center; gap: 12px; padding: 9px 20px; border-radius: 999px;
-      background: rgba(6, 11, 20, 0.84); border: 1px solid rgba(34, 211, 238, 0.45);
-      color: #E2E8F0; font-size: 24px; font-weight: 700; letter-spacing: 0.08em;
+      display: inline-flex; align-items: center; gap: 12px; padding: 7px 18px 7px 9px; border-radius: 999px;
+      background: rgba(6, 11, 20, 0.86); border: 1px solid rgba(34, 211, 238, 0.50);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      color: #E2E8F0; font-size: 23px; font-weight: 700; letter-spacing: 0.08em;
     }
-    .host-dot { width: 10px; height: 10px; border-radius: 50%; background: #22D3EE; display: inline-block; }
+    .host-avatar {
+      width: 38px; height: 38px; border-radius: 50%; object-fit: cover; object-position: 50% 22%;
+      border: 1.5px solid rgba(34, 211, 238, 0.85); flex-shrink: 0;
+    }
+    .host-dot { width: 9px; height: 9px; border-radius: 50%; background: #22D3EE; display: inline-block; }
     .host-bars { display: inline-flex; align-items: flex-end; gap: 4px; height: 18px; }
     .host-bar { width: 4px; border-radius: 2px; background: #22D3EE; height: 8px; }
 """
@@ -101,6 +106,17 @@ ATMO_SCRIPT = """
         ctx.beginPath();
         ctx.arc(px, py, m.r, 0, Math.PI * 2);
         ctx.fill();
+      }
+      // Subtle 35mm sensor film grain specks to reduce static-image stiffness
+      let seed = (Math.floor(t * 24) * 1664525 + 1013904223) >>> 0;
+      for (let g = 0; g < 110; g++) {
+        seed = (seed * 1664525 + 1013904223) >>> 0;
+        const gx = seed % 1080;
+        seed = (seed * 1664525 + 1013904223) >>> 0;
+        const gy = seed % 1920;
+        const ga = (g % 2 === 0) ? 0.032 : 0.022;
+        ctx.fillStyle = (g % 3 === 0) ? `rgba(186, 230, 253, ${ga})` : `rgba(255, 255, 255, ${ga})`;
+        ctx.fillRect(gx, gy, 2, 2);
       }
     }
 """
@@ -367,7 +383,7 @@ def write_composition(proj: str, cfg: dict, total: float, words: list, beats: di
     .vignette {{ position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 50% 42%, rgba(0,0,0,0) 34%, rgba(3,4,8,0.82) 100%); z-index: 6; }}
     .flash-white {{ position: absolute; inset: 0; pointer-events: none; background: rgba(220,235,255,0.72); opacity: 0; z-index: 7; }}
     {HOST_BADGE_CSS}
-    .hook-badge {{ position: absolute; left: 140px; top: 285px; width: 800px; text-align: center; z-index: 8; pointer-events: none; }}
+    .hook-badge {{ position: absolute; left: 140px; top: 298px; width: 800px; text-align: center; z-index: 8; pointer-events: none; }}
     .hook-pill {{ display: inline-block; padding: 10px 24px; border-radius: 999px; background: rgba(185,28,28,0.88); border: 1px solid rgba(252,165,165,0.5); color: #FFF; font-size: 32px; font-weight: 700; }}
   </style>
   <div id="root" data-composition-id="scenes-p1" data-width="1080" data-height="1920">
@@ -384,7 +400,7 @@ def write_composition(proj: str, cfg: dict, total: float, words: list, beats: di
       </div>
     </div>
     <div class="host-strip" data-layout-allow-overlap>
-      <div class="host-pill"><span class="host-dot"></span><span>{cfg.get('host_badge', 'SURAJ • UNSOLVED SCIENCE')}</span><span class="host-bars"><span id="hb-1" class="host-bar"></span><span id="hb-2" class="host-bar"></span><span id="hb-3" class="host-bar"></span><span id="hb-4" class="host-bar"></span></span></div>
+      <div class="host-pill"><img class="host-avatar" src="assets/scenes/{cfg.get('cta_img', 'host_suraj.jpg')}" alt="Host Suraj" /><span class="host-dot"></span><span>{cfg.get('host_badge', 'SURAJ • UNSOLVED SCIENCE')}</span><span class="host-bars"><span id="hb-1" class="host-bar"></span><span id="hb-2" class="host-bar"></span><span id="hb-3" class="host-bar"></span><span id="hb-4" class="host-bar"></span></span></div>
     </div>
     <div id="hook-badge" class="hook-badge clip" data-start="0" data-duration="{round(t_setup - 0.3, 3)}"><span class="hook-pill">{cfg['hook_pill']}</span></div>
     <canvas id="atmo-canvas" width="1080" height="1920" data-layout-allow-overlap></canvas>
@@ -446,11 +462,11 @@ def write_composition(proj: str, cfg: dict, total: float, words: list, beats: di
     #atmo-canvas {{ position: absolute; inset: 0; width: 1080px; height: 1920px; pointer-events: none; z-index: 5; }}
     .vignette {{ position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 50% 42%, rgba(0,0,0,0) 34%, rgba(3,4,8,0.82) 100%); z-index: 6; }}
     .flash-red {{ position: absolute; inset: 0; pointer-events: none; background: rgba(195,12,24,0.68); opacity: 0; z-index: 7; }}
-    .twist-card {{ position: absolute; left: 140px; top: 290px; width: 800px; text-align: center; opacity: 0; z-index: 8; pointer-events: none; }}
+    .twist-card {{ position: absolute; left: 140px; top: 305px; width: 800px; text-align: center; opacity: 0; z-index: 8; pointer-events: none; }}
     .twist-year {{ font-size: 40px; font-weight: 700; letter-spacing: 0.16em; color: #FCA5A5; text-shadow: 0 4px 18px rgba(0,0,0,0.95); }}
     .twist-name {{ margin-top: 10px; font-size: 76px; font-weight: 900; color: #EF4444; text-shadow: 0 6px 28px rgba(0,0,0,0.98); }}
     .cta-card {{
-      position: absolute; left: 140px; top: 285px; width: 800px; text-align: center; opacity: 0; z-index: 8; pointer-events: none;
+      position: absolute; left: 140px; top: 302px; width: 800px; text-align: center; opacity: 0; z-index: 8; pointer-events: none;
       padding: 18px 22px; border-radius: 20px; background: rgba(8,12,22,0.86); border: 1px solid rgba(34,211,238,0.45);
     }}
     {HOST_BADGE_CSS}
@@ -473,7 +489,7 @@ def write_composition(proj: str, cfg: dict, total: float, words: list, beats: di
       </div>
     </div>
     <div class="host-strip" data-layout-allow-overlap>
-      <div class="host-pill"><span class="host-dot"></span><span>{cfg.get('host_badge', 'SURAJ • UNSOLVED SCIENCE')}</span><span class="host-bars"><span id="hb-1" class="host-bar"></span><span id="hb-2" class="host-bar"></span><span id="hb-3" class="host-bar"></span><span id="hb-4" class="host-bar"></span></span></div>
+      <div class="host-pill"><img class="host-avatar" src="assets/scenes/{cfg.get('cta_img', 'host_suraj.jpg')}" alt="Host Suraj" /><span class="host-dot"></span><span>{cfg.get('host_badge', 'SURAJ • UNSOLVED SCIENCE')}</span><span class="host-bars"><span id="hb-1" class="host-bar"></span><span id="hb-2" class="host-bar"></span><span id="hb-3" class="host-bar"></span><span id="hb-4" class="host-bar"></span></span></div>
     </div>
     <div id="p2-twist-card" class="twist-card clip" data-start="{round(tw_end_loc - 2.3, 3)}" data-duration="2.3">
       <div class="twist-year">{cfg['twist_kicker']}</div>

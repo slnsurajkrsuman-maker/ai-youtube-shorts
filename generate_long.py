@@ -356,12 +356,13 @@ def render_segment(proj: str, seg: dict, total_segs: int, danger: set, clue: set
     filters = [
         "format=yuv420p",
         crop,
+        "noise=alls=5:allf=t",
         *(["fade=t=in:st=0:d=0.40"] if b.get("chapter_open") else []),
         *(["fade=t=out:st={:.3f}:d=0.60".format(max(0.2, dur - 0.6))] if idx == total_segs - 1 else []),
-        # Top-left Chapter HUD pill
-        "drawbox=x=44:y=32:w=740:h=52:color=0x060b14@0.82:t=fill",
-        "drawbox=x=44:y=32:w=7:h=52:color=0x22d3ee@0.95:t=fill",
-        f"drawtext=fontfile=assets/fonts/FreeSansBold.ttf:expansion=none:text='{top_left}':x=68:y=46:fontsize=24:fontcolor=0xF1F5F9",
+        # Top-left Chapter HUD pill (beside 52x52 Host Suraj portrait)
+        "drawbox=x=96:y=32:w=688:h=52:color=0x060b14@0.84:t=fill",
+        "drawbox=x=96:y=32:w=6:h=52:color=0x22d3ee@0.95:t=fill",
+        f"drawtext=fontfile=assets/fonts/FreeSansBold.ttf:expansion=none:text='{top_left}':x=114:y=46:fontsize=24:fontcolor=0xF1F5F9",
         # Top-right Metric HUD pill (right-aligned text)
         "drawbox=x=1226:y=32:w=650:h=52:color=0x060b14@0.82:t=fill",
         "drawbox=x=1869:y=32:w=7:h=52:color=0xf59e0b@0.95:t=fill",
@@ -384,21 +385,26 @@ def render_segment(proj: str, seg: dict, total_segs: int, danger: set, clue: set
         ])
 
     filters.append(f"ass={ass_rel}:fontsdir=assets/fonts")
-    vf = ",".join(filters)
+    vf_body = ",".join(filters)
+    host_badge = "assets/host_badge.jpg"
+    has_badge = os.path.exists(os.path.join(proj, host_badge))
 
-    subprocess.run(
-        [
-            "ffmpeg", "-y", "-v", "error",
-            "-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.6f}", "-i", plate_rel,
-            "-vf", vf,
-            "-frames:v", str(n_frames),
-            "-threads", "2", "-c:v", "libx264", "-preset", "fast", "-crf", "20",
-            "-pix_fmt", "yuv420p", "-r", str(FPS),
-            out_seg_rel,
-        ],
-        cwd=proj,
-        check=True,
-    )
+    cmd = [
+        "ffmpeg", "-y", "-v", "error",
+        "-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.6f}", "-i", plate_rel,
+    ]
+    if has_badge:
+        cmd.extend(["-i", host_badge, "-filter_complex", f"[0:v]{vf_body}[base];[base][1:v]overlay=x=44:y=32[outv]", "-map", "[outv]"])
+    else:
+        cmd.extend(["-vf", vf_body])
+
+    cmd.extend([
+        "-frames:v", str(n_frames),
+        "-threads", "2", "-c:v", "libx264", "-preset", "fast", "-crf", "20",
+        "-pix_fmt", "yuv420p", "-r", str(FPS),
+        out_seg_rel,
+    ])
+    subprocess.run(cmd, cwd=proj, check=True)
     return out_seg
 
 
@@ -469,6 +475,17 @@ async def run_pipeline(cfg_path: str, out_dir: str, tts_only: bool = False, rend
     cta.update(w.lower() for w in cfg.get("cta_words", []))
 
     print("2/4 Baking 2240x1260 plates & rendering 1080p documentary segments...")
+    host_src = os.path.join(proj, "assets/scenes", cfg.get("host_img", "host_suraj.jpg"))
+    host_badge_abs = os.path.join(proj, "assets/host_badge.jpg")
+    if os.path.exists(host_src):
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-v", "error", "-i", host_src,
+                "-vf", "scale=52:52:force_original_aspect_ratio=increase,crop=52:52:0:(ih-52)/4,drawbox=x=0:y=0:w=52:h=52:color=0x22d3ee@0.85:t=2",
+                "-frames:v", "1", "-q:v", "2", host_badge_abs,
+            ],
+            check=True,
+        )
     unique_plates = {(seg["cfg"]["img"], seg["cfg"].get("grade", "cyan")) for seg in timeline}
     for img, grade in sorted(unique_plates):
         bake_plate(proj, img, grade)

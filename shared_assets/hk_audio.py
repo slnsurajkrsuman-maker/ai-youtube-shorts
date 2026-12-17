@@ -384,7 +384,7 @@ async def synth_natural_vo(
         f"highpass=f=80,"
         f"equalizer=f=150:t=q:w=1.2:g=3.2,"
         f"equalizer=f=3000:t=q:w=1.3:g=1.8,"
-        f"equalizer=f=6300:t=q:w=2.0:g=-3.4,"
+        f"equalizer=f=6200:t=q:w=2.0:g=-3.8,"
         f"acompressor=threshold=-18dB:ratio=2.4:attack=15:release=115,"
         f"aecho=0.8:0.9:11:0.04,"
         f"volume={gain}"
@@ -442,5 +442,8 @@ async def synth_natural_vo(
             cursor += gap_n / float(SR)
 
     combined = np.concatenate(pieces) if pieces else np.zeros(int(0.5 * SR), np.float32)
+    # Add ultra-quiet studio room air (-52 dBFS) so natural pauses never cut to digital dead silence
+    room_air = fft_filter(noise(len(combined), seed=abs(hash(prefix)) % 10000), 120, 1400, SR) * 0.0025
+    combined = np.clip(combined + room_air, -0.98, 0.98)
     save_wav(out_wav, combined, SR)
     return words, len(combined) / float(SR)

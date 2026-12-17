@@ -1,0 +1,27 @@
+{
+  "channel_id": "UCBtsvnUdmNA2JZHCq5Fhy5Q",
+  "handle": "@unsolvedscience_suraj",
+  "last_checked": "2026-12-18",
+  "daily_shorts_mode": "auto",
+  "baseline_shorts_per_day": 2,
+  "max_shorts_per_day": 3,
+  "boost_rules": {
+    "min_shorts_avg_view_pct": 70.0,
+    "min_engagement_rate_pct": 4.0
+  },
+  "observed_metrics": {
+    "lifetime_views": 358,
+    "estimated_minutes_watched": 65,
+    "avg_view_duration_sec": 16,
+    "overall_avg_view_pct": 60.78,
+    "shorts_feed_avg_view_pct": 69.19,
+    "shorts_feed_views": 154,
+    "yt_search_avg_view_pct": 46.64,
+    "likes": 19,
+    "comments": 4,
+    "shares": 4,
+    "engagement_rate_pct": 7.54,
+    "subscribers": 20
+  },
+  "decision_note": "Shorts feed retention is 69.19% (just shy of 70.0% boost gate). Run 2 high-craft Shorts/day (9 AM & 2 PM IST) until Shorts retention crosses 70%+, then auto-unlock 3rd slot (8 PM IST)."
+}

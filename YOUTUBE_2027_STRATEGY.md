@@ -1,29 +1,31 @@
-# UnsolvedScience_Suraj — Feb 2027 Growth & Content Strategy
+# February 2027 YouTube Policy & Realism Strategy
 
-## 1. Target Audience & Their 4 Core Problems
-- **Channel Niche:** English Dark Science, Everyday Body/Sleep Habits & Unexplained Phenomena (`@unsolvedscience_suraj`, Category `28` Science & Technology).
-- **Target Audience:** Curious 16–35 mobile/nighttime learners looking for quick answers to strange physical symptoms, broken sleep, and mind-bending science mysteries.
-- **4 Problems That Kill Retention (What We Fixed):**
-  1. **1.5-second swipe-aways:** Abstract intros (*"Today we discusspareidolia..."*) fail; viewers stop for **personal daily pain points** (*"Ever woken up tired after 8 hours?"*, *"Ever seen shapes move in a dark bedroom?"*).
-  2. **Robotic TTS fatigue:** Unpaused sentences rush straight over commas and dashes. Using `en-US-AndrewMultilingualNeural` + clause splitting with `110–210ms` natural breath pauses and subtle beat pitch shifts (`-2Hz` to `+1Hz`) fixes flat robotic rhythm.
-  3. **No constant host/character anchor:** Random disconnected visuals trigger YouTube's **"Inauthentic Content"** scrutiny. Keeping **Host Suraj** (constant `AndrewMultilingualNeural` voice + consistent dark-studio HUD/waveform + `HOST: SURAJ` outro sign-off) builds brand trust and avoids repetitive slop flags.
-  4. **Weak generic CTAs:** Begging for likes gets ignored. Specific curiosity-driven binary questions (`Comment YES or NO` / `Comment 1 to 7`) + explicit **Shorts → 9-Minute Long Documentary** funnels drive both engagement and watch hours.
+Applies to `@UnsolvedScience_Suraj` (`UCBtsvnUdmNA2JZHCq5Fhy5Q`) across `.github/workflows/daily_shorts.yml`, `.github/workflows/alternate_long.yml`, `upload_youtube.py`, `generate_short.py`, and `generate_long.py`.
 
 ---
 
-## 2. YouTube Policy Changes (Effective February 1, 2027)
-1. **Dual YPP Qualification:** Either **20M Shorts views in 90 days** OR **8,000 long-form watch hours in 365 days**.
-   - **3 Daily English Shorts** (`9 AM`, `2 PM`, `8 PM IST`, `30–36s`) maximize Shorts reach & subscriber velocity.
-   - **Alternate-Day 8–10 Min English Long Videos** (`6:30 PM IST` Mon/Wed/Fri/Sun, `1920x1080`) compound **8,000 watch hours** & mid-roll monetization.
-2. **Strict "Inauthentic Content" Policy:** Zero static slideshows or unedited AI templates. Every Short & Long video includes continuous sub-pixel motion, telemetry HUDs, chapter banners, word-synced highlights, and human-like vocal pauses.
-3. **Synthetic Content Disclosure:** Uploads default to `Public` (`YT_PRIVACY: public`) and automatically pass `containsSyntheticMedia: true` in `upload_youtube.py` (with YouTube Studio verification available anytime).
+## 1. Synthetic / Altered Media Compliance
+- **API Metadata:** `upload_youtube.py` defaults to `privacyStatus: "public"` and sets `status.containsSyntheticMedia = True` automatically on every Short and Long upload (with clean fallback logging if an API field rejects).
+- **Factual Integrity:** Scripts focus on real peer-reviewed mechanisms (hypnic myoclonus, Caputo strange-face illusion, chronostasis, REM atonia) rather than sensational misinformation or fabricated statistics.
 
 ---
 
-## 3. Repeatable Audience-First Structure
-1. **0–3s Common-Problem Hook** (`rate: +2%`, `pitch: +1Hz`) — Instant personal symptom or myth challenge.
-2. **3–9s Empathy & Baseline** (`rate: +0%`, `pitch: +0Hz`) — Relate directly to the viewer's everyday experience.
-3. **9–21s Visual Science Mechanism** (`rate: -1% to +2%`, `pitch: +0Hz / -1Hz`) — Real biology/physics with live HUD metric.
-4. **21–27s Silence Drop + Core Reveal** (`pause_after: 0.42s`, `rate: -2%`, `pitch: -2Hz`) — Dramatic breath drop + clear truth card.
-5. **27–31s 10-Second Tonight Fix** — Immediate practical takeaway viewers share or save.
-6. **31–36s Constant Host Growth CTA** (`rate: +1%`, `pitch: +1Hz`) — *"I'm Suraj..."* personal sign-off + 1-word poll comment + subscribe/long-episode funnel.
+## 2. Constant Voice + Visual Character Identity (`$0`)
+- **Consistent Voice:** Every upload speaks with `en-US-AndrewMultilingualNeural` (**Host Suraj**), keeping tone calm, conversational, and authority-driven.
+- **Organic Audio Realism (`shared_assets/hk_audio.py`):**
+  - Clause-level micro-rate variation (`+1%`, `0%`, `-1%`, `-2%`) + explicit breath pauses
+  - `6200Hz` (`-3.8dB`) de-essing to soften metallic TTS sibilance
+  - Continuous `-52 dBFS` filtered low-passed studio room tone layered cleanly through pauses so spoken lines sound recorded inside a quiet dark studio
+- **Consistent Character Presence:**
+  - `shared_assets/science_scenes/host_suraj.jpg` (`1080x1920` cyan dark-studio host portrait) is embedded inside:
+    - Shorts (`generate_short.py`): circular avatar inside the top `.host-pill` strip alongside live audio level bars
+    - Long (`generate_long.py`): pre-baked `52x52` `assets/host_badge.jpg` HUD beside the top-left `chapter_tag` pill
+- **Anti-Static Visual Realism:**
+  - Shorts: floating depth motes + 24fps procedural 35mm sensor grain specks (`renderAtmo(t)`)
+  - Long: `1920x1080` Ken Burns motion, multi-palette color grades, corner HUD telemetry, and subtle FFmpeg sensor grain (`noise=alls=5:allf=t`)
+
+---
+
+## 3. Realistic Verification Before Any Scale-Up
+- **No blind spamming:** `performance_gate.py` enforces a retention floor (`70.0%` Shorts Feed avg view % + `4.0%` engagement) before scaling from `2` to `3` daily Shorts.
+- **Private Automation Repo:** All prompts, banks, and upload scripts remain inside `https://github.com/slnsurajkrsuman-maker/ai-youtube-shorts` (`PRIVATE`), while rendered videos publish `public` cleanly to YouTube.

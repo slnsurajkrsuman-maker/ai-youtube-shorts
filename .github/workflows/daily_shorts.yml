@@ -28,20 +28,33 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Check adaptive 2-3 Shorts retention gate
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python performance_gate.py --force
+          else
+            python performance_gate.py
+          fi
+
       - name: Install FFmpeg and Devanagari fonts
+        if: steps.gate.outputs.should_run == 'true'
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-freefont-ttf fonts-noto-core
 
       - name: Install Python dependencies
+        if: steps.gate.outputs.should_run == 'true'
         run: |
           pip install --no-cache-dir edge-tts numpy google-api-python-client google-auth-oauthlib
 
       - name: Ensure Hyperframes browser
+        if: steps.gate.outputs.should_run == 'true'
         run: |
           npx -y hyperframes browser ensure
 
       - name: Generate Short & Upload to YouTube (Public)
+        if: steps.gate.outputs.should_run == 'true'
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -51,6 +64,7 @@ jobs:
           python cloud_run_next.py
 
       - name: Upload rendered Short & metadata as downloadable Artifact
+        if: steps.gate.outputs.should_run == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: youtube-short-${{ github.run_number }}
@@ -60,6 +74,7 @@ jobs:
           retention-days: 14
 
       - name: Commit updated topic state
+        if: steps.gate.outputs.should_run == 'true'
         run: |
           git config user.name "shorts-bot"
           git config user.email "actions@users.noreply.github.com"

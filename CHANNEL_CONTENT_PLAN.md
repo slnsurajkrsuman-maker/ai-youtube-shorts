@@ -1,60 +1,43 @@
-# UnsolvedScience_Suraj (`@unsolvedscience_suraj`) — Content & Automation Plan
+# `@UnsolvedScience_Suraj` Content & Conversion Blueprint
 
-## 1. Channel Audit & Target Audience Fit
-- **Channel Niche:** Dark science, human-body & everyday science myths, cosmic paradoxes, and unexplained phenomena (`categoryId: 28` — Science & Technology).
-- **Language:** English (`en`) — matching your uploaded Short (*"Never clean your ears with buds"*, `47s`, `IItfP8Dde1g`).
-- **Audience & Common Problem:** Curious viewers (16–35) who swipe past boring textbook science and generic fluff—they stop when a video immediately challenges an **everyday habit or assumption** and reveals the real mechanism in clear visuals.
-- **Immediate Fixes from Live Audit:**
-  1. Replace old `AnimationRelates` / `stickman animation` description and tags with **UnsolvedScience** Science & Mystery SEO tags.
-  2. Tighten Shorts from `47s` to **`30–38s`** with word-by-word captions (`16s` avg view duration on `47s` = 34% retention -> target `75–85%+`).
-  3. Set `categoryId: "28"` (Science & Technology) instead of `22`.
+- **Channel:** `UnsolvedScience_Suraj` (`@unsolvedscience_suraj`)
+- **Language:** English | **Category:** `28` (Science & Technology) | **Default Upload Privacy:** `public`
+- **Cloud Repo:** `https://github.com/slnsurajkrsuman-maker/ai-youtube-shorts` (`PRIVATE`)
 
 ---
 
-## 2. Publishing Schedule (IST)
-### Daily: 3 English Shorts (`1080×1920` · `30 fps` · `30–38s`)
-1. **9:00 AM IST — Everyday Science / Body Myth** *(same format as "Never clean your ears with buds")*
-   - *Examples:* *"Why you should never hold a sneeze"*, *"What actually happens if you sleep with wet hair"*, *"Why cold water wakes you up faster than coffee"*
-2. **2:00 PM IST — Dark Science & Brain Glitches**
-   - *Examples:* *"Why your brain invents faces in the dark"*, *"The 7-minute activity burst after death"*, *"Why you hear your name when nobody called"*
-3. **8:00 PM IST — Cosmic Paradox / Unexplained Truth (Funnel to Long Video)**
-   - *Examples:* *"The star that appears older than the universe"*, *"Why time moves slower at your feet than your head"*
+## 1. Audience Problem & High-Retention Video Structure
 
-### Alternate Days (Mon / Wed / Fri / Sun · 6:30 PM IST): 1 Long-Form English Video (`1920×1080` · `8–10 min`)
-- **Target Length:** `8:30 – 9:45` (`~1,250–1,450` spoken words) — qualifies for mid-roll ads and builds **8,000 watch hours** toward Feb 2027 YPP.
-- **Sample Weekly Long-Form Topics:**
-  - *Day 1 (Mon):* **7 Everyday Habits Science Says Are Slowly Harming You** (`9 min`)
-  - *Day 3 (Wed):* **5 Terrifying Glitches Your Brain Plays On You Every Night** (`9 min`)
-  - *Day 5 (Fri):* **The Darkest Paradoxes in Physics Scientists Still Can't Explain** (`9.5 min`)
-  - *Day 7 (Sun):* **Deep-Sea & Space Signals We Were Never Meant to Hear** (`8.5 min`)
+### What Viewers Actually Struggle With
+Viewers don't click abstract textbook lectures — they click everyday mysteries happening inside their own body at midnight: holding a sneeze, seeing faces warp in dark mirrors, sudden falling jolts before sleep, ringing ears, or scrolling away two hours at 1 AM.
 
----
+### Next Short Structure (~40 Seconds, `80–88` Words)
+| Window | Role | Execution in `generate_short.py` + `cloud_topics_bank.json` |
+|---|---|---|
+| `0–3s` | **Pattern-Interrupt Hook** | Immediate personal "you" problem + Hook badge pill + sub-bass/rise hit |
+| `3–14s` | **Physical Cause** | Specific biological/physics metric + camera drift + kinetic captions |
+| `14–24s` | **Escalation** | Contrast grade shift showing what fails inside tissue, nerves, or sensory cortex |
+| `24–31s` | **Twist Card** | Red flash + counter-intuitive scientific truth (why the body misfires) |
+| `31–36s` | **Actionable Fix** | Zero-fluff habit fix viewers can test the same night |
+| `36–40s` | **Specific Reply CTA** | Circular Host Suraj pill + binary/numbered prompt to drive comments beyond baseline (`4`) |
 
-## 3. Repeatable Structure & Growth CTAs
-### Shorts Structure (`30–38s`)
-1. **0–3s Hook:** Challenge an everyday habit or drop a mind-bending question (`"Never do X..."`).
-2. **3–14s Mechanism:** Show visually *what actually happens* inside the body/physics.
-3. **14–27s Escalation / Shocking Truth:** The twist or hidden consequence.
-4. **27–36s Safe Fix + CTA:** One practical takeaway + specific comment prompt + Subscribe/Related Video link (`"Do you still use cotton buds? Comment YES or NO, and watch the full 9-minute breakdown linked below."`).
-
-### Long-Form Structure (`8–10 min`)
-1. **0:00–0:30 Open Loop Hook:** State the mystery + promise the biggest revelation at the end.
-2. **0:30–2:00 Relatable Baseline:** Ground the science in an everyday experience.
-3. **2:00–7:30 3–5 Escalating Chapters:** Pattern interrupt every 15–20s (diagrams, B-roll, zoom callouts, sound risers, chapter cards).
-4. **7:30–9:00 Payoff & Unanswered Question:** Tie back to the 0:00 hook.
-5. **9:00–9:30 End-Screen Bridge CTA:** Point directly to the next related long-form video for binge sessions.
+### Next Long Structure (`5 to 8 Minutes`, Alternate Days)
+- **0:00–0:25 Hook:** Immediate everyday symptom + Host Suraj intro (`ep_long_02_brain_glitches`, `ep_long_03_time_paradoxes`)
+- **0:25–1:05 Mechanism Foundation:** Rapid `10–12s` visual cuts establishing the core brain/physics law
+- **1:05–5:20 Five Tight Chapters:** Each glitch uses ~3 fast cuts (`Problem -> Mechanism -> Concrete Fix`) with `host_badge.jpg` HUD + `chapter_tag` + `stat_pill`
+- **5:20–6:00 Payoff + Binge Loop:** Ask viewers to comment `1–5` (which glitch hits them most) and bridge directly into the alternate episode.
 
 ---
 
-## 4. Feb 2027 YouTube Policy Compliance
-- **Dual YPP Path:** 3 daily Shorts drive rapid subscriber/discovery growth (20M Shorts path), while alternate-day `8–10 min` videos build watch time efficiently (8,000 watch-hour path).
-- **Avoid "Inauthentic Content" Flags:**
-  - Never use static slideshows or mismatched copied descriptions (`AnimationRelates`).
-  - Use dynamic Hyperframes motion, visual diagrams/HUD overlays, varied pacing, and **ideally record your own real English voiceover** for the 8–10 min long videos (keeping free TTS for Shorts or voice-assisted testing).
-- **Synthetic Content Toggle:** Mark **Altered or synthetic content → Yes** in YouTube Studio whenever photorealistic AI scenes are included.
+## 2. CTA Playbook (Fixing Low Comment Volume)
+- Replace vague `"Subscribe for more"` endings with **low-friction opinion triggers**:
+  - Shorts: *"Have you noticed this at night — YES or NEVER?"*, *"Which one surprises you more, 1 or 2?"*
+  - Long Videos: *"Which glitch (1 to 5) hit you this week? Drop the number below."*
+- Pin the exact binary question as the first comment immediately after upload goes public.
 
 ---
 
-## 5. Free Cloud Automation Upgrade Path
-1. **GitHub Actions Schedule:** Update `.github/workflows/daily_shorts.yml` cron to `30 3,8,14 * * *` (9 AM, 2 PM, 8 PM IST) for 3 English Shorts/day, and add `.github/workflows/alternate_long.yml` (`30 12 */2 * *` UTC) for the 8–10 min English video (`1920×1080`).
-2. **Free Engines:** `Kokoro-82M` (`am_adam` / `af_heart` — 100% offline free) or `edge-tts` (`en-US-AndrewMultilingualNeural`), `Hyperframes` + FFmpeg rendering, and free **YouTube Data API v3** (`upload_youtube.py`, always `public` by default with auto `containsSyntheticMedia: true`).
+## 3. Adaptive Posting Plan (`audience_metrics.json`)
+- **Shorts Slot 1 (`9:00 AM IST`) & Slot 2 (`2:00 PM IST`):** Run daily (`2/day` baseline).
+- **Shorts Slot 3 (`8:00 PM IST`):** Managed by `performance_gate.py`. Unlocks `3rd` daily Short automatically once Shorts Feed avg view % clears `70.0%` (`69.19%` observed currently) with `>= 4.0%` engagement.
+- **Long Documentaries (`6:30 PM IST` Sun/Mon/Wed/Fri):** `5–8 min` high-retention cuts.
