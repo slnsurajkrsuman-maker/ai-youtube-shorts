@@ -1,7 +1,7 @@
 # `@UnsolvedScience_Suraj` Content & Conversion Blueprint
 
-- **Channel:** `UnsolvedScience_Suraj` (`@unsolvedscience_suraj`)
-- **Language:** English | **Category:** `28` (Science & Technology) | **Default Upload Privacy:** `public`
+- **Channel:** `UnsolvedScience_Suraj` (`@unsolvedscience_suraj`) | **Target Market:** `United States` (`US` Primary + Tier-1 English)
+- **Language:** US English (`en-US-AndrewMultilingualNeural`, Fahrenheit/MPH/Pounds/Miles) | **Category:** `28` (Science & Technology) | **Default Upload Privacy:** `public`
 - **Cloud Repo:** `https://github.com/slnsurajkrsuman-maker/ai-youtube-shorts` (`PRIVATE`)
 
 ---
@@ -37,7 +37,7 @@ Viewers don't click abstract textbook lectures — they click everyday mysteries
 
 ---
 
-## 3. Adaptive Posting Plan (`audience_metrics.json`)
-- **Shorts Slot 1 (`9:00 AM IST`) & Slot 2 (`2:00 PM IST`):** Run daily (`2/day` baseline).
-- **Shorts Slot 3 (`8:00 PM IST`):** Managed by `performance_gate.py`. Unlocks `3rd` daily Short automatically once Shorts Feed avg view % clears `70.0%` (`69.19%` observed currently) with `>= 4.0%` engagement.
-- **Long Documentaries (`6:30 PM IST` Sun/Mon/Wed/Fri):** `5–8 min` high-retention cuts.
+## 3. Adaptive US Prime-Time Posting Plan (`audience_metrics.json`)
+- **Shorts Slot 1 (`10:00 AM EST` / `7:00 AM PST` / `15:00 UTC`) & Slot 2 (`7:00 PM EST` / `4:00 PM PST` / `00:00 UTC`):** Run daily (`2/day` baseline).
+- **Shorts Slot 3 (`10:30 PM EST` / `7:30 PM PST` / `03:30 UTC`):** Managed by `performance_gate.py`. Unlocks `3rd` daily Short automatically once Shorts Feed avg view % clears `70.0%` (`69.19%` observed currently) with `>= 4.0%` engagement.
+- **Long Documentaries (`5:00 PM EST` / `2:00 PM PST` / `22:00 UTC` Sun/Mon/Wed/Fri):** `5–8 min` high-retention cuts localized in US Fahrenheit/pounds/miles/inches.

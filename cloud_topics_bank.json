@@ -615,7 +615,7 @@
       },
       {
         "name": "panic",
-        "text": "Labs watched atomic clocks drift faster just by lifting one clock thirty centimeters up.",
+        "text": "Labs watched atomic clocks drift faster just by lifting one clock twelve inches higher.",
         "rate": "+2%",
         "pitch": "+0Hz",
         "gain": 1.05,
@@ -2416,8 +2416,8 @@
       "sci_sleep_cortisol.jpg",
       "sci_blue_light_night.jpg"
     ],
-    "twist_kicker": "CORE MUST COOL ~1°C",
-    "twist_main": "SET BEDROOM NEAR 18-19°C",
+    "twist_kicker": "CORE MUST COOL ~2°F",
+    "twist_main": "SET BEDROOM NEAR 65-67°F",
     "cta_kicker": "HOST SURAJ • COMMENT COOL OR WARM",
     "cta_main": "Fix 3 AM Wakeups Tonight",
     "danger_words": [
@@ -2468,7 +2468,7 @@
       },
       {
         "name": "setup",
-        "text": "Human sleep relies critically on dropping your core body temperature roughly one full degree.",
+        "text": "Human sleep relies critically on dropping your core body temperature roughly two degrees Fahrenheit.",
         "rate": "+2%",
         "pitch": "+0Hz",
         "gain": 1.0,
@@ -2492,7 +2492,7 @@
       },
       {
         "name": "twist",
-        "text": "Cooling rooms toward nineteen Celsius or taking warm pre-bed showers accelerates internal cooldown.",
+        "text": "Cooling rooms toward sixty-six degrees Fahrenheit or taking warm pre-bed showers accelerates internal cooldown.",
         "rate": "+0%",
         "pitch": "-2Hz",
         "gain": 0.98,
@@ -3356,7 +3356,7 @@
       },
       {
         "name": "setup",
-        "text": "Dropping head forward adds nearly twenty-seven kilograms of leverage strain onto neck muscles.",
+        "text": "Dropping head forward adds nearly sixty pounds of leverage strain onto neck muscles.",
         "rate": "+2%",
         "pitch": "+0Hz",
         "gain": 1.0,
@@ -3788,7 +3788,7 @@
       "shorts"
     ],
     "yt_title": "Never Drink Water Left Inside a Parked Car — Here's Why 🚗 #shorts #science",
-    "yt_description": "Closed summer cars easily exceed 60°C, accelerating chemical & microplastic shedding into thin PET bottles. Comment STEEL or PLASTIC!\n\n#microplastics #chemistry #healthscience #unsolvedscience #shorts",
+    "yt_description": "Closed summer cars easily exceed 140°F, accelerating chemical & microplastic shedding into thin PET bottles. Comment STEEL or PLASTIC!\n\n#microplastics #chemistry #healthscience #unsolvedscience #shorts",
     "beats": [
       {
         "name": "hook",
@@ -3800,7 +3800,7 @@
       },
       {
         "name": "setup",
-        "text": "Closed parked cabins easily pass sixty degrees Celsius, turning bottles into warm chemical reactors.",
+        "text": "Closed parked cabins easily pass one hundred forty degrees Fahrenheit, turning bottles into warm chemical reactors.",
         "rate": "+2%",
         "pitch": "+0Hz",
         "gain": 1.0,

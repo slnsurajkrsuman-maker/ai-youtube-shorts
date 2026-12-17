@@ -1,7 +1,7 @@
 # `@UnsolvedScience_Suraj` — `$0` Content Manager & Growth Plan
 
-- **Channel:** `@UnsolvedScience_Suraj` (`UCBtsvnUdmNA2JZHCq5Fhy5Q`)
-- **Niche & Language:** Dark Science, Human Body & Neuro-Psychology (`English`)
+- **Channel:** `@UnsolvedScience_Suraj` (`UCBtsvnUdmNA2JZHCq5Fhy5Q`) | **Country:** `US` (`United States`)
+- **Niche & Language:** Dark Science, Human Body & Neuro-Psychology (`English — US Units & Spelling`)
 - **GitHub Automation Repo:** `https://github.com/slnsurajkrsuman-maker/ai-youtube-shorts` (**`PRIVATE` — owner access only**)
 - **YouTube Default Privacy:** **`public`** (`containsSyntheticMedia: True`, Category `28` Science & Technology)
 - **Operating Cost:** **`$0 / month`** (`edge-tts`, Hyperframes, FFmpeg, GitHub Actions, YouTube Data API v3)
@@ -25,14 +25,14 @@
 
 ### A. Adaptive Daily Shorts (`.github/workflows/daily_shorts.yml` + `performance_gate.py`)
 Configured via `audience_metrics.json` (`daily_shorts_mode: "auto"`):
-- **Slot 1 (`03:30 UTC` / `9:00 AM IST`):** Always runs (`SHOULD_RUN=true`)
-- **Slot 2 (`08:30 UTC` / `2:00 PM IST`):** Always runs (`SHOULD_RUN=true`)
-- **Slot 3 (`14:30 UTC` / `8:00 PM IST`):** Performance-gated by `performance_gate.py`:
+- **Slot 1 (`15:00 UTC` / `10:00 AM EST` / `7:00 AM PST` / `8:30 PM IST`):** Always runs (`SHOULD_RUN=true`)
+- **Slot 2 (`00:00 UTC` / `7:00 PM EST` / `4:00 PM PST` / `5:30 AM IST`):** Always runs (`SHOULD_RUN=true`)
+- **Slot 3 (`03:30 UTC` / `10:30 PM EST` / `7:30 PM PST` / `9:00 AM IST`):** Performance-gated by `performance_gate.py`:
   - **Unlock Threshold:** `shorts_feed_avg_view_pct >= 70.0` AND `engagement_rate_pct >= 4.0`
   - **Current Status:** At `69.19%` avg view %, Slot 3 pauses automatically (**2 high-craft Shorts/day**) until `shorts_feed_avg_view_pct` crosses `70.0%`, then unlocks **3 Shorts/day** without changing workflows. (`workflow_dispatch` passes `--force` for manual runs anytime.)
 
 ### B. Alternate-Day Long Documentaries (`.github/workflows/alternate_long.yml`)
-- **Schedule:** `0 13 * * 0,1,3,5` UTC (`6:30 PM IST`, Sun/Mon/Wed/Fri)
+- **Schedule:** `0 22 * * 0,1,3,5` UTC (`5:00 PM EST` / `2:00 PM PST` Sun/Mon/Wed/Fri; `3:30 AM IST`)
 - **Target Runtime:** **5 to 8 minutes** (`~820–950` words, crisp `~10–14s` visual cuts per segment)
 - **Queued Topics (`long_topics_bank.json`):**
   - `ep_long_01_habits` (*7 Everyday Habits*, already published/scheduled as `JPSMLdmqB7k`)
@@ -51,4 +51,4 @@ Configured via `audience_metrics.json` (`daily_shorts_mode: "auto"`):
 ## 4. February 2027 Compliance & Next Structure Checklist
 1. **Default Public + Synthetic Flag:** `upload_youtube.py` sets `privacyStatus: "public"` and `containsSyntheticMedia: True` automatically.
 2. **Next Short Structure (6 Stages, `80–88` words / `~40s`):** Relatable everyday problem hook (0–3s) -> Shocking physical mechanism (3–12s) -> Deepening escalation (12–24s) -> Pattern-interrupt twist card (24–31s) -> 1-line practical safeguard (31–36s) -> Specific reply/number CTA (36–40s).
-3. **One Manual YouTube Studio Cleanup:** Replace legacy `AnimationRelates` channel keywords in **YouTube Studio → Settings → Channel → Basic info** with English dark-science keywords (`unsolved science`, `neuroscience`, `human body facts`, `sleep science`, `psychology`).
+3. **One Manual YouTube Studio Cleanup:** Replace legacy `AnimationRelates` channel keywords in **YouTube Studio → Settings → Channel → Basic info** (Country already `United States`) with US-focused dark-science keywords (`unsolved science`, `neuroscience facts`, `human body facts`, `sleep science`, `psychology facts`, `science explained`, `brain facts`, `weird science`). Set **Upload defaults → Advanced settings → Video language** to **`English (United States)`**.

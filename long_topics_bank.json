@@ -673,7 +673,7 @@
         "stat_pill": "STABILIZE CIRCADIAN INPUTS",
         "rate": "-1%",
         "pause_after": 0.25,
-        "text": "Consistent bedtimes, cooler rooms around eighteen degrees Celsius, and dim warm lighting before sleep smooth out those neural transition windows dramatically so overlapping dream states stop hijacking your awareness. Yet neuroscientists still marvel at how creatively one three-pound organ simulates entire worlds every midnight."
+        "text": "Consistent bedtimes, cooler rooms around sixty-five degrees Fahrenheit, and dim warm lighting before sleep smooth out those neural transition windows dramatically so overlapping dream states stop hijacking your awareness. Yet neuroscientists still marvel at how creatively one three-pound organ simulates entire worlds every midnight."
       },
       {
         "img": "sci_spine_posture.jpg",
@@ -1070,13 +1070,13 @@
         "img": "sci_sneeze_pressure.jpg",
         "grade": "crimson",
         "chapter_tag": "DEFENSE 01 | HIGH-VELOCITY BLAST",
-        "stat_pill": "160 KM/H AIRWAY CLEARANCE",
+        "stat_pill": "100 MPH AIRWAY CLEARANCE",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "Defense one clears lethal invaders at jet speed. When nasal sensors spot dust or viral droplets, lung pressure compresses tightly before blasting clear up to one hundred sixty kilometers per hour.",
+        "text": "Defense one clears lethal invaders at jet speed. When nasal sensors spot dust or viral droplets, lung pressure compresses tightly before blasting clear up to one hundred miles per hour.",
         "chapter_open": true,
         "chapter_kicker": "DEFENSE 01 / 06",
-        "chapter_headline": "The 160 KM/H Sneeze Cannon"
+        "chapter_headline": "The 100 MPH Sneeze Cannon"
       },
       {
         "img": "sci_brain_neural.jpg",
@@ -1181,7 +1181,7 @@
         "stat_pill": "HYDRATION PREVENTS HEAT CRAMP",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "Every single Celsius degree above normal basal temperature burns nearly ten percent more metabolic energy—which explains why steady water and rest outpace forced exertion during fevers."
+        "text": "Every two degrees Fahrenheit above normal body temperature burns nearly ten percent more metabolic energy—which explains why steady water and rest outpace forced exertion during fevers."
       },
       {
         "img": "sci_sleep_cortisol.jpg",
@@ -1445,7 +1445,7 @@
         "stat_pill": "DARK MODE STILL TOO BRIGHT",
         "rate": "-2%",
         "pause_after": 0.22,
-        "text": "That artificial noon signal slashes natural sleep melatonin up to fifty percent. Even dark mode emits glare when screens sit centimeters from dilated midnight pupils."
+        "text": "That artificial noon signal slashes natural sleep melatonin up to fifty percent. Even dark mode emits glare when screens sit inches from dilated midnight pupils."
       },
       {
         "img": "sci_blue_light_night.jpg",
@@ -1478,10 +1478,10 @@
         "img": "sci_sleep_cortisol.jpg",
         "grade": "amber",
         "chapter_tag": "TRAP 02 | THERMAL OVERHEAT",
-        "stat_pill": "BRAIN REQUIRES -1°C DROP",
+        "stat_pill": "BRAIN REQUIRES -2°F DROP",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "Trap two breaks sleep quietly around three AM. Your brain cannot enter dense slow-wave rest until core body temperature falls nearly one degree Celsius.",
+        "text": "Trap two breaks sleep quietly around three AM. Your brain cannot enter dense slow-wave rest until core body temperature falls nearly two degrees Fahrenheit.",
         "chapter_open": true,
         "chapter_kicker": "TRAP 02 / 05",
         "chapter_headline": "Sleeping Inside Too-Warm Rooms"
@@ -1490,10 +1490,10 @@
         "img": "sci_microplastics_water.jpg",
         "grade": "cyan",
         "chapter_tag": "TRAP 02 | WARM SHOWER PARADOX",
-        "stat_pill": "COOL ROOM ~18-19°C",
+        "stat_pill": "COOL ROOM ~65-67°F",
         "rate": "-1%",
         "pause_after": 0.4,
-        "text": "Taking a warm shower ninety minutes earlier pulls blood outward to hands and feet, dumping core heat quickly inside a cool nineteen-Celsius bedroom."
+        "text": "Taking a warm shower ninety minutes earlier pulls blood outward to hands and feet, dumping core heat quickly inside a cool sixty-six-degree Fahrenheit bedroom."
       },
       {
         "img": "sci_sleep_cortisol.jpg",
@@ -2111,7 +2111,7 @@
         "stat_pill": "NON-RESONANT BROAD TWIST",
         "rate": "-1%",
         "pause_after": 0.22,
-        "text": "Contrary to viral myths, microwaves don't vibrate a special single resonant water peak—2.45 gigahertz sits purely chosen to penetrate thick soup centimeters deeply."
+        "text": "Contrary to viral myths, microwaves don't vibrate a special single resonant water peak—2.45 gigahertz sits purely chosen to penetrate thick soup inches deep."
       },
       {
         "img": "sci_cochlea_sound.jpg",
@@ -2132,7 +2132,7 @@
         "stat_pill": "12CM WAVELENGTH BLOCKED",
         "rate": "-2%",
         "pause_after": 0.22,
-        "text": "Notice tiny black window dots inside microwave doors: twelve-centimeter cooking wavelengths are far too large to squeeze cleanly through two-millimeter conductive metal holes."
+        "text": "Notice tiny black window dots inside microwave doors: five-inch cooking wavelengths are far too large to squeeze cleanly through two-millimeter metal screen holes."
       },
       {
         "img": "sci_brain_neural.jpg",
@@ -2322,10 +2322,10 @@
         "img": "sci_brain_neural.jpg",
         "grade": "amber",
         "chapter_tag": "LAW 05 | +38 MICROSECONDS/DAY",
-        "stat_pill": "UNCORRECTED = 10 KM ERROR",
+        "stat_pill": "UNCORRECTED = 6-MILE ERROR",
         "rate": "-1%",
         "pause_after": 0.4,
-        "text": "Special and general relativity shift satellite atomic clocks thirty-eight microseconds faster daily—without Einstein offsets, map pins would drift ten kilometers wrong every afternoon."
+        "text": "Special and general relativity shift satellite atomic clocks thirty-eight microseconds faster daily—without Einstein offsets, map pins would drift six miles off course every afternoon."
       },
       {
         "img": "sci_microplastics_water.jpg",
@@ -2334,7 +2334,7 @@
         "stat_pill": "PRESSURE DETERMINES BOIL",
         "rate": "-1%",
         "pause_after": 0.22,
-        "text": "Even locking pressure cookers raises internal vapor pressure so water boils hotter near one hundred twenty Celsius, softening dense beans in half the duration."
+        "text": "Even locking pressure cookers raises internal vapor pressure so water boils hotter near two hundred fifty degrees Fahrenheit, softening dense beans in half the duration."
       },
       {
         "img": "sci_blue_light_night.jpg",
@@ -2358,10 +2358,10 @@
         "img": "sci_brain_neural.jpg",
         "grade": "amber",
         "chapter_tag": "LAW 05 | SPEED OF LIGHT PINPOINT",
-        "stat_pill": "300,000 KM/S PRECISION",
+        "stat_pill": "186,000 MI/S PRECISION",
         "rate": "-1%",
         "pause_after": 0.22,
-        "text": "Because radio signals sprint thirty centimeters every nanosecond, tiny relativistic clock drift guarantees Einstein math guides your taxi map seamlessly."
+        "text": "Because radio signals sprint roughly one foot every nanosecond, tiny relativistic clock drift guarantees Einstein math guides your taxi map seamlessly."
       },
       {
         "img": "sci_cosmic_paradox.jpg",
@@ -2370,7 +2370,7 @@
         "stat_pill": "-7US SPECIAL, +45US GENERAL",
         "rate": "-2%",
         "pause_after": 0.22,
-        "text": "Moving at fourteen thousand kilometers per hour slows satellite clocks seven microseconds daily—yet weaker orbital gravity speeds those same clocks forty-five microseconds faster."
+        "text": "Moving at nearly nine thousand miles per hour slows satellite clocks seven microseconds daily—yet weaker orbital gravity speeds those same clocks forty-five microseconds faster."
       },
       {
         "img": "sci_cosmic_paradox.jpg",
@@ -3336,7 +3336,7 @@
         "stat_pill": "SHADOWS SHIFT CONTRAST",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "Checkerboard shadow illusions prove identical RGB grey tiles appear bright snow white inside painted shadow simply because brains compensate ambient lighting cues."
+        "text": "Checkerboard shadow illusions prove identical RGB gray tiles appear bright snow white inside painted shadow simply because brains compensate ambient lighting cues."
       },
       {
         "img": "sci_brain_neural.jpg",

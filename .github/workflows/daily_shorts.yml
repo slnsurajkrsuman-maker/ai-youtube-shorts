@@ -2,8 +2,13 @@ name: Daily YouTube Shorts Cloud Automation
 
 on:
   schedule:
-    # 03:30 UTC = 09:00 AM IST | 08:30 UTC = 02:00 PM IST | 14:30 UTC = 08:00 PM IST (3 daily English Science Shorts)
-    - cron: '30 3,8,14 * * *'
+    # US Prime-Time Schedule (EST/PST) for @UnsolvedScience_Suraj
+    # Slot 1: 15:00 UTC = 10:00 AM EST / 7:00 AM PST (8:30 PM IST)
+    - cron: '0 15 * * *'
+    # Slot 2: 00:00 UTC = 7:00 PM EST / 4:00 PM PST (5:30 AM IST)
+    - cron: '0 0 * * *'
+    # Slot 3 (Adaptive Gate >=70%): 03:30 UTC = 10:30 PM EST / 7:30 PM PST (9:00 AM IST)
+    - cron: '30 3 * * *'
   workflow_dispatch:
 
 permissions:
