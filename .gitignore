@@ -1,0 +1,17 @@
+.env
+.agents/
+client_secret.json
+*.mp4
+*.wav
+*.mp3
+ready-to-upload/
+sample-project/
+horror-reel-work/
+realistic-horror-project/
+realistic-v2-project/
+episode2-project/
+episode3-project/
+v3-master-project/
+ep*_config.json
+build_episode.py
+__pycache__/

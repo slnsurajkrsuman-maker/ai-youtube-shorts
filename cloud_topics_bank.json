@@ -1,0 +1,71 @@
+[
+  {
+    "id": "ep_mirror_2am",
+    "seed": 101,
+    "hook_pill": "2:00 AM — शीशे का नियम",
+    "p1_imgs": ["aarav_anchor.jpg", "scene3_door_clock.jpg", "aarav_window.jpg"],
+    "p2_imgs": ["aarav_phone.jpg", "aarav_shadow.jpg"],
+    "twist_kicker": "शीशे में कोई और था",
+    "twist_main": "पलट मत जाना",
+    "cta_kicker": "कमेंट में '2:00' लिखें",
+    "cta_main": "Subscribe करें अगली सच्ची कहानी के लिए",
+    "danger_words": ["शीशा", "गलती", "देरी", "मुस्कुरा", "ख़तरा", "अंदर"],
+    "clue_words": ["रात", "दो", "बजे", "कमरे", "phone", "नियम"],
+    "yt_title": "रात 2 बजे शीशे में यह दिखे तो तुरंत कमरे से बाहर आ जाना 😱 #shorts #horror #hindistories",
+    "yt_description": "क्या आपने कभी रात 2 बजे के बाद शीशे में कोई अजीब हरकत महसूस की है?\n\nकमेंट में '2:00' लिखें और रोज़ ऐसी ही असली कहानियों के लिए Subscribe करें।\n\n#hindishorts #desihorror #horrorstories #scarystories #youtubeshorts",
+    "beats": [
+      {"name": "hook", "text": "रात के दो बजे, अगर बाथरूम के शीशे में परछाईं देर से हिले, तो तुरंत बाहर निकल जाना।", "rate": "+0%", "gain": 1.05, "pause_after": 0.30},
+      {"name": "setup", "text": "हमारे पुराने घर में नियम था, आधी रात के बाद, कोई बड़ा शीशा ढककर सोते थे।", "rate": "-3%", "gain": 1.0, "pause_after": 0.32},
+      {"name": "escalate", "text": "कल रात दो बजकर पंद्रह पर, मैंने फोन की light में चेहरा देखा, और परछाईं एक पल बाद हिली।", "rate": "-5%", "gain": 0.88, "pause_after": 0.34},
+      {"name": "panic", "text": "तभी मम्मी का message आया, बेटा, तेरे कमरे का शीशा अभी खुला है क्या?", "rate": "+2%", "gain": 1.05, "pause_after": 0.58},
+      {"name": "twist", "text": "मैं डरकर पीछे हटा, पर शीशे के अंदर वाली परछाईं, वहीं खड़ी मुझे घूरती रही।", "rate": "-5%", "gain": 0.96, "pause_after": 0.42},
+      {"name": "cta", "text": "क्या आपके घर में भी रात को शीशा ढका जाता है? कमेंट में बताएं, और सब्सक्राइब करें।", "rate": "+1%", "gain": 1.04, "pause_after": 0.25}
+    ]
+  },
+  {
+    "id": "ep_missed_call",
+    "seed": 102,
+    "hook_pill": "2:15 AM — अनजान Missed Call",
+    "p1_imgs": ["aarav_phone.jpg", "aarav_anchor.jpg", "aarav_window.jpg"],
+    "p2_imgs": ["aarav_tijori.jpg", "aarav_shadow.jpg"],
+    "twist_kicker": "नंबर मेरे ही घर का था",
+    "twist_main": "वो यहीं है",
+    "cta_kicker": "कमेंट में 'हाँ' या 'ना' लिखें",
+    "cta_main": "Subscribe करें नई डरावनी कहानी के लिए",
+    "danger_words": ["कॉल", "बंद", "साँस", "अँधेरा", "गलती", "यहीं"],
+    "clue_words": ["रात", "दो", "पंद्रह", "phone", "नंबर", "दरवाज़ा"],
+    "yt_title": "रात 2:15 पर अपने ही घर से आए Missed Call का सच 😱 #shorts #horror #hindistories",
+    "yt_description": "अगर आधी रात को आपके अपने नंबर या घर से कॉल आए, तो क्या आप उठाएंगे?\n\nकमेंट में 'हाँ' या 'ना' लिखें और Subscribe करें।\n\n#hindishorts #desihorror #scarystories #horrorstories #youtubeshorts",
+    "beats": [
+      {"name": "hook", "text": "रात दो बजे, अगर किसी अनजान नंबर से लगातार तीन missed call आएं, तो call back मत करना।", "rate": "+0%", "gain": 1.05, "pause_after": 0.30},
+      {"name": "setup", "text": "कल दो बजकर पंद्रह पर, मेरा phone बजा, और दूसरी तरफ़ से सिर्फ़ तेज़ साँसों की आवाज़ थी।", "rate": "-3%", "gain": 1.0, "pause_after": 0.32},
+      {"name": "escalate", "text": "मैंने झिझकते हुए हेलो बोला, और वही आवाज़, मेरे कमरे की खिड़की के बाहर से गूँजी।", "rate": "-5%", "gain": 0.88, "pause_after": 0.34},
+      {"name": "panic", "text": "जब मैंने नंबर चेक किया, तो मेरी आँखें फटी रह गईं, वो कॉल मेरे ही घर के landline से था।", "rate": "+2%", "gain": 1.05, "pause_after": 0.58},
+      {"name": "twist", "text": "जबकि घर के नीचे वाला हॉल, बाहर से ताला लगाकर, आज पूरा खाली पड़ा था।", "rate": "-5%", "gain": 0.96, "pause_after": 0.42},
+      {"name": "cta", "text": "क्या आपको भी कभी रात में अजीब कॉल आया है? कमेंट में बताएं, और सब्सक्राइब करें।", "rate": "+1%", "gain": 1.04, "pause_after": 0.25}
+    ]
+  },
+  {
+    "id": "ep_footsteps_roof",
+    "seed": 103,
+    "hook_pill": "छत पर पायल की आवाज़",
+    "p1_imgs": ["aarav_anchor.jpg", "aarav_tijori.jpg", "scene3_door_clock.jpg"],
+    "p2_imgs": ["aarav_window.jpg", "aarav_shadow.jpg"],
+    "twist_kicker": "ऊपर कोई नहीं रहता",
+    "twist_main": "सीढ़ियाँ खाली थीं",
+    "cta_kicker": "कमेंट में शहर का नाम लिखें",
+    "cta_main": "Subscribe करें हर रात नई कहानी के लिए",
+    "danger_words": ["पायल", "कदम", "ताला", "अकेले", "साया", "ख़तरा"],
+    "clue_words": ["छत", "रात", "दो", "ताला", "कमरे", "ऊपर"],
+    "yt_title": "जब बंद छत पर रात 2 बजे पायल की आवाज़ आई 😱 #shorts #desihorror #hindistories",
+    "yt_description": "पुराने घरों की छत पर रात में जाने से पहले यह कहानी ज़रूर सुनना।\n\nकमेंट में अपने शहर का नाम लिखें और Subscribe करें।\n\n#hindishorts #desihorror #horrorstories #scarystories #youtubeshorts",
+    "beats": [
+      {"name": "hook", "text": "रात दो बजे, अगर बंद छत के ऊपर से चलने की आवाज़ आए, तो ऊपर देखने कभी मत जाना।", "rate": "+0%", "gain": 1.05, "pause_after": 0.30},
+      {"name": "setup", "text": "हमारा घर दो मंज़िला था, और छत के दरवाज़े पर, सालों से बड़ा ताला लगा रहता था।", "rate": "-3%", "gain": 1.0, "pause_after": 0.32},
+      {"name": "escalate", "text": "पर कल रात, मेरे कमरे की छत पर, किसी के नंगे पैरों और पायल की आवाज़ तेज़ हो गई।", "rate": "-5%", "gain": 0.88, "pause_after": 0.34},
+      {"name": "panic", "text": "मैं torch लेकर सीढ़ियों तक गया, पर ताला अंदर से नहीं, बाहर से पहले ही टूटा पड़ा था।", "rate": "+2%", "gain": 1.05, "pause_after": 0.58},
+      {"name": "twist", "text": "जैसे ही मैंने ऊपर कदम रखा, पायल की आवाज़ छत पर नहीं, मेरे ठीक नीचे कमरे से आई।", "rate": "-5%", "gain": 0.96, "pause_after": 0.42},
+      {"name": "cta", "text": "अगर आप ऐसी जगह पर होते तो क्या करते? कमेंट में लिखें, और सब्सक्राइब करें।", "rate": "+1%", "gain": 1.04, "pause_after": 0.25}
+    ]
+  }
+]

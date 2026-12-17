@@ -1,0 +1,68 @@
+name: Daily YouTube Shorts Cloud Automation
+
+on:
+  schedule:
+    # 03:30 UTC = 09:00 AM IST | 11:30 UTC = 05:00 PM IST
+    - cron: '30 3,11 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-and-upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install FFmpeg and Devanagari fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-freefont-ttf fonts-noto-core
+
+      - name: Install Python dependencies
+        run: |
+          pip install --no-cache-dir edge-tts numpy google-api-python-client google-auth-oauthlib
+
+      - name: Ensure Hyperframes browser
+        run: |
+          npx -y hyperframes browser ensure
+
+      - name: Generate Short & Upload to YouTube (Private)
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: private
+        run: |
+          python cloud_run_next.py
+
+      - name: Upload rendered Short & metadata as downloadable Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: youtube-short-${{ github.run_number }}
+          path: |
+            ready-to-upload/**/short.mp4
+            ready-to-upload/**/youtube_upload_pack.md
+          retention-days: 14
+
+      - name: Commit updated topic state
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add cloud_topics_state.json
+          git commit -m "chore: update generated short topic state" || echo "No state change"
+          git push || echo "Skip push if no changes"
