@@ -1,8 +1,8 @@
-name: Auto-Clean Published Storage (2-3h Retention)
+name: Auto-Clean Published Storage (3h Retention)
 
 on:
   schedule:
-    # Runs every 2 hours at :15 past to prune published CI video artifacts >= 2.5h old (YouTube stays untouched)
+    # Runs every 2 hours at :15 past to prune published CI video artifacts >= 3.0h old (YouTube stays untouched)
     - cron: '15 */2 * * *'
   workflow_dispatch:
 
@@ -24,11 +24,11 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Prune published CI video artifacts older than 2.5 hours
+      - name: Prune published CI video artifacts older than 3 hours
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python cleanup_published_storage.py --mode cloud --max-age-hours 2.5
+          python cleanup_published_storage.py --mode cloud --max-age-hours 3.0
 
       - name: Raise alarm if storage cleanup crashed
         if: failure()

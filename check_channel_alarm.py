@@ -347,7 +347,7 @@ def main():
     if args.mode == "local-alarm" and not args.no_cleanup:
         try:
             import cleanup_published_storage as CPS
-            cleanup_res = CPS.cleanup_local(max_age_hours=2.5, dry_run=False)
+            cleanup_res = CPS.cleanup_local(max_age_hours=3.0, dry_run=False)
         except Exception as exc:
             cleanup_res = {"error": str(exc)}
 
@@ -365,7 +365,7 @@ def main():
                 with open(reg_p, encoding="utf-8") as rf:
                     reg_count = len(json.load(rf).get("records", []))
             md += (
-                f"\n## PC + Chat Storage Cleanup (>= 2.5h, YouTube Touched: NEVER)\n"
+                f"\n## PC + Chat Storage Cleanup (>= 3.0h after upload, YouTube Touched: NEVER)\n"
                 f"- Deleted `{len(cleanup_res.get('deleted', []))}` verified/aged folders ({deleted_names}) -> reclaimed **`{cleanup_res.get('reclaimed_mb', 0.0)} MB`** (`PC: {pc_mb} MB`, `Chat: {chat_mb} MB`).\n"
                 f"- Duplicate-prevention ledger preserved safely (`published_registry.json`: `{reg_count}` verified records).\n"
             )

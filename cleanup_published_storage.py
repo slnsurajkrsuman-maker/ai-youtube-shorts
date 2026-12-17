@@ -93,7 +93,7 @@ def _is_eligible_pc_folder(folder_name: str, folder_path: str, done_ids: set[str
     return False, "awaiting_publish_verification"
 
 
-def cleanup_pc(max_age_hours: float = 2.5, dry_run: bool = False) -> dict:
+def cleanup_pc(max_age_hours: float = 3.0, dry_run: bool = False) -> dict:
     """Clean verified published & aged test folders under PC workspace render directories."""
     now = datetime.datetime.now(datetime.timezone.utc)
     done_ids, verified_ids = _load_verified_ids()
@@ -125,7 +125,7 @@ def cleanup_pc(max_age_hours: float = 2.5, dry_run: bool = False) -> dict:
     return {"mode": "pc", "dry_run": dry_run, "deleted": deleted, "skipped": skipped, "reclaimed_mb": round(reclaimed_bytes / 1048576, 2)}
 
 
-def cleanup_chat_storage(max_age_hours: float = 2.5, dry_run: bool = False) -> dict:
+def cleanup_chat_storage(max_age_hours: float = 3.0, dry_run: bool = False) -> dict:
     """Clean heavy rendered video/audio directories inside Antigravity chat brain/*/scratch/ after >= max_age_hours.
 
     Strictly preserves logs (.system_generated/logs/), user uploads (.user_uploaded/), JSON configs, and screenshots unless inside aged render dirs.
@@ -194,7 +194,7 @@ def _gh_api(url: str, token: str | None, method: str = "GET") -> dict:
     return json.loads(raw) if raw.strip() else {}
 
 
-def cleanup_cloud_artifacts(repo: str, token: str | None, max_age_hours: float = 2.5, dry_run: bool = False) -> dict:
+def cleanup_cloud_artifacts(repo: str, token: str | None, max_age_hours: float = 3.0, dry_run: bool = False) -> dict:
     """Delete GitHub Actions video artifacts >= max_age_hours after verifying run succeeded & duplicate state is preserved."""
     now = datetime.datetime.now(datetime.timezone.utc)
     deleted, skipped, errors = [], [], []
@@ -243,7 +243,7 @@ def cleanup_cloud_artifacts(repo: str, token: str | None, max_age_hours: float =
     return {"mode": "cloud", "dry_run": dry_run, "deleted": deleted, "skipped": skipped, "reclaimed_mb": round(reclaimed_bytes / 1048576, 2), "errors": errors}
 
 
-def cleanup_local(max_age_hours: float = 2.5, dry_run: bool = False) -> dict:
+def cleanup_local(max_age_hours: float = 3.0, dry_run: bool = False) -> dict:
     """Clean both PC workspace render directories and Antigravity chat scratch render media."""
     pc_res = cleanup_pc(max_age_hours=max_age_hours, dry_run=dry_run)
     chat_res = cleanup_chat_storage(max_age_hours=max_age_hours, dry_run=dry_run)
@@ -259,7 +259,7 @@ def cleanup_local(max_age_hours: float = 2.5, dry_run: bool = False) -> dict:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=["pc", "chat", "local", "cloud", "all"], default="local")
-    ap.add_argument("--max-age-hours", type=float, default=2.5, help="Delete verified rendered files older than N hours (2-3h default: 2.5).")
+    ap.add_argument("--max-age-hours", type=float, default=3.0, help="Delete verified rendered files older than N hours after upload (default: 3.0).")
     ap.add_argument("--repo", default=DEFAULT_REPO)
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
