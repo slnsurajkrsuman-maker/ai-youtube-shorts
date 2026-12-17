@@ -359,10 +359,10 @@ def render_segment(proj: str, seg: dict, total_segs: int, danger: set, clue: set
         "noise=alls=5:allf=t",
         *(["fade=t=in:st=0:d=0.40"] if b.get("chapter_open") else []),
         *(["fade=t=out:st={:.3f}:d=0.60".format(max(0.2, dur - 0.6))] if idx == total_segs - 1 else []),
-        # Top-left Chapter HUD pill (beside 52x52 Host Suraj portrait)
-        "drawbox=x=96:y=32:w=688:h=52:color=0x060b14@0.84:t=fill",
-        "drawbox=x=96:y=32:w=6:h=52:color=0x22d3ee@0.95:t=fill",
-        f"drawtext=fontfile=assets/fonts/FreeSansBold.ttf:expansion=none:text='{top_left}':x=114:y=46:fontsize=24:fontcolor=0xF1F5F9",
+        # Top-left Chapter HUD pill (beside 56x56 channel logo badge)
+        "drawbox=x=104:y=32:w=680:h=52:color=0x060b14@0.84:t=fill",
+        "drawbox=x=104:y=32:w=6:h=52:color=0x22d3ee@0.95:t=fill",
+        f"drawtext=fontfile=assets/fonts/FreeSansBold.ttf:expansion=none:text='{top_left}':x=122:y=46:fontsize=24:fontcolor=0xF1F5F9",
         # Top-right Metric HUD pill (right-aligned text)
         "drawbox=x=1226:y=32:w=650:h=52:color=0x060b14@0.82:t=fill",
         "drawbox=x=1869:y=32:w=7:h=52:color=0xf59e0b@0.95:t=fill",
@@ -394,7 +394,7 @@ def render_segment(proj: str, seg: dict, total_segs: int, danger: set, clue: set
         "-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.6f}", "-i", plate_rel,
     ]
     if has_badge:
-        cmd.extend(["-i", host_badge, "-filter_complex", f"[0:v]{vf_body}[base];[base][1:v]overlay=x=44:y=32[outv]", "-map", "[outv]"])
+        cmd.extend(["-i", host_badge, "-filter_complex", f"[0:v]{vf_body}[base];[base][1:v]overlay=x=40:y=30[outv]", "-map", "[outv]"])
     else:
         cmd.extend(["-vf", vf_body])
 
@@ -425,14 +425,20 @@ def make_thumbnail(proj: str, cfg: dict, out_path: str):
         f"drawtext=fontfile=assets/fonts/FreeSansBold.ttf:expansion=none:text='{line1}':x=52:y=520:fontsize=74:fontcolor=0x22D3EE:shadowcolor=0x000000:shadowx=3:shadowy=3",
         f"drawtext=fontfile=assets/fonts/FreeSansBold.ttf:expansion=none:text='{line2}':x=52:y=612:fontsize=62:fontcolor=0xFFFFFF:shadowcolor=0x000000:shadowx=3:shadowy=3",
     ])
-    subprocess.run(
-        [
-            "ffmpeg", "-y", "-v", "error", "-i", f"assets/scenes/{thumb_img}",
-            "-vf", vf, "-frames:v", "1", "-q:v", "2", out_path,
-        ],
-        cwd=proj,
-        check=True,
-    )
+    logo_rel = f"assets/scenes/{cfg.get('logo_img', 'channel_logo.jpg')}"
+    has_logo = os.path.exists(os.path.join(proj, logo_rel))
+    cmd = ["ffmpeg", "-y", "-v", "error", "-i", f"assets/scenes/{thumb_img}"]
+    if has_logo:
+        cmd.extend([
+            "-i", logo_rel,
+            "-filter_complex",
+            f"[0:v]{vf}[base];[1:v]scale=132:132:force_original_aspect_ratio=increase,crop=132:132,pad=140:140:4:4:color=0x22d3ee[logo];[base][logo]overlay=x=1096:y=36[outv]",
+            "-map", "[outv]",
+        ])
+    else:
+        cmd.extend(["-vf", vf])
+    cmd.extend(["-frames:v", "1", "-q:v", "2", out_path])
+    subprocess.run(cmd, cwd=proj, check=True)
 
 
 async def run_pipeline(cfg_path: str, out_dir: str, tts_only: bool = False, render_only: bool = False):
@@ -475,13 +481,16 @@ async def run_pipeline(cfg_path: str, out_dir: str, tts_only: bool = False, rend
     cta.update(w.lower() for w in cfg.get("cta_words", []))
 
     print("2/4 Baking 2240x1260 plates & rendering 1080p documentary segments...")
-    host_src = os.path.join(proj, "assets/scenes", cfg.get("host_img", "host_suraj.jpg"))
+    logo_name = cfg.get("logo_img", "channel_logo.jpg")
+    host_src = os.path.join(proj, "assets/scenes", logo_name)
+    if not os.path.exists(host_src):
+        host_src = os.path.join(proj, "assets/scenes", cfg.get("host_img", "host_suraj.jpg"))
     host_badge_abs = os.path.join(proj, "assets/host_badge.jpg")
     if os.path.exists(host_src):
         subprocess.run(
             [
                 "ffmpeg", "-y", "-v", "error", "-i", host_src,
-                "-vf", "scale=52:52:force_original_aspect_ratio=increase,crop=52:52:0:(ih-52)/4,drawbox=x=0:y=0:w=52:h=52:color=0x22d3ee@0.85:t=2",
+                "-vf", "scale=56:56:force_original_aspect_ratio=increase,crop=56:56:(iw-56)/2:(ih-56)/2,drawbox=x=0:y=0:w=56:h=56:color=0x22d3ee@0.92:t=2",
                 "-frames:v", "1", "-q:v", "2", host_badge_abs,
             ],
             check=True,

@@ -60,8 +60,8 @@ HOST_BADGE_CSS = """
       color: #E2E8F0; font-size: 23px; font-weight: 700; letter-spacing: 0.08em;
     }
     .host-avatar {
-      width: 38px; height: 38px; border-radius: 50%; object-fit: cover; object-position: 50% 22%;
-      border: 1.5px solid rgba(34, 211, 238, 0.85); flex-shrink: 0;
+      width: 42px; height: 42px; border-radius: 50%; object-fit: cover; object-position: 50% 25%;
+      border: 2px solid rgba(34, 211, 238, 0.90); flex-shrink: 0;
     }
     .host-dot { width: 9px; height: 9px; border-radius: 50%; background: #22D3EE; display: inline-block; }
     .host-bars { display: inline-flex; align-items: flex-end; gap: 4px; height: 18px; }
@@ -400,7 +400,7 @@ def write_composition(proj: str, cfg: dict, total: float, words: list, beats: di
       </div>
     </div>
     <div class="host-strip" data-layout-allow-overlap>
-      <div class="host-pill"><img class="host-avatar" src="assets/scenes/{cfg.get('cta_img', 'host_suraj.jpg')}" alt="Host Suraj" /><span class="host-dot"></span><span>{cfg.get('host_badge', 'SURAJ • UNSOLVED SCIENCE')}</span><span class="host-bars"><span id="hb-1" class="host-bar"></span><span id="hb-2" class="host-bar"></span><span id="hb-3" class="host-bar"></span><span id="hb-4" class="host-bar"></span></span></div>
+      <div class="host-pill"><img class="host-avatar" src="assets/scenes/{cfg.get('logo_img', 'channel_logo.jpg')}" alt="Channel Logo" /><span class="host-dot"></span><span>{cfg.get('host_badge', 'SURAJ • UNSOLVED SCIENCE')}</span><span class="host-bars"><span id="hb-1" class="host-bar"></span><span id="hb-2" class="host-bar"></span><span id="hb-3" class="host-bar"></span><span id="hb-4" class="host-bar"></span></span></div>
     </div>
     <div id="hook-badge" class="hook-badge clip" data-start="0" data-duration="{round(t_setup - 0.3, 3)}"><span class="hook-pill">{cfg['hook_pill']}</span></div>
     <canvas id="atmo-canvas" width="1080" height="1920" data-layout-allow-overlap></canvas>
@@ -489,7 +489,7 @@ def write_composition(proj: str, cfg: dict, total: float, words: list, beats: di
       </div>
     </div>
     <div class="host-strip" data-layout-allow-overlap>
-      <div class="host-pill"><img class="host-avatar" src="assets/scenes/{cfg.get('cta_img', 'host_suraj.jpg')}" alt="Host Suraj" /><span class="host-dot"></span><span>{cfg.get('host_badge', 'SURAJ • UNSOLVED SCIENCE')}</span><span class="host-bars"><span id="hb-1" class="host-bar"></span><span id="hb-2" class="host-bar"></span><span id="hb-3" class="host-bar"></span><span id="hb-4" class="host-bar"></span></span></div>
+      <div class="host-pill"><img class="host-avatar" src="assets/scenes/{cfg.get('logo_img', 'channel_logo.jpg')}" alt="Channel Logo" /><span class="host-dot"></span><span>{cfg.get('host_badge', 'SURAJ • UNSOLVED SCIENCE')}</span><span class="host-bars"><span id="hb-1" class="host-bar"></span><span id="hb-2" class="host-bar"></span><span id="hb-3" class="host-bar"></span><span id="hb-4" class="host-bar"></span></span></div>
     </div>
     <div id="p2-twist-card" class="twist-card clip" data-start="{round(tw_end_loc - 2.3, 3)}" data-duration="2.3">
       <div class="twist-year">{cfg['twist_kicker']}</div>
