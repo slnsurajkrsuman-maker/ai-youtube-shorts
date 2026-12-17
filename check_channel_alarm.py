@@ -14,6 +14,7 @@ import ctypes
 import datetime
 import json
 import os
+import shutil
 import subprocess
 import urllib.error
 import urllib.request
@@ -138,9 +139,18 @@ def inspect_local_queues() -> dict:
     lb = _load("long_topics_bank.json", [])
     ls = _load("long_topics_state.json", {"done_ids": []})
     metrics = _load("audience_metrics.json", {})
+    registry = _load("published_registry.json", {"records": []})
 
     done_s = set(cs.get("done_ids", []))
     done_l = set(ls.get("done_ids", []))
+    for rec in registry.get("records", []):
+        tid = rec.get("topic_id")
+        if not tid:
+            continue
+        if rec.get("mode") == "long":
+            done_l.add(tid)
+        elif rec.get("mode") == "short":
+            done_s.add(tid)
     rem_s = [x for x in cb if x.get("id") not in done_s]
     rem_l = [x for x in lb if x.get("id") not in done_l]
 
@@ -331,6 +341,55 @@ def trigger_windows_alarm(status: str, message: str, force_sound: bool = False):
         pass
 
 
+def trigger_google_calendar_alarm(now_ist: datetime.datetime, report: dict) -> str | None:
+    """Create a red Google Calendar failure alarm with default reminder when ALERT occurs."""
+    if report.get("status") != "ALERT":
+        return None
+    if not shutil.which("gcalendar"):
+        return "gcalendar CLI not available in this environment."
+
+    summary_tag = "[FAILURE ALERT] @UnsolvedScience_Suraj"
+    try:
+        today_raw = subprocess.check_output(
+            ["gcalendar", "readonly", "today", "--timezone", "Asia/Kolkata", "--json"],
+            text=True,
+            timeout=15,
+        )
+        today_events = json.loads(today_raw or "[]")
+        if any(summary_tag in (ev.get("summary") or "") for ev in today_events):
+            return "Existing Google Calendar failure alarm already scheduled today."
+    except Exception:
+        pass
+
+    start_dt = (now_ist + datetime.timedelta(minutes=12)).replace(microsecond=0)
+    end_dt = start_dt + datetime.timedelta(minutes=15)
+    desc = "\n".join(report.get("alerts", [])[:5]) or "YouTube automation failure detected."
+    try:
+        out = subprocess.check_output(
+            [
+                "gcalendar", "mutate", "create",
+                "--timezone", "Asia/Kolkata",
+                "--summary", summary_tag,
+                "--start", start_dt.isoformat(),
+                "--end", end_dt.isoformat(),
+                "--color", "11",
+                "--transparency", "transparent",
+                "--description", desc[:1500],
+            ],
+            text=True,
+            stderr=subprocess.STDOUT,
+            timeout=20,
+        )
+        for line in out.splitlines():
+            if line.strip().startswith("Link:"):
+                return line.strip()
+        return out.strip() or "Google Calendar failure alarm created."
+    except subprocess.CalledProcessError as exc:
+        return f"Google Calendar alarm skipped/blocked: {(exc.output or str(exc)).strip()}"
+    except Exception as exc:
+        return f"Google Calendar alarm error: {exc}"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=["cloud-report", "local-alarm"], default="local-alarm")
@@ -389,9 +448,13 @@ def main():
         if issue_res:
             print(f"FAILURE_ISSUE={issue_res}")
 
-    if args.mode == "local-alarm" and report["status"] == "ALERT" and not args.no_sound:
-        popup_msg = "\n".join(report["alerts"][:5])
-        trigger_windows_alarm(report["status"], popup_msg, force_sound=args.test_alarm)
+    if args.mode == "local-alarm" and report["status"] == "ALERT":
+        cal_res = trigger_google_calendar_alarm(now_ist, report)
+        if cal_res:
+            print(f"CALENDAR_ALARM={cal_res}")
+        if not args.no_sound:
+            popup_msg = "\n".join(report["alerts"][:5])
+            trigger_windows_alarm(report["status"], popup_msg, force_sound=args.test_alarm)
 
     gh_out = os.environ.get("GITHUB_OUTPUT")
     if gh_out:
