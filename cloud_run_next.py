@@ -1,14 +1,37 @@
 """Selects the next unposted topic from a topic bank JSON, renders either a Short or Long video,
-and automatically uploads directly to YouTube as Public if YT_REFRESH_TOKEN is configured.
+uploads directly to YouTube as Public, verifies publish status, and appends to permanent
+duplicate-prevention records (state JSON + published_registry.json) without ever looping duplicates.
 """
 import argparse
 import datetime
 import json
 import os
+import re
 import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+REGISTRY_PATH = os.path.join(ROOT, "published_registry.json")
+
+
+def _norm_title(title: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (title or "").lower())).strip()
+
+
+def _load_registry() -> dict:
+    if os.path.exists(REGISTRY_PATH):
+        try:
+            with open(REGISTRY_PATH, encoding="utf-8") as f:
+                data = json.load(f)
+            if isinstance(data, dict) and isinstance(data.get("records"), list):
+                return data
+        except Exception:
+            pass
+    return {
+        "version": 1,
+        "note": "Permanent duplicate-prevention and publish-verification ledger for @UnsolvedScience_Suraj. NEVER delete or reset this file.",
+        "records": [],
+    }
 
 
 def main():
@@ -26,10 +49,21 @@ def main():
         with open(args.state, encoding="utf-8") as f:
             done_ids = json.load(f).get("done_ids", [])
 
-    pending = [t for t in bank if t["id"] not in done_ids]
+    registry = _load_registry()
+    published_ids = {r.get("topic_id") for r in registry["records"] if r.get("topic_id")}
+    published_titles = {_norm_title(r.get("yt_title", "")) for r in registry["records"] if r.get("yt_title")}
+    blocked_ids = set(done_ids) | published_ids
+
+    pending = [
+        t for t in bank
+        if t["id"] not in blocked_ids and _norm_title(t.get("yt_title", "")) not in published_titles
+    ]
     if not pending:
-        done_ids = []
-        pending = bank
+        print(
+            f"ALL_TOPICS_PUBLISHED_REFUSING_DUPLICATE=true (mode={args.mode}, "
+            f"done_count={len(blocked_ids)}). Add fresh topics to {os.path.basename(args.bank)}."
+        )
+        sys.exit(2)
 
     topic = pending[0]
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d_%H%M")
@@ -64,6 +98,7 @@ def main():
 
     if os.environ.get("YT_REFRESH_TOKEN") and os.environ.get("YT_CLIENT_ID") and os.environ.get("YT_CLIENT_SECRET"):
         tags = ",".join(meta.get("tags", ["science", "dark science", "unsolvedscience"]))
+        upload_res_path = os.path.join(out_dir, ".uploaded.json")
         cmd = [
             sys.executable, os.path.join(ROOT, "upload_youtube.py"),
             "--video", video_mp4,
@@ -73,28 +108,40 @@ def main():
             "--category-id", str(meta.get("category_id", "28")),
             "--language", meta.get("lang", "en"),
             "--privacy", (os.environ.get("YT_PRIVACY") or "public").strip() or "public",
+            "--result-json", upload_res_path,
         ]
         if meta.get("thumbnail_path") and os.path.exists(meta["thumbnail_path"]):
             cmd.extend(["--thumbnail", meta["thumbnail_path"]])
         subprocess.run(cmd, check=True)
-        with open(os.path.join(out_dir, ".uploaded.json"), "w", encoding="utf-8") as uf:
-            json.dump(
-                {
-                    "topic_id": topic["id"],
-                    "mode": args.mode,
-                    "title": meta["title"],
-                    "privacy": (os.environ.get("YT_PRIVACY") or "public").strip() or "public",
-                    "uploaded_at_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-                },
-                uf,
-                indent=2,
-            )
-    else:
-        print(f"YT secrets not configured — saved {out_name} as workflow artifact only.")
 
-    done_ids.append(topic["id"])
-    with open(args.state, "w", encoding="utf-8") as f:
-        json.dump({"done_ids": done_ids, "last_run": stamp}, f, indent=2)
+        with open(upload_res_path, encoding="utf-8") as uf:
+            up_res = json.load(uf)
+        up_res["topic_id"] = topic["id"]
+        up_res["mode"] = args.mode
+        up_res["title"] = meta["title"]
+        up_res["publish_verified"] = bool(up_res.get("video_id"))
+        with open(upload_res_path, "w", encoding="utf-8") as uf:
+            json.dump(up_res, uf, indent=2)
+
+        if up_res.get("video_id"):
+            registry["records"].append({
+                "topic_id": topic["id"],
+                "mode": args.mode,
+                "yt_title": meta["title"],
+                "youtube_video_id": up_res["video_id"],
+                "youtube_url": up_res["url"],
+                "privacy": up_res.get("privacy_status", "public"),
+                "publish_verified": True,
+                "verified_via": "youtube_videos_insert_api",
+                "published_at_utc": up_res["verified_at_utc"],
+            })
+            with open(REGISTRY_PATH, "w", encoding="utf-8") as rf:
+                json.dump(registry, rf, ensure_ascii=False, indent=2)
+        done_ids.append(topic["id"])
+        with open(args.state, "w", encoding="utf-8") as f:
+            json.dump({"done_ids": done_ids, "last_run": stamp}, f, indent=2)
+    else:
+        print(f"YT secrets not configured — saved {out_name} as local build only (not marked published).")
 
 
 if __name__ == "__main__":

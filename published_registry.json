@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "note": "Permanent duplicate-prevention and publish-verification ledger for @UnsolvedScience_Suraj. NEVER delete or reset this file.",
+  "records": [
+    {
+      "topic_id": "sci_hold_sneeze",
+      "mode": "short",
+      "yt_title": "Why You Should NEVER Hold In a Sneeze ⚠️ #shorts #science #facts",
+      "youtube_video_id": "RzGwvBb2_R8",
+      "youtube_url": "https://www.youtube.com/watch?v=RzGwvBb2_R8",
+      "privacy": "private",
+      "publish_verified": true,
+      "verified_via": "youtube_api_observed",
+      "published_at_utc": "2026-12-17T20:02:00+00:00"
+    },
+    {
+      "topic_id": "ep_long_01_habits",
+      "mode": "long",
+      "yt_title": "7 Everyday Habits Science Says Are Slowly Harming You",
+      "youtube_video_id": "JPSMLdmqB7k",
+      "youtube_url": "https://www.youtube.com/watch?v=JPSMLdmqB7k",
+      "privacy": "public_scheduled",
+      "publish_verified": true,
+      "verified_via": "youtube_api_observed",
+      "published_at_utc": "2026-12-17T16:29:00+00:00"
+    }
+  ]
+}

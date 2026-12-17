@@ -74,13 +74,13 @@ jobs:
             ready-to-upload/**/youtube_upload_pack.md
           retention-days: 1
 
-      - name: Commit updated topic state
+      - name: Commit updated topic state & duplicate prevention ledger
         if: steps.gate.outputs.should_run == 'true'
         run: |
           git config user.name "shorts-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add cloud_topics_state.json
-          git commit -m "chore: update generated short topic state" || echo "No state change"
+          git add cloud_topics_state.json published_registry.json
+          git commit -m "chore: update generated short topic state & published registry" || echo "No state change"
           git push || echo "Skip push if no changes"
 
       - name: Raise instant failure alarm on GitHub

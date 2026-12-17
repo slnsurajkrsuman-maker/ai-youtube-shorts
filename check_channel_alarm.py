@@ -356,11 +356,18 @@ def main():
         if "error" in cleanup_res:
             md += f"\n## Local Storage Cleanup (>= 2.5h)\n- Error: {cleanup_res['error']}\n"
         else:
+            pc_mb = cleanup_res.get("pc", {}).get("reclaimed_mb", 0.0)
+            chat_mb = cleanup_res.get("chat", {}).get("reclaimed_mb", 0.0)
             deleted_names = ", ".join(x["path"] for x in cleanup_res.get("deleted", [])) or "none"
+            reg_count = 0
+            reg_p = os.path.join(ROOT, "published_registry.json")
+            if os.path.exists(reg_p):
+                with open(reg_p, encoding="utf-8") as rf:
+                    reg_count = len(json.load(rf).get("records", []))
             md += (
-                f"\n## Local Storage Cleanup (>= 2.5h, Social Touched: NEVER)\n"
-                f"- Deleted `{len(cleanup_res.get('deleted', []))}` published/test folders ({deleted_names}), "
-                f"reclaimed **`{cleanup_res.get('reclaimed_mb', 0.0)} MB`**.\n"
+                f"\n## PC + Chat Storage Cleanup (>= 2.5h, YouTube Touched: NEVER)\n"
+                f"- Deleted `{len(cleanup_res.get('deleted', []))}` verified/aged folders ({deleted_names}) -> reclaimed **`{cleanup_res.get('reclaimed_mb', 0.0)} MB`** (`PC: {pc_mb} MB`, `Chat: {chat_mb} MB`).\n"
+                f"- Duplicate-prevention ledger preserved safely (`published_registry.json`: `{reg_count}` verified records).\n"
             )
 
     out_dir = os.path.join(ROOT, "progress_reports")

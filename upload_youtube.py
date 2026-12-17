@@ -7,6 +7,7 @@ Usage:
        python upload_youtube.py --video ready-to-upload/.../short.mp4 --title "..." --description "..."
 """
 import argparse
+import datetime
 import json
 import os
 import subprocess
@@ -148,6 +149,9 @@ def upload_short(
         else:
             raise
     vid = resp["id"]
+    status_obj = resp.get("status", {})
+    upload_status = status_obj.get("uploadStatus", "uploaded")
+    privacy_status = status_obj.get("privacyStatus", privacy)
     if thumbnail_path and os.path.exists(thumbnail_path):
         try:
             yt.thumbnails().set(
@@ -157,8 +161,17 @@ def upload_short(
             print("Custom thumbnail uploaded.")
         except Exception as exc:
             print(f"Thumbnail upload skipped: {exc}")
+    print(f"UPLOADED_VIDEO_ID={vid}")
     print(f"UPLOADED_VIDEO_URL=https://www.youtube.com/watch?v={vid}")
-    return vid
+    print(f"UPLOAD_VERIFIED_STATUS={upload_status}:{privacy_status}")
+    return {
+        "video_id": vid,
+        "url": f"https://www.youtube.com/watch?v={vid}",
+        "upload_status": upload_status,
+        "privacy_status": privacy_status,
+        "synthetic_media": "containsSyntheticMedia" in body.get("status", {}),
+        "verified_at_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+    }
 
 
 def main():
@@ -176,6 +189,7 @@ def main():
     ap.add_argument("--thumbnail", default=None)
     ap.add_argument("--privacy", default="public", choices=["private", "unlisted", "public"])
     ap.add_argument("--no-synthetic", action="store_true", help="Disable altered/synthetic media declaration")
+    ap.add_argument("--result-json", default=None, help="Optional path to write verified YouTube upload metadata JSON")
     args = ap.parse_args()
 
     creds = get_credentials(args.client_secrets, token_file=args.token_file)
@@ -186,7 +200,7 @@ def main():
     if not args.video:
         sys.exit("--video is required unless --auth-only is used")
     tag_list = [t.strip() for t in args.tags.split(",") if t.strip()]
-    upload_short(
+    res = upload_short(
         args.video,
         args.title,
         args.description,
@@ -198,6 +212,9 @@ def main():
         thumbnail_path=args.thumbnail,
         contains_synthetic_media=not args.no_synthetic,
     )
+    if args.result_json:
+        with open(args.result_json, "w", encoding="utf-8") as rf:
+            json.dump(res, rf, indent=2)
 
 
 if __name__ == "__main__":
