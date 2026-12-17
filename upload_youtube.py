@@ -51,7 +51,17 @@ def get_credentials(client_secrets: str | None = None):
     return creds
 
 
-def upload_short(video_path: str, title: str, description: str, privacy: str, creds):
+def upload_short(
+    video_path: str,
+    title: str,
+    description: str,
+    privacy: str,
+    creds,
+    tags: list[str] | None = None,
+    category_id: str = "28",
+    language: str = "en",
+    thumbnail_path: str | None = None,
+):
     from googleapiclient.discovery import build
     from googleapiclient.http import MediaFileUpload
 
@@ -60,8 +70,10 @@ def upload_short(video_path: str, title: str, description: str, privacy: str, cr
         "snippet": {
             "title": title[:100],
             "description": description,
-            "tags": ["shorts", "hindi horror", "desi horror", "scary stories"],
-            "categoryId": "24",  # Entertainment
+            "tags": tags or ["science", "dark science", "unsolved mysteries", "science facts", "shorts"],
+            "categoryId": category_id,  # 28 = Science & Technology
+            "defaultLanguage": language,
+            "defaultAudioLanguage": language,
         },
         "status": {
             "privacyStatus": privacy,
@@ -76,7 +88,16 @@ def upload_short(video_path: str, title: str, description: str, privacy: str, cr
         if status:
             print(f"Upload progress: {int(status.progress() * 100)}%")
     vid = resp["id"]
-    print(f"UPLOADED_VIDEO_URL=https://youtube.com/shorts/{vid}")
+    if thumbnail_path and os.path.exists(thumbnail_path):
+        try:
+            yt.thumbnails().set(
+                videoId=vid,
+                media_body=MediaFileUpload(thumbnail_path, mimetype="image/jpeg"),
+            ).execute()
+            print("Custom thumbnail uploaded.")
+        except Exception as exc:
+            print(f"Thumbnail upload skipped: {exc}")
+    print(f"UPLOADED_VIDEO_URL=https://www.youtube.com/watch?v={vid}")
     return vid
 
 
@@ -85,8 +106,12 @@ def main():
     ap.add_argument("--auth-only", action="store_true")
     ap.add_argument("--client-secrets", default="client_secret.json")
     ap.add_argument("--video")
-    ap.add_argument("--title", default="AI Horror Short #shorts")
-    ap.add_argument("--description", default="#shorts #hindistories")
+    ap.add_argument("--title", default="Unsolved Science Video")
+    ap.add_argument("--description", default="#science #unsolvedscience #facts")
+    ap.add_argument("--tags", default="science,dark science,human body facts,science mysteries")
+    ap.add_argument("--category-id", default="28")
+    ap.add_argument("--language", default="en")
+    ap.add_argument("--thumbnail", default=None)
     ap.add_argument("--privacy", default="private", choices=["private", "unlisted", "public"])
     args = ap.parse_args()
 
@@ -95,7 +120,18 @@ def main():
         return
     if not args.video:
         sys.exit("--video is required unless --auth-only is used")
-    upload_short(args.video, args.title, args.description, args.privacy, creds)
+    tag_list = [t.strip() for t in args.tags.split(",") if t.strip()]
+    upload_short(
+        args.video,
+        args.title,
+        args.description,
+        args.privacy,
+        creds,
+        tags=tag_list,
+        category_id=args.category_id,
+        language=args.language,
+        thumbnail_path=args.thumbnail,
+    )
 
 
 if __name__ == "__main__":

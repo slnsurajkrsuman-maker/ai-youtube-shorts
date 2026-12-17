@@ -1,0 +1,702 @@
+[
+  {
+    "id": "ep_long_01_habits",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewNeural",
+    "category_id": "28",
+    "seed": 301,
+    "thumbnail_img": "sci_blue_light_night.jpg",
+    "thumb_kicker": "DARK SCIENCE DEEP DIVE",
+    "thumb_line1": "7 DAILY HABITS",
+    "thumb_line2": "SILENTLY HARMING YOU",
+    "yt_title": "7 Everyday Habits Science Says Are Slowly Harming You",
+    "yt_tags": [
+      "everyday habits harming you",
+      "science facts",
+      "human body science",
+      "dark science",
+      "sleep science",
+      "neuroscience",
+      "unsolvedscience"
+    ],
+    "yt_description": "Most people think dangerous habits require reckless choices. In reality, quiet biological damage often comes from harmless routines we repeat every morning and night without thinking.\n\nIn this documentary breakdown, we trace the physics, anatomy, and neurology behind 7 everyday habits — starting from cotton buds in your ears all the way to the 2:00 AM circadian trap shutting down your deep neural recovery.\n\n{CHAPTERS}\n\nWhich habit surprised you most (1 through 7)? Comment the number below, and Subscribe to @unsolvedscience_suraj for 3 daily Shorts and new 9-minute science deep dives every Monday, Wednesday, Friday, and Sunday!\n\n#science #unsolvedscience #humanbody #neuroscience #habits #sleep",
+    "danger_words": ["damage", "rupture", "harming", "toxic", "crash", "fracture", "suppressed", "warning", "fungus", "microplastics", "strain", "never"],
+    "clue_words": ["160", "24", "480", "50%", "27", "30%", "cortisol", "adenosine", "melatonin", "eardrum", "keratin", "brain"],
+    "cta_words": ["comment", "subscribe", "number", "seven", "watch", "below"],
+    "segments": [
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "INTRO | HIDDEN DAILY WEAR",
+        "stat_pill": "DAILY HABIT AUDIT: 7 MECHANISMS",
+        "rate": "+1%",
+        "pause_after": 0.25,
+        "text": "If you think a habit needs to feel painful to hurt your body, modern human biology is about to surprise you. Every single day, millions of people repeat seven completely normal routines they were taught are clean, relaxing, or productive."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "violet",
+        "chapter_tag": "INTRO | HIDDEN DAILY WEAR",
+        "stat_pill": "CUMULATIVE BIOLOGICAL LOAD",
+        "sfx": "riser",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "Yet under high-speed physics and clinical imaging, these tiny habits create pressure spikes, cellular fatigue, and silent hormone delays. Stay until habit number seven, because neuroscientists say even fifteen minutes of it can derail an entire night of brain repair."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "cyan",
+        "chapter_open": true,
+        "chapter_kicker": "THE BIOLOGICAL MISMATCH",
+        "chapter_headline": "Why Harmless Routines Turn Harmful",
+        "chapter_tag": "BASELINE | EVOLUTION VS MODERNITY",
+        "stat_pill": "ANCIENT GENES | MODERN INPUTS",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "To understand why these habits backfire, look at how human hardware was built. Our ears, lungs, circadian clocks, and spinal ligaments evolved slowly to survive outdoor physics, natural sunlight, and intermittent food."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "cyan",
+        "chapter_tag": "BASELINE | EVOLUTION VS MODERNITY",
+        "stat_pill": "SILENT THRESHOLD STRESS",
+        "rate": "-1%",
+        "pause_after": 0.45,
+        "text": "Modern life wraps us in artificial light after midnight, micro-scratched plastics, tight downward phone screens, and instant morning stimulants. Because each single insult stays below sharp pain thresholds, we confuse silence with safety while wear compounds month after month."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "amber",
+        "chapter_open": true,
+        "chapter_kicker": "HABIT 01 / 07",
+        "chapter_headline": "Cleaning Your Ears With Cotton Buds",
+        "chapter_tag": "HABIT 01 | THE COTTON BUD TRAP",
+        "stat_pill": "TYMPANIC THICKNESS: 0.1 MM",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Habit number one starts right inside your bathroom drawer. Many viewers first found this channel through our breakdown of cotton buds, yet most people still underestimate what actually happens inside the ear canal when that soft white tip enters."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "crimson",
+        "chapter_tag": "HABIT 01 | SELF-CLEANING CONVEYOR",
+        "stat_pill": "CERUMEN COMPACTION RISK",
+        "rate": "-2%",
+        "pause_after": 0.25,
+        "text": "Your ear canal is not a hollow dead end waiting to be swept. Skin inside the canal migrates outward on a slow biological conveyor belt, carrying dead flakes, dust, and antimicrobial earwax safely out every time you chew or talk."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "cyan",
+        "chapter_tag": "HABIT 01 | SAFE ALTERNATIVE",
+        "stat_pill": "USE OUTER TOWEL ONLY",
+        "sfx": "sub",
+        "rate": "+1%",
+        "pause_after": 0.50,
+        "text": "Shoving a cotton swab inward rams nearly half of that wax past the hairy outer canal directly onto the paper-thin eardrum, packing concrete plugs and risking microscopic scratches or perforation. Wipe only the visible outer fold with a damp cloth instead."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "cyan",
+        "chapter_open": true,
+        "chapter_kicker": "HABIT 02 / 07",
+        "chapter_headline": "Pinching Your Nose To Hold a Sneeze",
+        "chapter_tag": "HABIT 02 | TRAPPED SHOCKWAVES",
+        "stat_pill": "PEAK AIRFLOW: 160 KM/H",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Habit number two happens whenever you feel embarrassed in a quiet elevator or classroom. You pinch your nostrils closed, clamp your mouth shut, and force a full-power sneeze to swallow back inward cleanly."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "crimson",
+        "chapter_tag": "HABIT 02 | CRANIAL PRESSURE SPIKE",
+        "stat_pill": "PRESSURE MULTIPLIER: UP TO 24X",
+        "rate": "-2%",
+        "pause_after": 0.25,
+        "text": "Fluid dynamics makes that choice extraordinarily risky. An unobstructed sneeze fires mucus droplets and compressed air outward at nearly one hundred sixty kilometers per hour. Clamping both exits forces internal airway pressure up to twenty four times higher than normal."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "crimson",
+        "chapter_tag": "HABIT 02 | BMJ CLINICAL CASE",
+        "stat_pill": "ACUTE PHARYNGEAL RUPTURE",
+        "rate": "-1%",
+        "pause_after": 0.25,
+        "text": "A landmark British Medical Journal report documented a healthy thirty-four-year-old man who pinched his nose tightly mid-sneeze and felt an immediate crackling pop inside his neck. High internal blast pressure had ruptured his soft pharynx wall, trapping air bubbles between deep cervical tissues."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "HABIT 02 | DOCUMENTED TRAUMA",
+        "stat_pill": "EUSTACHIAN & THROAT STRESS",
+        "rate": "+0%",
+        "pause_after": 0.50,
+        "text": "That trapped shockwave shoots sideways up your Eustachian tubes toward your middle ears and rattles fragile throat membranes. Medical journals have documented ruptured eardrums, torn back-of-the-throat tissue, and burst eye capillaries from one stifled sneeze. Let it out safely into your elbow."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "cyan",
+        "chapter_open": true,
+        "chapter_kicker": "HABIT 03 / 07",
+        "chapter_headline": "Going To Sleep With Wet Hair",
+        "chapter_tag": "HABIT 03 | STRUCTURAL KERATIN FATIGUE",
+        "stat_pill": "WET ELASTIC STRAIN: +30%",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Habit number three carries an old myth nobody explains properly. Going to sleep with freshly washed wet hair will not magically spawn a viral common cold inside your lungs, because viruses require infection rather than cold moisture alone."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "amber",
+        "chapter_tag": "HABIT 03 | CUTICLE SHEAR FORCES",
+        "stat_pill": "SWOLLEN HYDROGEN BONDS",
+        "rate": "-2%",
+        "pause_after": 0.25,
+        "text": "What wet sleep actually destroys is your hair shaft architecture and scalp microbiome. When keratin absorbs water, internal hydrogen bonds break temporarily, swelling each strand and stretching its structural elasticity by up to thirty percent, leaving protective outer cuticles lifted like open pine cones."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "crimson",
+        "chapter_tag": "HABIT 03 | PILLOW INCUBATOR",
+        "stat_pill": "MALASSEZIA YEAST GROWTH",
+        "sfx": "sub",
+        "rate": "+1%",
+        "pause_after": 0.25,
+        "text": "Tossing across rough cotton pillow weaves snaps weakened strands while pressing warm body heat into damp foam for eight hours. That dark humid pocket accelerates fungal yeast overgrowth linked to stubborn flaking and inflammation. Two minutes with cool airflow prevents both problems effortlessly."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "amber",
+        "chapter_tag": "HABIT 03 | ALLERGEN MULTIPLIER",
+        "stat_pill": "DUST MITE HUMIDITY > 65%",
+        "rate": "+0%",
+        "pause_after": 0.50,
+        "text": "Microbiology adds a second quiet drawback inside damp bedding: microscopic pillow dust mites thrive whenever trapped surface moisture stays high overnight. Switching to a dry pillowcase and spending just two minutes cool-drying hair roots eliminates fungal humidity loops before your head even hits the bed."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_open": true,
+        "chapter_kicker": "HABIT 04 / 07",
+        "chapter_headline": "Coffee Within 30 Minutes of Waking",
+        "chapter_tag": "HABIT 04 | CORTISOL & ADENOSINE",
+        "stat_pill": "WAKE PEAK: CORTISOL SURGE",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Habit number four feels like modern survival: pouring black coffee within twenty minutes of turning off your morning alarm. While caffeine feels energizing immediately, neurochemistry reveals why timing matters just as much as dosage."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "cyan",
+        "chapter_tag": "HABIT 04 | RECEPTOR TRAFFIC JAM",
+        "stat_pill": "HALF-LIFE: 5 TO 7 HOURS",
+        "rate": "-2%",
+        "pause_after": 0.25,
+        "text": "Upon waking, your brain naturally releases a protective wave called the Cortisol Awakening Response to clear lingering sleep molecules called adenosine. Pouring caffeine directly over that natural hormone tide numbs adenosine receptors temporarily without letting those sleepy chemicals finish clearing."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "amber",
+        "chapter_tag": "HABIT 04 | AFTERNOON CRASH FIX",
+        "stat_pill": "WAIT 90 MIN POST-WAKE",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Once caffeine wears off around two in the afternoon, trapped adenosine floods back simultaneously, triggering a brutal afternoon energy crash and pushing people toward second cups whose half-life lingers past midnight. Delaying your first coffee by sixty to ninety minutes unlocks smooth all-day focus."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "violet",
+        "chapter_tag": "HABIT 04 | HIDDEN SLEEP STEAL",
+        "stat_pill": "25% CAFFEINE LEFT AT 12 HRS",
+        "rate": "-1%",
+        "pause_after": 0.50,
+        "text": "Worse still, sleep polysomnography studies prove that afternoon stimulants quietly shave down deep restorative delta wave power even in people who fall asleep instantly. Rehydrating with electrolytes first while waiting one hour gives natural cortisol time to peak cleanly without afternoon brain fog."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "amber",
+        "chapter_open": true,
+        "chapter_kicker": "HABIT 05 / 07",
+        "chapter_headline": "Locked 60-Degree Downward Phone Posture",
+        "chapter_tag": "HABIT 05 | CERVICAL TORQUE PHYSICS",
+        "stat_pill": "NEUTRAL HEAD MASS: 4.5 KG",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Habit number five happens silently while you read this exact screen or scroll during lunch. Your adult head weighs roughly four and a half kilograms, balanced almost effortlessly when centered squarely above your cervical spine."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "crimson",
+        "chapter_tag": "HABIT 05 | MECHANICAL LEVERAGE",
+        "stat_pill": "AT 60 DEG TILT: 27 KG LOAD",
+        "rate": "-2%",
+        "pause_after": 0.25,
+        "text": "Tilt your chin downward forty five to sixty degrees to stare at a phone in your lap, and basic physics turns your neck into a heavily overloaded crane arm. Biomechanical measurements show cervical strain rockets toward twenty seven kilograms of continuous muscular pull."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "cyan",
+        "chapter_tag": "HABIT 05 | DIAPHRAGM & BREATHING",
+        "stat_pill": "LUNG EXPANSION DROP: 20%+",
+        "sfx": "sub",
+        "rate": "+1%",
+        "pause_after": 0.25,
+        "text": "Beyond chronic shoulder knots and disk dehydration, slumping ribs compress your diaphragm and restrict deep oxygen exchange by twenty to thirty percent, signaling low-grade alertness fatigue directly up to your brainstem. Raising your phone near eye level eliminates nearly all of that excess torque immediately."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "amber",
+        "chapter_tag": "HABIT 05 | CERVICAL REMODELING",
+        "stat_pill": "2-HOUR DAILY PHONE TILT",
+        "rate": "-1%",
+        "pause_after": 0.50,
+        "text": "Spinal ligaments exhibit physical creep: hold curved joints under sustained pull for several hours daily, and deep neck extensors adaptively lengthen while front chest muscles tighten permanently. Setting recurring hourly posture resets keeps intervertebral discs hydrated all afternoon."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "cyan",
+        "chapter_open": true,
+        "chapter_kicker": "HABIT 06 / 07",
+        "chapter_headline": "Hot Liquids In Scratched Plastic Cups",
+        "chapter_tag": "HABIT 06 | THERMAL POLYMER SHEDDING",
+        "stat_pill": "NANOPARTICLE RELEASE IN HEAT",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Habit number six looks clean on the outside until chemists aim green and blue lasers through the water. Whenever scalding tea, hot soup, or sun-baked water sits inside thin plastic bottles, heat drastically weakens polymer chains along the inner walls."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "crimson",
+        "chapter_tag": "HABIT 06 | MICROSCOPIC LOAD",
+        "stat_pill": "MILLIONS OF PARTICLES/LITER",
+        "rate": "-2%",
+        "pause_after": 0.25,
+        "text": "Laboratory spectroscopy studies reveal that polypropylene containers stressed with hot liquids can shed millions of invisible microplastic and nanoplastic fragments per liter within minutes, especially across tiny knife scratches inside reusable tubs."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "amber",
+        "chapter_tag": "HABIT 06 | CELLULAR DEFENSE",
+        "stat_pill": "SWITCH TO GLASS OR STEEL",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Those sub-micron polymer shards can traverse intestinal barriers and trigger localized inflammatory immune responses. While eliminating all environmental plastics is impossible today, swapping hot drinks, microwave meals, and car-heated bottles over to glass or stainless steel slices your daily intake dramatically."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "cyan",
+        "chapter_tag": "HABIT 06 | HOT CUP COATINGS",
+        "stat_pill": "70C WATER + PLASTIC FILM",
+        "rate": "-1%",
+        "pause_after": 0.50,
+        "text": "Even innocent paper takeaway coffee cups rely on a razor-thin inner polyethylene or wax barrier sealed at high heat. Once water above seventy degrees Celsius softens that inner plastic liner, microscopic fibers detach steadily with every gentle swirl before reaching your bloodstream."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "cyan",
+        "chapter_open": true,
+        "chapter_kicker": "HABIT 07 / 07",
+        "chapter_headline": "Pitch-Black Scrolling Before Sleep",
+        "chapter_tag": "HABIT 07 | MELANOPSIN CLOCK HIJACK",
+        "stat_pill": "WAVELENGTH PEAK: 480 NM BLUE",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Finally, habit number seven is the silent thief most viewers practice minutes before closing their eyes. Lying in a pitch-black bedroom while an illuminated OLED display glows inches away triggers an entirely separate eye circuit nobody can feel."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "crimson",
+        "chapter_tag": "HABIT 07 | SUPPRESSED MELATONIN",
+        "stat_pill": "MELATONIN DROP: ~50%",
+        "rate": "-2%",
+        "pause_after": 0.25,
+        "text": "Deep behind your visual rods and cones sit specialized melanopsin ganglion cells tuned sharply to four hundred eighty nanometer blue light, the exact spectrum of noon daylight. Wide-open night pupils let those photons blast directly into your master circadian clock."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "violet",
+        "chapter_tag": "HABIT 07 | GLYMPHATIC WASH",
+        "stat_pill": "NIGHTLY TOXIN CLEARANCE",
+        "sfx": "riser",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Your pineal gland cuts nighttime melatonin output nearly in half while stress hormones edge upward. Even if exhaustion knocks you unconscious anyway, your brain spends far less time in the deep slow-wave stage needed to flush metabolic waste proteins cleanly before morning."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "violet",
+        "chapter_tag": "HABIT 07 | CEREBRAL GLIAL WASH",
+        "stat_pill": "CSF CHANNELS WIDEN 60%",
+        "rate": "-1%",
+        "pause_after": 0.50,
+        "text": "During proper uninterrupted slow-wave sleep, human glial cells actually shrink temporarily, opening cerebrospinal fluid channels roughly sixty percent wider to sweep out accumulated neurotoxic metabolic byproducts. Keeping screens dark for thirty minutes before sleep protects your brain's nightly maintenance crew completely."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "cyan",
+        "chapter_open": true,
+        "chapter_kicker": "THE SYNTHESIS",
+        "chapter_headline": "What Happens When You Reverse Just Three",
+        "chapter_tag": "PAYOFF | NEUROPLASTIC RECOVERY",
+        "stat_pill": "14-DAY CIRCADIAN RESET",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Notice the true danger isn't any single harmless habit acting in isolation. It is stacking three or four low-grade strains simultaneously—shallow breathing from tight posture, misaligned morning caffeine, and fragmented midnight recovery—so fatigue becomes your permanent baseline."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "PAYOFF | THE OPEN QUESTION",
+        "stat_pill": "REVERSIBLE WITHIN 2 WEEKS",
+        "rate": "-1%",
+        "pause_after": 0.45,
+        "text": "Fortunately, biological systems rebuild astonishingly fast once stressors stop. Adjusting water temperatures, lifting screens, and dimming midnight photons restores circadian amplitude within two weeks, yet neuroscientists still wonder how much sharper human memory runs when sleep washing stays unbroken."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "NEXT EPISODE | JOIN THE EXPERIMENT",
+        "stat_pill": "COMMENT 1 TO 7 BELOW",
+        "sfx": "sub",
+        "rate": "+2%",
+        "pause_after": 0.30,
+        "text": "Tell us honestly: which of these seven habits were you still doing today? Comment the number one through seven below to compare notes with others, hit Subscribe so you do not miss our next investigation into the five terrifying glitches your brain creates at night, and we will see you inside that episode."
+      }
+    ]
+  },
+  {
+    "id": "ep_long_02_brain_glitches",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewNeural",
+    "category_id": "28",
+    "seed": 302,
+    "thumbnail_img": "sci_brain_neural.jpg",
+    "thumb_kicker": "NEUROSCIENCE MYSTERY",
+    "thumb_line1": "5 BRAIN GLITCHES",
+    "thumb_line2": "HAPPENING AT NIGHT",
+    "yt_title": "5 Terrifying Glitches Your Brain Plays On You Every Night",
+    "yt_tags": [
+      "brain glitches",
+      "sleep paralysis science",
+      "troxler effect",
+      "auditory pareidolia",
+      "neuroscience",
+      "dark science",
+      "unsolvedscience"
+    ],
+    "yt_description": "Have you ever felt a free-fall drop right as you fell asleep, heard your name in fan noise, or seen shapes warp in a dark bedroom? None of those experiences are random—each one comes from specific survival wiring inside your sleeping brain.\n\n{CHAPTERS}\n\nWhich of these 5 glitches have you experienced personally? Comment the number 1 through 5 below, and Subscribe to @unsolvedscience_suraj!\n\n#neuroscience #darkscience #sleep #psychology #unsolvedscience",
+    "danger_words": ["terrifying", "paralyzed", "hallucination", "monster", "drop", "panic", "trapped", "alarm"],
+    "clue_words": ["hypnic", "jerk", "rem", "atonia", "pareidolia", "troxler", "gamma", "brainstem"],
+    "cta_words": ["comment", "subscribe", "number", "five", "experienced", "below"],
+    "segments": [
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "violet",
+        "chapter_tag": "INTRO | NOCTURNAL BRAIN GLITCHES",
+        "stat_pill": "5 REAL NEUROLOGICAL PHENOMENA",
+        "rate": "+1%",
+        "pause_after": 0.25,
+        "text": "Every single night when bedroom lights fade out, the most complex electrical network on Earth temporarily unplugs from physical reality. Between waking executive control and deep REM dreaming, tiny timing delays inside your brainstem trigger five eerie experiences people across centuries mistook for ghosts or dark curses."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "cyan",
+        "chapter_tag": "INTRO | PREDICTIVE CODING",
+        "stat_pill": "SENSORY BLACKOUT TEST",
+        "sfx": "riser",
+        "rate": "+0%",
+        "pause_after": 0.40,
+        "text": "Over the next nine minutes, we are dissecting each brain glitch under real neuroscience, from the sudden cliff-drop jolt before sleep to why dark mirrors morph your reflection and why silent rooms hallucinate familiar voices. Stay until glitch number five, where morning clock time literally seems to bend."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "cyan",
+        "chapter_open": true,
+        "chapter_kicker": "THE SLEEP TRANSITION PHYSICS",
+        "chapter_headline": "Why Two Brains Fight During Sleep Onset",
+        "chapter_tag": "BASELINE | RETICULAR SWITCHBOARD",
+        "stat_pill": "TWO SYSTEMS | TIMING GAP",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "To understand why these nocturnal glitches feel so alarmingly vivid, look closely at how consciousness powers down. Falling asleep is never like pulling a single mechanical light switch cleanly into darkness."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "cyan",
+        "chapter_tag": "BASELINE | RETICULAR SWITCHBOARD",
+        "stat_pill": "OVERLAPPING BRAIN STATES",
+        "rate": "-1%",
+        "pause_after": 0.25,
+        "text": "Instead, dozens of distinct neural zones shut down at slightly staggered speeds. Your logical prefrontal cortex slows down first while ancient brainstem survival circuits stay on alert, leaving bizarre boundary windows where sensory signals misfire violently."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "violet",
+        "chapter_tag": "BASELINE | EEG WAVE SHIFT",
+        "stat_pill": "ALPHA TO THETA DROP",
+        "rate": "+0%",
+        "pause_after": 0.45,
+        "text": "During those first ninety seconds on EEG scans, high-frequency alert beta oscillations collapse rapidly into slow alpha and theta ripples. Whenever external stress or caffeine delays half that circuit, waking perception collides awkwardly inside dreaming neurochemistry."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "amber",
+        "chapter_open": true,
+        "chapter_kicker": "GLITCH 01 / 05",
+        "chapter_headline": "The Phantom Cliff-Drop (Hypnic Jerk)",
+        "chapter_tag": "GLITCH 01 | HYPNIC MYOCLONUS",
+        "stat_pill": "OCCURS IN 70% OF HUMANS",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Glitch number one catches almost seventy percent of healthy adults right inside the doorway of sleep. You feel your breathing slow peacefully toward darkness, then suddenly a phantom stair vanishes underneath your body and every major muscle contracts violently."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "crimson",
+        "chapter_tag": "GLITCH 01 | MOTOR SYSTEM MISMATCH",
+        "stat_pill": "TREE-FALL SURVIVAL REFLEX",
+        "rate": "-2%",
+        "pause_after": 0.25,
+        "text": "Neurologists call this sudden contraction a hypnic jerk, or sleep start. As conscious muscle tone evaporates rapidly in stage-one slumber, deep vestibular balance centers lose predictable feedback about where your limbs rest in physical gravity."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "GLITCH 01 | CAFFEINE & STRESS AMPLIFIER",
+        "stat_pill": "AVOID EVENING STIMULANTS",
+        "sfx": "sub",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Your primitive survival circuit misreads sudden slackening as slipping out of an ancient tree canopy, firing an adrenaline shockwave through your limbs before full sleep locks in. Late caffeine, emotional exhaustion, and irregular bedtimes make those misfires strike far harder."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "cyan",
+        "chapter_tag": "GLITCH 01 | ELECTROLYTES & BREATH",
+        "stat_pill": "SLOW EXHALE CALMS MOTOR CORTEX",
+        "rate": "-1%",
+        "pause_after": 0.50,
+        "text": "Sleep physicians also note that strenuous late-evening workouts raise core temperature right when muscle spindles need cooling down. Slow extended exhales for two minutes and keeping rooms cool noticeably blunt those sudden cliff-drop jolts on the very first night."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "cyan",
+        "chapter_open": true,
+        "chapter_kicker": "GLITCH 02 / 05",
+        "chapter_headline": "Hearing Your Name Inside White Noise",
+        "chapter_tag": "GLITCH 02 | AUDITORY PAREIDOLIA",
+        "stat_pill": "AUDITORY CORTEX OVER-SCAN",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Glitch number two strikes most often when a ceiling fan whirs, an air conditioner hums steadily, or warm shower water masks every other frequency in the house. Inside unbroken ambient static, listeners swear someone distinctly called their first name."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "GLITCH 02 | FORMANT RECOGNITION",
+        "stat_pill": "FALSE POSITIVE SPEECH LOCK",
+        "rate": "-2%",
+        "pause_after": 0.25,
+        "text": "Human ears are not passive microphones recording clean sound files. Deep auditory pattern networks run nonstop high-priority searches through messy air vibrations, tuned specifically to rescue human speech harmonics and your own personal name above background noise."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "violet",
+        "chapter_tag": "GLITCH 02 | AUDITORY ILLUSION",
+        "stat_pill": "FATAL FREEZE ON FATIGUE",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "When chaotic fan eddies randomly imitate one brief vowel rhythm from your memory, auditory pareidolia locks onto that pattern instantaneously and sharpens the syllable in conscious awareness. Tired evening brains loosen their verification thresholds, making phantom whispers sound chillingly crisp."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "cyan",
+        "chapter_tag": "GLITCH 02 | EXPLODING HEAD SYNDROME",
+        "stat_pill": "BENIGN AUDITORY CORTEX FLASH",
+        "rate": "-1%",
+        "pause_after": 0.50,
+        "text": "A dramatic cousin of this illusion is Exploding Head Syndrome, where exhausted sleepers hear a thunderous phantom bang or metallic cymbal crash inside total silence right before REM begins. Despite the terrifying name, EEG monitoring confirms it reflects harmless sensory gate misfiring rather than physical injury."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "violet",
+        "chapter_open": true,
+        "chapter_kicker": "GLITCH 03 / 05",
+        "chapter_headline": "Faces Warping Inside Dark Mirrors",
+        "chapter_tag": "GLITCH 03 | TROXLER FADING & PARANOIA",
+        "stat_pill": "FOVEAL ADAPTATION: ~10 SEC",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Glitch number three inspired urban mirror games across almost every human culture on record. Focus your gaze unwaveringly on your dim nose bridge inside a barely lit bathroom mirror for twenty seconds without blinking or drifting."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "crimson",
+        "chapter_tag": "GLITCH 03 | RETINAL SILENCING",
+        "stat_pill": "FADING PERIPHERAL PIXELS",
+        "rate": "-2%",
+        "pause_after": 0.25,
+        "text": "Within moments, your cheekbones seem to flatten out, eye sockets darken violently, and distorted stranger faces ripple directly over your own reflection. Italian researcher Giovanni Caputo documented this exact illusion in fifty healthy volunteers under dim candlelight."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "GLITCH 03 | PREDICTIVE PROJECTION",
+        "stat_pill": "BRAIN PAINTS OVER GAPS",
+        "sfx": "sub",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Because retinal ganglion cells stop firing at unchanging low-contrast lines to save glucose, peripheral facial details fade away. Rather than showing blank gray holes, deeper visual cortex areas stitch stored emotional faces straight onto the glass until one rapid eye flicker snaps reality back."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "crimson",
+        "chapter_tag": "GLITCH 03 | AMYGDALA THREAT BIAS",
+        "stat_pill": "FUSIFORM FACE AREA OVERDRIVE",
+        "rate": "-1%",
+        "pause_after": 0.50,
+        "text": "Neuroimaging links these mirror illusions directly to your amygdala and fusiform face area cooperating in the dark. Because missing an unseen human face once meant mortal danger, visual circuits exaggerate shadowed cheekbones into startled, unfamiliar, or menacing expressions within seconds."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "crimson",
+        "chapter_open": true,
+        "chapter_kicker": "GLITCH 04 / 05",
+        "chapter_headline": "Awake Inside a Frozen Body (REM Atonia)",
+        "chapter_tag": "GLITCH 04 | SLEEP PARALYSIS PHYSICS",
+        "stat_pill": "SPINAL MOTOR BLOCK ACTIVE",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Glitch number four explains centuries of medieval folklore describing suffocating shadow demons crouched directly on top of helpless sleepers. Ironically, the biology behind this terrifying helplessness exists solely to keep your physical body safe every night."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "violet",
+        "chapter_tag": "GLITCH 04 | ANCIENT FOLKLORE",
+        "stat_pill": "UNIVERSAL CROSS-CULTURAL REPORT",
+        "rate": "-1%",
+        "pause_after": 0.25,
+        "text": "Nearly twenty percent of people experience at least one episode across their lifetime, regardless of culture or century. Without modern neuroscience, sleepers across continents described an identical heavy phantom chest presence simply because overlapping brain states always misfire along identical neural pathways."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "crimson",
+        "chapter_tag": "GLITCH 04 | GABA & GLYCINE LOCK",
+        "stat_pill": "TEMPORARY MOTOR DECOUPLING",
+        "rate": "-2%",
+        "pause_after": 0.25,
+        "text": "During intense REM dreaming, brainstem nuclei flood your spinal cord with inhibitory neurotransmitters called glycine and GABA, switching off voluntary limbs cleanly so you never leap out of bed chasing dream threats across physical furniture."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "GLITCH 04 | HOW TO BREAK FREE",
+        "stat_pill": "CURL A SINGLE FINGERTIP",
+        "rate": "+1%",
+        "pause_after": 0.50,
+        "text": "Occasionally conscious awareness boots up while that spinal lock remains clamped shut. Diaphragm muscles continue breathing automatically yet resist deep deliberate gasps, fueling panic while lingering dream hallucinations project onto bedroom shadows. Concentrating calmly on moving one big toe or fingertip breaks the circuit rapidly."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_open": true,
+        "chapter_kicker": "GLITCH 05 / 05",
+        "chapter_headline": "Time Stretching Inside Final Morning Dreams",
+        "chapter_tag": "GLITCH 05 | REM TEMPORAL DILATION",
+        "stat_pill": "SUBJECTIVE TIME ACCELERATION",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Finally, glitch number five turns five tiny minutes between morning phone snoozes into sprawling epic timelines spanning days, cities, and elaborate conversations. How can human awareness pack so much lived experience into mere hundred-second slices of morning clock time?"
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "violet",
+        "chapter_tag": "GLITCH 05 | MEMORY DENSITY ILLUSION",
+        "stat_pill": "HIPPOCAMPAL SCENE CUTS",
+        "rate": "-2%",
+        "pause_after": 0.25,
+        "text": "High-resolution sleep lab measurements using lucid dream eye-signal tasks reveal something subtle: motor actions inside a lucid dream actually take roughly real clock speed, yet dream storylines jump ruthlessly across scene transitions like aggressively edited cinema."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "GLITCH 05 | ALPHA MICRO-WAKES",
+        "stat_pill": "MORNING SNOOZE FRAGMENTS",
+        "rate": "-1%",
+        "pause_after": 0.25,
+        "text": "Hitting snooze every five or ten minutes drops your cortex back into fragile peak REM waves repeatedly without completing full recovery cycles. Those rapid cycles pile dense emotional dream sequences on top of lingering adrenaline from your first ringing alarm."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "GLITCH 05 | RETROSPECTIVE DURATION",
+        "stat_pill": "DENSE SNAPSHOTS = LONG MEMORIES",
+        "sfx": "riser",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "When you wake and glance at the ceiling clock, your hippocampus measures elapsed time by counting emotional scene changes rather than steady ticking seconds. Packing six dramatic chapter transitions into five physical minutes tricks hindsight into stretching breakfast minutes into whole lifetimes."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "violet",
+        "chapter_tag": "GLITCH 05 | THETA MEMORY REPLAY",
+        "stat_pill": "10X TO 20X COMPRESSED REPLAY",
+        "rate": "-1%",
+        "pause_after": 0.25,
+        "text": "EEG and hippocampal micro-electrode studies even capture waking spatial sequences replaying during deep neural ripples at ten to twenty times original clock speed. Vivid morning dreams stitch compressed emotional highlights together whenever alarms slice right across late REM."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "GLITCH 05 | CHRONIC SNOOZE TOLL",
+        "stat_pill": "SLEEP INERTIA FOR 90+ MIN",
+        "rate": "+0%",
+        "pause_after": 0.50,
+        "text": "Repeating five-minute snooze loops locks groggy adenosine molecules inside alertness receptors for up to ninety minutes after standing up. Placing your morning alarm across the bedroom saves nearly two hours of mental fog every single workday."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "cyan",
+        "chapter_open": true,
+        "chapter_kicker": "THE CONCLUSION",
+        "chapter_headline": "What These Glitches Prove About Perception",
+        "chapter_tag": "PAYOFF | CONTROLLED HALLUCINATION",
+        "stat_pill": "BRAIN GUESSES YOUR REALITY",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Across all five nightly glitches runs one unifying scientific revelation: human consciousness does not passively read the world through crystal lenses. Your nervous system runs continuous predictive simulations, constantly filling blank darkness with memory guesses until incoming photons or muscles force a correction."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "cyan",
+        "chapter_tag": "PAYOFF | SILENCING FALSE ALARMS",
+        "stat_pill": "STABILIZE CIRCADIAN INPUTS",
+        "rate": "-1%",
+        "pause_after": 0.25,
+        "text": "Consistent bedtimes, cooler rooms around eighteen degrees Celsius, and dim warm lighting before sleep smooth out those neural transition windows dramatically so overlapping dream states stop hijacking your awareness. Yet neuroscientists still marvel at how creatively one three-pound organ simulates entire worlds every midnight."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "cyan",
+        "chapter_tag": "PAYOFF | SUPINE SLEEP HACK",
+        "stat_pill": "SIDE POSITION REDUCES ATONIA",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "Notice one practical takeaway across all five glitches: over sixty percent of waking sleep paralysis and loud hypnic jerks vanish simply by shifting from flat back-sleeping onto your side while keeping bright screens dark thirty minutes prior to resting."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "NEXT EPISODE | YOUR TURN",
+        "stat_pill": "COMMENT GLITCH 1 TO 5",
+        "sfx": "sub",
+        "rate": "+2%",
+        "pause_after": 0.35,
+        "text": "Which of these five nocturnal glitches have you personally experienced—the sudden falling jolt, the whisper inside white noise, or staring into a dark mirror? Comment the number one through five below, hit Subscribe to UnsolvedScience, and watch our investigation into seven daily habits harming your sleep right next."
+      }
+    ]
+  }
+]

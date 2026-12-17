@@ -1,0 +1,60 @@
+name: Alternate-Day Long Science Video Automation
+
+on:
+  schedule:
+    # 13:00 UTC = 06:30 PM IST on Mon, Wed, Fri, Sun (Alternate days)
+    - cron: '0 13 * * 0,1,3,5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-and-upload-long:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install FFmpeg and FreeFont typography
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-freefont-ttf fonts-noto-core
+
+      - name: Install Python dependencies
+        run: |
+          pip install --no-cache-dir edge-tts numpy google-api-python-client google-auth-oauthlib
+
+      - name: Generate 8-10 min English Science Documentary & Upload (Private)
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: private
+        run: |
+          python cloud_run_next.py --mode long --bank long_topics_bank.json --state long_topics_state.json
+
+      - name: Upload rendered Long Video, Thumbnail & Metadata Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: youtube-long-${{ github.run_number }}
+          path: |
+            ready-to-upload-long/**/long_video.mp4
+            ready-to-upload-long/**/thumbnail.jpg
+            ready-to-upload-long/**/youtube_upload_pack.md
+          retention-days: 14
+
+      - name: Commit updated long topic state
+        run: |
+          git config user.name "science-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add long_topics_state.json
+          git commit -m "chore: update generated long documentary state" || echo "No state change"
+          git push || echo "Skip push if no changes"

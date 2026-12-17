@@ -5,6 +5,7 @@ client_secret.json
 *.wav
 *.mp3
 ready-to-upload/
+ready-to-upload-long/
 sample-project/
 horror-reel-work/
 realistic-horror-project/

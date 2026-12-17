@@ -130,11 +130,25 @@ def sfx_wind(sr=SR, dur=4.0):
     e = np.minimum(1, np.minimum(t / 0.8, (dur - t) / 0.8))
     return norm(x * e)
 
+def sfx_sub_drop(sr=SR):
+    n = int(1.8 * sr); t = np.arange(n) / sr
+    f = 95 * np.exp(-t * 2.8) + 28
+    sub = np.sin(2 * np.pi * np.cumsum(f) / sr) * env(n, 0.01, 1.5, curve=2.2)
+    return norm(sub)
+
+
+def sfx_scan_pulse(sr=SR):
+    n = int(0.85 * sr); t = np.arange(n) / sr
+    tone = (np.sin(2 * np.pi * 660 * t) * 0.6 + np.sin(2 * np.pi * 1320 * t) * 0.25)
+    e = np.exp(-t * 6.5) * (1 - np.exp(-t * 140))
+    return norm((tone * e).astype(np.float32))
+
+
 SFX = {"hit": sfx_hit, "stinger": sfx_stinger, "whoosh": sfx_whoosh, "riser": sfx_riser, "knock": sfx_knock,
        "heartbeat": sfx_heartbeat, "thunder": sfx_thunder, "bell": sfx_bell, "boom": sfx_drone_hit,
-       "glass": sfx_glass, "wind": sfx_wind}
+       "glass": sfx_glass, "wind": sfx_wind, "sub_drop": sfx_sub_drop, "scan_pulse": sfx_scan_pulse}
 SFX_GAIN = {"hit": 0.55, "stinger": 0.45, "whoosh": 0.3, "riser": 0.35, "knock": 0.6, "heartbeat": 0.6,
-            "thunder": 0.5, "bell": 0.3, "boom": 0.45, "glass": 0.35, "wind": 0.25}
+            "thunder": 0.5, "bell": 0.3, "boom": 0.45, "glass": 0.35, "wind": 0.25, "sub_drop": 0.42, "scan_pulse": 0.22}
 
 def get_sfx(name, sfx_dir=None):
     """User-supplied file (sfx_dir/<name>.mp3|wav) wins over the synthesized one."""
@@ -161,6 +175,29 @@ def horror_bed(seconds, seed=1, sr=SR):
     eerie = np.sin(2 * np.pi * eerie_f * t + 3 * np.sin(2 * np.pi * 0.25 * t)) * 0.06 * (0.5 + 0.5 * np.sin(2 * np.pi * t / L))
     loop = norm((x + air + eerie).astype(np.float32), 0.8)
     # seamless: crossfade end into start
+    cf = int(1.0 * sr)
+    loop[:cf] = loop[:cf] * np.linspace(0, 1, cf) + loop[-cf:] * np.linspace(1, 0, cf)
+    loop = loop[:-cf]
+    reps = int(math.ceil(seconds * sr / len(loop))) + 1
+    return np.tile(loop, reps)[:int(seconds * sr)]
+
+
+def science_bed(seconds, seed=1, sr=SR):
+    """Seamless atmospheric dark-science pulse bed: warm suspended pad + clockwork shimmer."""
+    L = 32.0; n = int(L * sr); t = np.arange(n) / sr
+    rng = np.random.default_rng(seed)
+    base = rng.choice([55.0, 61.74, 65.41, 73.42])  # A1, B1, C2, D2
+    pad = (
+        np.sin(2 * np.pi * base * t) * 0.48
+        + np.sin(2 * np.pi * base * 1.5 * t + 0.4) * 0.26
+        + np.sin(2 * np.pi * base * 2.25 * t) * 0.14
+        + np.sin(2 * np.pi * base * 3.0 * t) * 0.08
+    )
+    pad *= 0.72 + 0.28 * np.sin(2 * np.pi * t / L * 2)
+    pulse_env = 0.5 + 0.5 * np.sin(2 * np.pi * 1.5 * t)
+    shimmer = np.sin(2 * np.pi * (base * 8) * t) * (pulse_env ** 4) * 0.055
+    air = fft_filter(noise(n, seed + 17), 180, 1100) * (0.45 + 0.35 * np.sin(2 * np.pi * t / L * 3)) * 0.22
+    loop = norm((pad + shimmer + air).astype(np.float32), 0.75)
     cf = int(1.0 * sr)
     loop[:cf] = loop[:cf] * np.linspace(0, 1, cf) + loop[-cf:] * np.linspace(1, 0, cf)
     loop = loop[:-cf]

@@ -11,6 +11,7 @@ import asyncio
 import json
 import math
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -37,7 +38,7 @@ def hf_cmd(*args: str) -> list[str]:
 sys.path.insert(0, SK_SCRIPTS)
 import hk_audio as A
 
-VOICE = "hi-IN-MadhurNeural"
+VOICE = "en-US-AndrewNeural"
 SR = A.SR
 
 ATMO_SCRIPT = """
@@ -83,13 +84,13 @@ def ff_dur(path: str) -> float:
     )
 
 
-async def synth_beat(proj: str, idx: int, b: dict):
+async def synth_beat(proj: str, idx: int, b: dict, voice: str = VOICE):
     raw_mp3 = os.path.join(proj, f"assets/vo_parts/beat_{idx}.mp3")
     wav_path = os.path.join(proj, f"assets/vo_parts/beat_{idx}.wav")
     for attempt in range(4):
         try:
             comm = edge_tts.Communicate(
-                b["text"], VOICE, rate=b["rate"], pitch="+0Hz", boundary="WordBoundary"
+                b["text"], voice, rate=b["rate"], pitch="+0Hz", boundary="WordBoundary"
             )
             words = []
             audio = bytearray()
@@ -146,8 +147,9 @@ async def build_audio(proj: str, cfg: dict):
     )
     concat_files.append(lead_wav)
 
+    voice = cfg.get("voice", VOICE)
     for idx, b in enumerate(cfg["beats"]):
-        wav_path, words, dur = await synth_beat(proj, idx, b)
+        wav_path, words, dur = await synth_beat(proj, idx, b, voice)
         beat_start = cursor
         for w in words:
             all_words.append({
@@ -194,7 +196,11 @@ async def build_audio(proj: str, cfg: dict):
     vo[: min(n, len(vo_raw))] = vo_raw[: min(n, len(vo_raw))]
     vo = A.norm(vo, 0.90)
 
-    bed = A.horror_bed(total, seed=cfg.get("seed", 77), sr=SR) * 0.13
+    is_science = cfg.get("theme", "science") == "science"
+    if is_science:
+        bed = A.science_bed(total, seed=cfg.get("seed", 77), sr=SR) * 0.11
+    else:
+        bed = A.horror_bed(total, seed=cfg.get("seed", 77), sr=SR) * 0.13
     fi = int(0.8 * SR)
     bed[:fi] *= np.linspace(0, 1, fi)
 
@@ -209,15 +215,24 @@ async def build_audio(proj: str, cfg: dict):
     bed[fo:] *= np.linspace(1, 0, n - fo)
 
     sfx = np.zeros(n, np.float32)
-    place(sfx, A.sfx_hit(SR), 0.15, 0.28)
-    place(sfx, A.sfx_bell(SR), beat_ranges["setup"]["start"] + 1.0, 0.18)
-    place(sfx, A.sfx_wind(SR, 2.8), beat_ranges["escalate"]["start"] + 0.5, 0.24)
-    place(sfx, A.sfx_knock(SR, 3), beat_ranges["escalate"]["start"] + 2.8, 0.34)
-    place(sfx, A.sfx_heartbeat(SR, 3), beat_ranges["panic"]["start"], 0.34)
-    place(sfx, A.sfx_riser(SR, 3.0), beat_ranges["twist"]["start"] + 1.6, 0.26)
-    place(sfx, A.sfx_stinger(SR), beat_ranges["twist"]["end"] - 0.65, 0.52)
-    place(sfx, A.sfx_hit(SR), beat_ranges["twist"]["end"] - 0.60, 0.46)
-    place(sfx, A.sfx_whoosh(SR, 0.8), beat_ranges["cta"]["start"], 0.18)
+    if is_science:
+        place(sfx, A.sfx_sub_drop(SR), 0.12, 0.30)
+        place(sfx, A.sfx_scan_pulse(SR), beat_ranges["setup"]["start"] + 0.4, 0.18)
+        place(sfx, A.sfx_whoosh(SR, 0.7), beat_ranges["escalate"]["start"], 0.18)
+        place(sfx, A.sfx_scan_pulse(SR), beat_ranges["panic"]["start"] + 0.2, 0.20)
+        place(sfx, A.sfx_riser(SR, 2.2), max(0.0, beat_ranges["twist"]["start"] - 1.0), 0.22)
+        place(sfx, A.sfx_sub_drop(SR), beat_ranges["twist"]["end"] - 0.75, 0.38)
+        place(sfx, A.sfx_whoosh(SR, 0.8), beat_ranges["cta"]["start"], 0.16)
+    else:
+        place(sfx, A.sfx_hit(SR), 0.15, 0.28)
+        place(sfx, A.sfx_bell(SR), beat_ranges["setup"]["start"] + 1.0, 0.18)
+        place(sfx, A.sfx_wind(SR, 2.8), beat_ranges["escalate"]["start"] + 0.5, 0.24)
+        place(sfx, A.sfx_knock(SR, 3), beat_ranges["escalate"]["start"] + 2.8, 0.34)
+        place(sfx, A.sfx_heartbeat(SR, 3), beat_ranges["panic"]["start"], 0.34)
+        place(sfx, A.sfx_riser(SR, 3.0), beat_ranges["twist"]["start"] + 1.6, 0.26)
+        place(sfx, A.sfx_stinger(SR), beat_ranges["twist"]["end"] - 0.65, 0.52)
+        place(sfx, A.sfx_hit(SR), beat_ranges["twist"]["end"] - 0.60, 0.46)
+        place(sfx, A.sfx_whoosh(SR, 0.8), beat_ranges["cta"]["start"], 0.18)
 
     hop = int(0.02 * SR)
     vo_env = np.abs(vo[: (n // hop) * hop].reshape(-1, hop)).max(axis=1)
@@ -254,9 +269,10 @@ def write_composition(proj: str, cfg: dict, total: float, words: list, beats: di
         else:
             groups_words.append(cur)
 
-    danger = set(cfg.get("danger_words", []))
-    clue = set(cfg.get("clue_words", []))
-    cta = {"कमेंट", "लिखें", "बताएं", "सब्सक्राइब", "शहर"}
+    danger = {w.lower() for w in cfg.get("danger_words", [])}
+    clue = {w.lower() for w in cfg.get("clue_words", [])}
+    cta = {"कमेंट", "लिखें", "बताएं", "सब्सक्राइब", "शहर", "comment", "yes", "no", "subscribe", "watch", "below"}
+    cta.update(w.lower() for w in cfg.get("cta_words", []))
 
     groups = []
     for gi, chunk in enumerate(groups_words):
@@ -276,8 +292,9 @@ def write_composition(proj: str, cfg: dict, total: float, words: list, beats: di
         for wi, w in enumerate(g["words"]):
             wid = f"{g['id']}-w{wi}"
             t = w["text"]
+            norm_t = re.sub(r"[^\w%]", "", t.lower())
             spans.append(f'      <span id="{wid}" class="cap-word">{t}</span>')
-            col = "#EF4444" if t in danger else ("#22D3EE" if t in cta else ("#F59E0B" if t in clue else "#FFFFFF"))
+            col = "#EF4444" if norm_t in danger else ("#22D3EE" if norm_t in cta else ("#F59E0B" if norm_t in clue else "#FFFFFF"))
             w_ent.append({"id": f"#{wid}", "start": w["start"], "end": w["end"], "hiCol": col})
         divs.append(f'    <div id="{g["id"]}" class="cap-group">\n' + "\n".join(spans) + "\n    </div>")
         js_groups.append({"id": f"#{g['id']}", "start": g["start"], "end": g["end"], "words": w_ent})
@@ -437,7 +454,7 @@ def write_composition(proj: str, cfg: dict, total: float, words: list, beats: di
         <div id="p2-crimson" class="crimson-tint" data-layout-allow-overlap></div>
       </div>
       <div id="p2-cta" class="shot-layer clip" data-start="{cta_loc}" data-duration="{round(p2_dur - cta_loc, 3)}">
-        <img id="p2-img-cta" class="shot-img" src="assets/scenes/aarav_anchor.jpg" alt="Aarav CTA" />
+        <img id="p2-img-cta" class="shot-img" src="assets/scenes/{cfg.get('cta_img', cfg['p1_imgs'][0])}" alt="Science CTA" />
         <div class="night-blue" data-layout-allow-overlap></div>
       </div>
     </div>
@@ -498,7 +515,7 @@ def write_composition(proj: str, cfg: dict, total: float, words: list, beats: di
         f.write(part2_html)
 
     index_html = f"""<!doctype html>
-<html lang="hi">
+<html lang="{cfg.get('lang', 'en')}">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=1080, height=1920" />
@@ -538,8 +555,11 @@ async def run_pipeline(cfg_path: str, out_dir: str):
         subprocess.run(hf_cmd("init", proj, "--skip-skills", "--skill=hyperframes"), check=True)
     os.makedirs(os.path.join(proj, "assets", "scenes"), exist_ok=True)
     os.makedirs(os.path.join(proj, "assets", "fonts"), exist_ok=True)
-    for fn in os.listdir(SHARED_SCENES):
-        shutil.copy2(os.path.join(SHARED_SCENES, fn), os.path.join(proj, "assets", "scenes", fn))
+    sci_scenes_dir = os.path.join(ROOT, "shared_assets", "science_scenes")
+    for src_dir in (SHARED_SCENES, sci_scenes_dir):
+        if os.path.isdir(src_dir):
+            for fn in os.listdir(src_dir):
+                shutil.copy2(os.path.join(src_dir, fn), os.path.join(proj, "assets", "scenes", fn))
     for fn in os.listdir(SHARED_FONTS):
         shutil.copy2(os.path.join(SHARED_FONTS, fn), os.path.join(proj, "assets", "fonts", fn))
 
@@ -555,10 +575,13 @@ async def run_pipeline(cfg_path: str, out_dir: str):
         f.write(
             f"# YouTube Shorts Upload Pack\n\n"
             f"- **Video File:** `{out_mp4}` ({total}s, 1080x1920, 30 fps)\n"
+            f"- **Category:** Science & Technology (`{cfg.get('category_id', '28')}`)\n"
+            f"- **Language:** `{cfg.get('lang', 'en')}`\n"
             f"- **Title:** {cfg.get('yt_title', cfg['hook_pill'])}\n"
+            f"- **Tags:** {', '.join(cfg.get('yt_tags', []))}\n"
             f"- **Description:**\n{cfg.get('yt_description', '')}\n\n"
             f"- **Pinned Comment CTA:** {cfg.get('cta_kicker', '')} — {cfg.get('cta_main', '')}\n"
-            f"- **Feb 2027 YouTube Studio Disclosure:** Set **Altered or synthetic content** -> **Yes** (photorealistic AI visuals).\n"
+            f"- **Feb 2027 YouTube Studio Disclosure:** Set **Altered or synthetic content** -> **Yes** if photorealistic AI visuals are included.\n"
         )
     print(f"RENDER_DONE={out_mp4}")
 
