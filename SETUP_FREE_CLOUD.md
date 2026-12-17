@@ -3,7 +3,7 @@
 ## Option 1: Free Cloud Automation (GitHub Actions + Free YouTube Data API v3)
 Runs 3x daily for Shorts (**9:00 AM, 2:00 PM & 8:00 PM IST**, `30 3,8,14 * * *` UTC) and alternate days for 8–10 min Long Videos (**6:30 PM IST** Mon/Wed/Fri/Sun, `0 13 * * 0,1,3,5` UTC) on GitHub's cloud servers even when your PC is turned off.
 
-- **Cost:** `$0` (GitHub Actions gives unlimited free minutes on public repos like `slnsurajkrsuman-maker/ai-youtube-shorts`; Google YouTube Data API v3 gives `10,000` free quota units/day = ~6 free video uploads/day).
+- **Cost:** `$0` (GitHub Actions gives `2,000` free minutes/month on private repos like `slnsurajkrsuman-maker/ai-youtube-shorts`, and our 3x Shorts + alternate-day Long schedule uses ~460–520 mins/month; Google YouTube Data API v3 gives `10,000` free quota units/day = ~6 free video uploads/day).
 - **Feb 2027 Policy Safe & Public by Default:** Uploads default to **Public** (`YT_PRIVACY: public`) with `containsSyntheticMedia: true` set automatically via YouTube Data API v3.
 
 ### 5-Minute Setup

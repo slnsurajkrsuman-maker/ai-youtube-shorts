@@ -8,7 +8,7 @@
   - `1` 9-minute Long Documentary scheduled: `JPSMLdmqB7k` (*"7 Everyday Habits Science Says Are Slowly Harming You"*, `PT9M5S`, HD `1920x1080`, `publishAt: 2026-12-18T04:30:00Z` / 10:00 AM IST).
   - `1` verified English Science Short waiting in Studio (`Private`): `RzGwvBb2_R8` (*"Why You Should NEVER Hold In a Sneeze"*, `PT37S`).
   - **Urgent Manual Studio Fix:** Channel-level `brandingSettings.channel.keywords` still contain `AnimationRelates` / `stickman animation` spam keywords. Replace them in **YouTube Studio → Settings → Channel → Basic info → Keywords** with: `dark science, unsolved science, human body facts, sleep science, brain glitches, psychology facts, science mysteries`.
-- **Connected GitHub Automation (`https://github.com/slnsurajkrsuman-maker/ai-youtube-shorts` — Public / Unlimited Free Minutes):**
+- **Connected GitHub Automation (`https://github.com/slnsurajkrsuman-maker/ai-youtube-shorts` — Private Repo / 2,000 Free Actions Mins/Mo):**
   - `Daily YouTube Shorts Cloud Automation` (`daily_shorts.yml`): 3 daily English Shorts (`9:00 AM`, `2:00 PM`, `8:00 PM IST`), default **`Public`** + automatic `containsSyntheticMedia: true`.
   - `Alternate-Day Long Science Video Automation` (`alternate_long.yml`): Mon / Wed / Fri / Sun (`6:30 PM IST`), 8–10 min English Documentaries (`1920x1080`), default **`Public`** + automatic `containsSyntheticMedia: true`.
   - **Queue State:** Next Short = `sci_faces_dark`; Next Long Documentary = `ep_long_02_brain_glitches`.
@@ -55,6 +55,7 @@
   - **Days 1–30 (`20 → 150–400 subs`):** Focus strictly on fixing channel keywords, shipping **3 clean `34–40s` Shorts/day**, and pushing Short Average View Duration above **`75%` (~27s+)** and Long retention past **35–45%** (`~3.5–4.0` mins per view). Expect many Shorts to plateau around `300–2,000` views while YouTube learns your English Science audience.
   - **Days 31–60 (`400 → 1,000+ subs`):** Identify your **top 2 winning sub-niches** from YouTube Studio Retention graphs (e.g., Sleep Glitches vs Body Myths) and double down on Sequels (`Part 2`, `Deep Dive`) using the **Linked Related Video** setting inside YouTube Studio Shorts editor (funnels Shorts clicks directly into your `9-min` Long Videos).
   - **Days 61–90+ (Watch-Hour Compounding):** Aim for `1–2` breakout Shorts (`50k–250k+` views) feeding `5,000–20,000+` clicks into high-retention 9-minute episodes, steadily building toward the **`8,000` watch-hour** YPP path faster than chasing `20M` Shorts views alone.
-- **Compliance Checklist:**
+- **Compliance & Budget Checklist (`$0`):**
+  - **GitHub Private Quota:** ~`4.1 min` per Short (`50144957018` benchmark) × `3/day` × `30` + ~`15` alternate-day Long runs (`~6–10 min` each) = `~460–520` mins/month, comfortably inside the `2,000` free private-repo mins/month.
   - Zero static slideshows (all renders use continuous camera motion, glowing overlays, and word-synced typography).
   - Automatic `containsSyntheticMedia: true` on API uploads (`Public` default) + zero recycled `AnimationRelates` tags.
