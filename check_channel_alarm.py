@@ -337,12 +337,31 @@ def main():
     ap.add_argument("--repo", default=DEFAULT_REPO)
     ap.add_argument("--test-alarm", action="store_true")
     ap.add_argument("--no-sound", action="store_true")
+    ap.add_argument("--no-cleanup", action="store_true")
     args = ap.parse_args()
 
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     now_ist = ist_now()
     report = evaluate_report(args.repo, token, now_ist, test_alarm=args.test_alarm)
+    cleanup_res = None
+    if args.mode == "local-alarm" and not args.no_cleanup:
+        try:
+            import cleanup_published_storage as CPS
+            cleanup_res = CPS.cleanup_local(max_age_hours=2.5, dry_run=False)
+        except Exception as exc:
+            cleanup_res = {"error": str(exc)}
+
     md = format_markdown(report)
+    if cleanup_res is not None:
+        if "error" in cleanup_res:
+            md += f"\n## Local Storage Cleanup (>= 2.5h)\n- Error: {cleanup_res['error']}\n"
+        else:
+            deleted_names = ", ".join(x["path"] for x in cleanup_res.get("deleted", [])) or "none"
+            md += (
+                f"\n## Local Storage Cleanup (>= 2.5h, Social Touched: NEVER)\n"
+                f"- Deleted `{len(cleanup_res.get('deleted', []))}` published/test folders ({deleted_names}), "
+                f"reclaimed **`{cleanup_res.get('reclaimed_mb', 0.0)} MB`**.\n"
+            )
 
     out_dir = os.path.join(ROOT, "progress_reports")
     os.makedirs(out_dir, exist_ok=True)

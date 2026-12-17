@@ -50,7 +50,7 @@ jobs:
             ready-to-upload-long/**/long_video.mp4
             ready-to-upload-long/**/thumbnail.jpg
             ready-to-upload-long/**/youtube_upload_pack.md
-          retention-days: 14
+          retention-days: 1
 
       - name: Commit updated long topic state
         run: |

@@ -77,6 +77,18 @@ def main():
         if meta.get("thumbnail_path") and os.path.exists(meta["thumbnail_path"]):
             cmd.extend(["--thumbnail", meta["thumbnail_path"]])
         subprocess.run(cmd, check=True)
+        with open(os.path.join(out_dir, ".uploaded.json"), "w", encoding="utf-8") as uf:
+            json.dump(
+                {
+                    "topic_id": topic["id"],
+                    "mode": args.mode,
+                    "title": meta["title"],
+                    "privacy": (os.environ.get("YT_PRIVACY") or "public").strip() or "public",
+                    "uploaded_at_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                },
+                uf,
+                indent=2,
+            )
     else:
         print(f"YT secrets not configured — saved {out_name} as workflow artifact only.")
 
