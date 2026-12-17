@@ -13,7 +13,22 @@ import os
 import subprocess
 import sys
 
+ROOT = os.path.dirname(os.path.abspath(__file__))
+TOKEN_META_PATH = os.path.join(ROOT, "token_meta.json")
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
+
+
+def record_token_meta(mode: str = "testing_7day"):
+    """Update non-secret OAuth refresh timestamp for 5-day pre-expiry alerting."""
+    payload = {
+        "oauth_last_refreshed_utc": datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),
+        "mode": mode,
+        "warn_after_days": 5.0,
+        "expires_after_days": 7.0,
+        "renew_command": "python upload_youtube.py --auth-only --client-secrets client_secret.json --sync-gh-repo slnsurajkrsuman-maker/ai-youtube-shorts",
+    }
+    with open(TOKEN_META_PATH, "w", encoding="utf-8") as mf:
+        json.dump(payload, mf, indent=2)
 
 
 def _save_token_cache(token_path: str, creds):
@@ -92,6 +107,7 @@ def get_credentials(client_secrets: str | None = None, token_file: str = "yt_tok
     flow = InstalledAppFlow.from_client_secrets_file(client_secrets, SCOPES)
     creds = flow.run_local_server(port=0, prompt="consent")
     _save_token_cache(token_file, creds)
+    record_token_meta()
     print(f"OAuth login succeeded. Credentials cached securely to {token_file} (gitignored).")
     return creds
 
@@ -177,6 +193,7 @@ def upload_short(
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--auth-only", action="store_true")
+    ap.add_argument("--check-token-only", action="store_true", help="Verify refresh token exchanges cleanly without uploading")
     ap.add_argument("--client-secrets", default="client_secret.json")
     ap.add_argument("--token-file", default="yt_token.json")
     ap.add_argument("--sync-gh-repo", default=None, help="Optional owner/repo to upload OAuth secrets via gh CLI")
@@ -193,8 +210,12 @@ def main():
     args = ap.parse_args()
 
     creds = get_credentials(args.client_secrets, token_file=args.token_file)
+    if args.check_token_only:
+        print(f"OAUTH_TOKEN_VALID={bool(creds and creds.token)}")
+        return
     if args.sync_gh_repo:
         sync_github_secrets(args.sync_gh_repo, creds)
+        record_token_meta()
     if args.auth_only:
         return
     if not args.video:

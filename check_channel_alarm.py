@@ -240,6 +240,36 @@ def evaluate_report(repo: str, token: str | None, now_ist: datetime.datetime, te
         if "FAILURE" in (iss.get("title") or "").upper() or "ALERT" in (iss.get("title") or "").upper():
             alerts.append(f"Open GitHub alert #{iss.get('number')}: {iss.get('title')} ({iss.get('html_url')})")
 
+    # Watchdog for Google OAuth 7-day Testing token expiry & live refresh health
+    meta_path = os.path.join(ROOT, "token_meta.json")
+    if os.path.exists(meta_path):
+        try:
+            tm = json.load(open(meta_path, encoding="utf-8"))
+            if tm.get("mode", "testing_7day").startswith("testing"):
+                ref_dt = datetime.datetime.fromisoformat(tm["oauth_last_refreshed_utc"].replace("Z", "+00:00"))
+                age_days = (datetime.datetime.now(datetime.timezone.utc) - ref_dt).total_seconds() / 86400.0
+                warn_days = float(tm.get("warn_after_days", 5.0))
+                exp_days = float(tm.get("expires_after_days", 7.0))
+                if age_days >= warn_days:
+                    alerts.append(
+                        f"YouTube OAuth Testing token is {age_days:.1f}/{exp_days:.0f} days old — renew BEFORE Day 7: `{tm.get('renew_command', '')}`"
+                    )
+        except Exception as exc:
+            warnings.append(f"token_meta.json check error: {exc}")
+
+    if os.environ.get("YT_REFRESH_TOKEN") or os.path.exists(os.path.join(ROOT, "yt_token.json")):
+        try:
+            import upload_youtube as UY
+            creds = UY.get_credentials(token_file=os.path.join(ROOT, "yt_token.json"))
+            if not (creds and creds.token):
+                alerts.append("YouTube OAuth token failed refresh — renew YT_REFRESH_TOKEN immediately.")
+        except Exception as exc:
+            msg = str(exc)
+            if "not allowed by policy" in msg.lower() or "getaddrinfo" in msg.lower():
+                warnings.append(f"OAuth live ping skipped in offline sandbox ({msg}).")
+            else:
+                alerts.append(f"YouTube OAuth token refresh FAILED: {msg}")
+
     if q["shorts_remaining"] == 0:
         alerts.append("Shorts topic queue is EMPTY (`cloud_topics_bank.json`). Add new topics immediately.")
     elif q["shorts_remaining"] <= 2:
@@ -351,7 +381,7 @@ def trigger_google_calendar_alarm(now_ist: datetime.datetime, report: dict) -> s
     summary_tag = "[FAILURE ALERT] @UnsolvedScience_Suraj"
     try:
         today_raw = subprocess.check_output(
-            ["gcalendar", "readonly", "today", "--timezone", "Asia/Kolkata", "--json"],
+            ["gcalendar", "readonly", "today", "--json"],
             text=True,
             timeout=15,
         )
@@ -368,7 +398,6 @@ def trigger_google_calendar_alarm(now_ist: datetime.datetime, report: dict) -> s
         out = subprocess.check_output(
             [
                 "gcalendar", "mutate", "create",
-                "--timezone", "Asia/Kolkata",
                 "--summary", summary_tag,
                 "--start", start_dt.isoformat(),
                 "--end", end_dt.isoformat(),

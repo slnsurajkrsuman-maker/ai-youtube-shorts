@@ -24,10 +24,17 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Install Python OAuth client
+        run: |
+          pip install --no-cache-dir google-api-python-client google-auth-oauthlib
+
       - name: Run Progress & Failure Monitor
         id: monitor
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           python check_channel_alarm.py --mode cloud-report
 
