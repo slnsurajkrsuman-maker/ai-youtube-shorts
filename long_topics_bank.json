@@ -21,9 +21,42 @@
       "unsolvedscience"
     ],
     "yt_description": "Most people think dangerous habits require reckless choices. In reality, quiet biological damage often comes from harmless routines we repeat every morning and night without thinking.\n\nIn this documentary breakdown, we trace the physics, anatomy, and neurology behind 7 everyday habits — starting from cotton buds in your ears all the way to the 2:00 AM circadian trap shutting down your deep neural recovery.\n\n{CHAPTERS}\n\nWhich habit surprised you most (1 through 7)? Comment the number below, and Subscribe to @unsolvedscience_suraj for 3 daily Shorts and new 9-minute science deep dives every Monday, Wednesday, Friday, and Sunday!\n\n#science #unsolvedscience #humanbody #neuroscience #habits #sleep",
-    "danger_words": ["damage", "rupture", "harming", "toxic", "crash", "fracture", "suppressed", "warning", "fungus", "microplastics", "strain", "never"],
-    "clue_words": ["160", "24", "480", "50%", "27", "30%", "cortisol", "adenosine", "melatonin", "eardrum", "keratin", "brain"],
-    "cta_words": ["comment", "subscribe", "number", "seven", "watch", "below"],
+    "danger_words": [
+      "damage",
+      "rupture",
+      "harming",
+      "toxic",
+      "crash",
+      "fracture",
+      "suppressed",
+      "warning",
+      "fungus",
+      "microplastics",
+      "strain",
+      "never"
+    ],
+    "clue_words": [
+      "160",
+      "24",
+      "480",
+      "50%",
+      "27",
+      "30%",
+      "cortisol",
+      "adenosine",
+      "melatonin",
+      "eardrum",
+      "keratin",
+      "brain"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "number",
+      "seven",
+      "watch",
+      "below"
+    ],
     "segments": [
       {
         "img": "sci_cochlea_sound.jpg",
@@ -93,7 +126,7 @@
         "stat_pill": "USE OUTER TOWEL ONLY",
         "sfx": "sub",
         "rate": "+1%",
-        "pause_after": 0.50,
+        "pause_after": 0.5,
         "text": "Shoving a cotton swab inward rams nearly half of that wax past the hairy outer canal directly onto the paper-thin eardrum, packing concrete plugs and risking microscopic scratches or perforation. Wipe only the visible outer fold with a damp cloth instead."
       },
       {
@@ -132,7 +165,7 @@
         "chapter_tag": "HABIT 02 | DOCUMENTED TRAUMA",
         "stat_pill": "EUSTACHIAN & THROAT STRESS",
         "rate": "+0%",
-        "pause_after": 0.50,
+        "pause_after": 0.5,
         "text": "That trapped shockwave shoots sideways up your Eustachian tubes toward your middle ears and rattles fragile throat membranes. Medical journals have documented ruptured eardrums, torn back-of-the-throat tissue, and burst eye capillaries from one stifled sneeze. Let it out safely into your elbow."
       },
       {
@@ -172,7 +205,7 @@
         "chapter_tag": "HABIT 03 | ALLERGEN MULTIPLIER",
         "stat_pill": "DUST MITE HUMIDITY > 65%",
         "rate": "+0%",
-        "pause_after": 0.50,
+        "pause_after": 0.5,
         "text": "Microbiology adds a second quiet drawback inside damp bedding: microscopic pillow dust mites thrive whenever trapped surface moisture stays high overnight. Switching to a dry pillowcase and spending just two minutes cool-drying hair roots eliminates fungal humidity loops before your head even hits the bed."
       },
       {
@@ -211,7 +244,7 @@
         "chapter_tag": "HABIT 04 | HIDDEN SLEEP STEAL",
         "stat_pill": "25% CAFFEINE LEFT AT 12 HRS",
         "rate": "-1%",
-        "pause_after": 0.50,
+        "pause_after": 0.5,
         "text": "Worse still, sleep polysomnography studies prove that afternoon stimulants quietly shave down deep restorative delta wave power even in people who fall asleep instantly. Rehydrating with electrolytes first while waiting one hour gives natural cortisol time to peak cleanly without afternoon brain fog."
       },
       {
@@ -251,7 +284,7 @@
         "chapter_tag": "HABIT 05 | CERVICAL REMODELING",
         "stat_pill": "2-HOUR DAILY PHONE TILT",
         "rate": "-1%",
-        "pause_after": 0.50,
+        "pause_after": 0.5,
         "text": "Spinal ligaments exhibit physical creep: hold curved joints under sustained pull for several hours daily, and deep neck extensors adaptively lengthen while front chest muscles tighten permanently. Setting recurring hourly posture resets keeps intervertebral discs hydrated all afternoon."
       },
       {
@@ -290,7 +323,7 @@
         "chapter_tag": "HABIT 06 | HOT CUP COATINGS",
         "stat_pill": "70C WATER + PLASTIC FILM",
         "rate": "-1%",
-        "pause_after": 0.50,
+        "pause_after": 0.5,
         "text": "Even innocent paper takeaway coffee cups rely on a razor-thin inner polyethylene or wax barrier sealed at high heat. Once water above seventy degrees Celsius softens that inner plastic liner, microscopic fibers detach steadily with every gentle swirl before reaching your bloodstream."
       },
       {
@@ -330,7 +363,7 @@
         "chapter_tag": "HABIT 07 | CEREBRAL GLIAL WASH",
         "stat_pill": "CSF CHANNELS WIDEN 60%",
         "rate": "-1%",
-        "pause_after": 0.50,
+        "pause_after": 0.5,
         "text": "During proper uninterrupted slow-wave sleep, human glial cells actually shrink temporarily, opening cerebrospinal fluid channels roughly sixty percent wider to sweep out accumulated neurotoxic metabolic byproducts. Keeping screens dark for thirty minutes before sleep protects your brain's nightly maintenance crew completely."
       },
       {
@@ -361,7 +394,7 @@
         "stat_pill": "COMMENT 1 TO 7 BELOW",
         "sfx": "sub",
         "rate": "+2%",
-        "pause_after": 0.30,
+        "pause_after": 0.3,
         "text": "Tell us honestly: which of these seven habits were you still doing today? Comment the number one through seven below to compare notes with others, hit Subscribe so you do not miss our next investigation into the five terrifying glitches your brain creates at night, and we will see you inside that episode."
       }
     ]
@@ -388,9 +421,34 @@
       "unsolvedscience"
     ],
     "yt_description": "Have you ever felt a free-fall drop right as you fell asleep, heard your name in fan noise, or seen shapes warp in a dark bedroom? None of those experiences are random—each one comes from specific survival wiring inside your sleeping brain.\n\n{CHAPTERS}\n\nWhich of these 5 glitches have you experienced personally? Comment the number 1 through 5 below, and Subscribe to @unsolvedscience_suraj!\n\n#neuroscience #darkscience #sleep #psychology #unsolvedscience",
-    "danger_words": ["terrifying", "paralyzed", "hallucination", "monster", "drop", "panic", "trapped", "alarm"],
-    "clue_words": ["hypnic", "jerk", "rem", "atonia", "pareidolia", "troxler", "gamma", "brainstem"],
-    "cta_words": ["comment", "subscribe", "number", "five", "experienced", "below"],
+    "danger_words": [
+      "terrifying",
+      "paralyzed",
+      "hallucination",
+      "monster",
+      "drop",
+      "panic",
+      "trapped",
+      "alarm"
+    ],
+    "clue_words": [
+      "hypnic",
+      "jerk",
+      "rem",
+      "atonia",
+      "pareidolia",
+      "troxler",
+      "gamma",
+      "brainstem"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "number",
+      "five",
+      "experienced",
+      "below"
+    ],
     "segments": [
       {
         "img": "sci_brain_neural.jpg",
@@ -410,7 +468,7 @@
         "sfx": "riser",
         "rate": "+0%",
         "pitch": "+0Hz",
-        "pause_after": 0.40,
+        "pause_after": 0.4,
         "text": "For centuries, people blamed shadows, curses, or haunted bedrooms, yet high-speed neuroscience tells a far stranger story. Over the next nine minutes, you'll see why dark mirrors distort reflections, how to snap out of frozen sleep paralysis in seconds, and why morning snooze alarms bend clock time."
       },
       {
@@ -440,7 +498,7 @@
         "chapter_tag": "BASELINE | EEG WAVE SHIFT",
         "stat_pill": "BETA TO THETA TRANSITION",
         "rate": "+0%",
-        "pause_after": 0.40,
+        "pause_after": 0.4,
         "text": "Within ninety seconds on EEG scans, alert beta waves drop into slow theta ripples. Stress or caffeine stalls half that circuit, blending waking fear into dream chemistry."
       },
       {
@@ -661,9 +719,38 @@
       "dark science"
     ],
     "yt_description": "Why do entire years feel faster after twenty, why does a wall clock freeze for an extra second when you look at it, and why do hours disappear in memory?\n\nIn this 6-minute documentary, Host Suraj breaks down 5 neurological and physical mechanisms behind everyday time illusions — and the simple memory-anchoring habit that slows your week back down.\n\n{CHAPTERS}\n\nWhich time glitch happens to you every week (1 through 5)? Comment the number below, and Subscribe to @UnsolvedScience_Suraj for adaptive daily Shorts and 5–8 minute science deep dives every alternate day!\n\n#science #neuroscience #time #psychology #unsolvedscience #brain",
-    "danger_words": ["freeze", "vanish", "erase", "warning", "blind", "misfire", "danger", "overload", "autopilot", "trap"],
-    "clue_words": ["saccade", "200", "chronostasis", "hippocampus", "dopamine", "deja", "novelty", "clock", "memory", "brain"],
-    "cta_words": ["comment", "subscribe", "number", "week", "below", "watch"],
+    "danger_words": [
+      "freeze",
+      "vanish",
+      "erase",
+      "warning",
+      "blind",
+      "misfire",
+      "danger",
+      "overload",
+      "autopilot",
+      "trap"
+    ],
+    "clue_words": [
+      "saccade",
+      "200",
+      "chronostasis",
+      "hippocampus",
+      "dopamine",
+      "deja",
+      "novelty",
+      "clock",
+      "memory",
+      "brain"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "number",
+      "week",
+      "below",
+      "watch"
+    ],
     "segments": [
       {
         "img": "sci_cosmic_paradox.jpg",
@@ -720,7 +807,7 @@
         "chapter_tag": "ILLUSION 01 | REAL-WORLD TEST",
         "stat_pill": "WORKS WITH PHONE TIMERS TOO",
         "rate": "+0%",
-        "pause_after": 0.40,
+        "pause_after": 0.4,
         "text": "Psychologist Kielan Yarrow even confirmed chronostasis shifts your perception by roughly two hundred milliseconds every single time you shift eyes rapidly between mirrors, speedometers, or glowing alarm screens."
       },
       {
@@ -759,7 +846,7 @@
         "chapter_tag": "ILLUSION 02 | THE HABIT REMEDY",
         "stat_pill": "MICRO-NOVELTY SLOWS MEMORY",
         "rate": "+0%",
-        "pause_after": 0.40,
+        "pause_after": 0.4,
         "text": "Adult routines hand your brain predictable commutes and identical screens, so the hippocampus merges weeks into one compressed summary. Changing one daily walk or learning one unfamiliar skill restores lost perceived time."
       },
       {
@@ -798,7 +885,7 @@
         "chapter_tag": "ILLUSION 03 | COMMENTARY DRIVING FIX",
         "stat_pill": "AUDIO NARRATION RE-ENGAGES CORTEX",
         "rate": "+0%",
-        "pause_after": 0.40,
+        "pause_after": 0.4,
         "text": "Driving safety instructors call the rescue trick commentary driving: quietly naming upcoming turns and hazards aloud forces prefrontal attention back online immediately whenever tired eyes start glazing over."
       },
       {
@@ -838,7 +925,7 @@
         "chapter_tag": "ILLUSION 04 | HEALTHY CORTEX SIGNAL",
         "stat_pill": "PROOF OF WORKING FACT-CHECKER",
         "rate": "+0%",
-        "pause_after": 0.40,
+        "pause_after": 0.4,
         "text": "Brain-scan experiments confirm that healthy young adults feel deja vu more often than older brains, precisely because an active frontal lobe catches false familiarity conflicts before memory rewrites itself."
       },
       {
@@ -878,7 +965,7 @@
         "chapter_tag": "ILLUSION 05 | CIRCADIAN PROTECTION",
         "stat_pill": "PROTECTS MELATONIN & SLEEP",
         "rate": "-1%",
-        "pause_after": 0.40,
+        "pause_after": 0.4,
         "text": "When vivid neon thumbnails turn flat charcoal gray, striatal reward loops lose half their urgency within ninety seconds, protecting both your deep sleep onset and tomorrow morning memory recall."
       },
       {
@@ -910,6 +997,2400 @@
         "rate": "+0%",
         "pause_after": 0.35,
         "text": "I'm Suraj — which of these five time glitches hits you every week: frozen clocks, vanishing years, autopilot drives, deja vu, or disappearing phone hours? Comment one through five below, subscribe to UnsolvedScience, and watch Why Your Brain Glitches Right Before Sleep right next."
+      }
+    ]
+  },
+  {
+    "id": "ep_long_04_body_defenses",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "category_id": "28",
+    "seed": 304,
+    "thumbnail_img": "sci_sneeze_pressure.jpg",
+    "thumb_kicker": "SURVIVAL ANATOMY",
+    "thumb_line1": "6 WEIRD BODY GLITCHES",
+    "thumb_line2": "SAVING YOUR LIFE",
+    "yt_title": "6 Weird Things Your Body Does That Actually Save Your Life",
+    "yt_tags": [
+      "human body facts",
+      "biology mysteries",
+      "weird body reflexes",
+      "unsolvedscience",
+      "science documentary"
+    ],
+    "yt_description": "Why do fingers wrinkle in water, ears whistle silently, fevers rise painfully, and muscles shiver uncontrollably?\n\nIn this 6-minute documentary, Host Suraj explains 6 strange biological defenses quietly protecting your survival every day.\n\n{CHAPTERS}\n\nWhich defense surprised you most (1 through 6)? Comment the number below, and Subscribe to @UnsolvedScience_Suraj!\n\n#science #humanbody #biology #unsolvedscience",
+    "danger_words": [
+      "danger",
+      "overload",
+      "damage",
+      "crash",
+      "fracture",
+      "warning",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "neurons",
+      "melatonin",
+      "sleep",
+      "dopamine",
+      "cortisol",
+      "physics"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "number",
+      "below",
+      "watch"
+    ],
+    "segments": [
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "cyan",
+        "chapter_tag": "INTRO | BUILT-IN SURVIVAL CODE",
+        "stat_pill": "6 HIDDEN DEFENSE MECHANISMS",
+        "rate": "+1%",
+        "pause_after": 0.22,
+        "text": "Most strange quirks inside the human body feel like embarrassing software errors—like random sneezes, sudden shivers, or wrinkled fingers inside a warm bath."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "INTRO | HOST SURAJ INVESTIGATION",
+        "stat_pill": "EVERY QUIRK HAS A PURPOSE",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "I'm Suraj on UnsolvedScience, and anatomy proves nearly every annoying reflex hides a sharp evolutionary safety system. Here are six daily glitches literally keeping you alive.",
+        "sfx": "sub"
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "crimson",
+        "chapter_tag": "DEFENSE 01 | HIGH-VELOCITY BLAST",
+        "stat_pill": "160 KM/H AIRWAY CLEARANCE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Defense one clears lethal invaders at jet speed. When nasal sensors spot dust or viral droplets, lung pressure compresses tightly before blasting clear up to one hundred sixty kilometers per hour.",
+        "chapter_open": true,
+        "chapter_kicker": "DEFENSE 01 / 06",
+        "chapter_headline": "The 160 KM/H Sneeze Cannon"
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "DEFENSE 01 | MUCOCILIARY SHIELD",
+        "stat_pill": "40,000 MICRO-DROPLETS CLEARED",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "When viruses cling inside wet sinus linings, forceful sneezes strip contaminated mucus clear before viral particles colonize deeper bronchial tissue overnight."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "amber",
+        "chapter_tag": "DEFENSE 01 | PRESSURE HAZARD",
+        "stat_pill": "NEVER PINCH YOUR NOSE",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Pinching your nostrils mid-blast forces massive twenty-four-times pressure backward up eustachian tubes toward fragile eardrums. Cover cleanly with your elbow instead of blocking airflow."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "cyan",
+        "chapter_tag": "DEFENSE 01 | TRIGEMINAL RESET",
+        "stat_pill": "PHOTIC SNEEZE BONUS",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Roughly a quarter of humans even sneeze when stepping into bright sunlight because optic nerves sit dangerously close beside nasal sneeze pathways."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "cyan",
+        "chapter_tag": "DEFENSE 02 | AUTONOMIC GRIP",
+        "stat_pill": "RAIN-TREAD FINGERTIPS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Defense two happens inside every bath. Contrary to childhood myths, pruny skin never happens because outer layers soak up water passively like soft sponges.",
+        "chapter_open": true,
+        "chapter_kicker": "DEFENSE 02 / 06",
+        "chapter_headline": "Water-Wrinkled Rain-Tread Grip"
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "violet",
+        "chapter_tag": "DEFENSE 02 | NERVE CONSTRICTION",
+        "stat_pill": "FAILS IF NERVES ARE DAMAGED",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Surgeons proved severed median nerves prevent wrinkling completely. Healthy sympathetic nerves constrict blood vessels underneath skin, pulling rigid drainage channels across wet fingertips."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "cyan",
+        "chapter_tag": "DEFENSE 03 | PYROGEN SIGNAL",
+        "stat_pill": "PROSTAGLANDIN E2 RISE",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Circulating white blood cells release chemical messengers called interleukins that instruct anterior hypothalamic neurons to elevate thermal set points deliberately."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "cyan",
+        "chapter_tag": "DEFENSE 02 | VASOCONSTRICTION SPEED",
+        "stat_pill": "BEGINS IN ~5 MINUTES",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Submersion needs just five continuous minutes to drop skin perfusion underneath fingertips, automatically snapping crisp radial grooves open across every finger pad simultaneously."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "cyan",
+        "chapter_tag": "DEFENSE 02 | EVOLVED TRACTION",
+        "stat_pill": "+12% WET GRIP GAIN",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Just like rain channels cut across car tires, those rapid grooves sweep slick film aside so early humans gripped wet stones, river tools, and food securely."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "DEFENSE 03 | FEVER THERMOSTAT",
+        "stat_pill": "HEAT SLOWS BACTERIA",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Defense three makes mild flu feel miserable while destroying invaders behind the scenes. Rising fever isn't viral heat—it's your own hypothalamus turning up internal thermostats.",
+        "chapter_open": true,
+        "chapter_kicker": "DEFENSE 03 / 06",
+        "chapter_headline": "Why Your Brain Raises Your Temperature"
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "crimson",
+        "chapter_tag": "DEFENSE 03 | IMMUNE ACCELERATOR",
+        "stat_pill": "T-CELLS SPEED UP ~2X",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Higher heat slows viral copying speed while doubling macrophage hunting aggression and immune lymphocyte circulation across infected lymph nodes simultaneously."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "crimson",
+        "chapter_tag": "DEFENSE 03 | METABOLIC DEFENSE COST",
+        "stat_pill": "HYDRATION PREVENTS HEAT CRAMP",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Every single Celsius degree above normal basal temperature burns nearly ten percent more metabolic energy—which explains why steady water and rest outpace forced exertion during fevers."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "DEFENSE 03 | SHIVER CHILLS EXPLAINED",
+        "stat_pill": "SHIVERING GENERATES HEAT",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Even freezing chills happen because muscles shiver violently to burn ATP straight into extra warmth until your body climbs up to its new fever target."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "violet",
+        "chapter_tag": "DEFENSE 04 | AUDITORY RESET",
+        "stat_pill": "PROTECTING FRAGILE COCHLEA",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Defense four brings brief ten-second ear ringing when bedrooms go silent. Microscopic cochlear hair sensors occasionally misfire stray electrical pulses during spontaneous gain calibration.",
+        "chapter_open": true,
+        "chapter_kicker": "DEFENSE 04 / 06",
+        "chapter_headline": "Sudden Whispering Ears In Silence",
+        "sfx": "sub"
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "cyan",
+        "chapter_tag": "DEFENSE 04 | CORTICAL FILTER",
+        "stat_pill": "KEEP HEADPHONES MODERATE",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "While brief ringing passes quickly, prolonged buzzing warns that inner hair cells suffered acoustic stress—keeping headphone volume under sixty percent saves lifelong clarity."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "violet",
+        "chapter_tag": "DEFENSE 04 | HAIR-CELL RECOVERY",
+        "stat_pill": "SILENCE PREVENTS PERMANENT RING",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Unlike broken bone cells, human inner ear hair sensors never regenerate once shattered—making ten-second warning rings vital protective feedback."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "violet",
+        "chapter_tag": "DEFENSE 04 | NEURAL TINNITUS GATE",
+        "stat_pill": "AUDITORY CORTEX CALIBRATION",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Wait five quiet seconds without panicking and central inhibition dials stray auditory feedback cleanly back down once cochlear tension stabilizes."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "amber",
+        "chapter_tag": "DEFENSE 05 | BRAIN COOLING YAWN",
+        "stat_pill": "AIR COOLS CORTEX BLOOD",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Defense five explains contagious yawns beyond boredom. Wide jaw stretches compress sinus vessels while deep cool breaths drop warm blood temperatures entering alert brain zones.",
+        "chapter_open": true,
+        "chapter_kicker": "DEFENSE 05 / 06",
+        "chapter_headline": "Contagious Cooling Yawns"
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "violet",
+        "chapter_tag": "DEFENSE 05 | GROUP VIGILANCE",
+        "stat_pill": "SYNCHRONIZED ALERTNESS",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Mirror neurons synchronize yawns across social groups instinctively so tired early humans refreshed attention together before sunset threats arrived."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "crimson",
+        "chapter_tag": "DEFENSE 06 | GUT EJECT BRAKE",
+        "stat_pill": "VAGUS POISON GUARD",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Finally, defense six proves stomach flips protect survival fast. Over five hundred million enteric neurons constantly sample food toxins before blood absorption begins.",
+        "chapter_open": true,
+        "chapter_kicker": "DEFENSE 06 / 06",
+        "chapter_headline": "Stomach Flips & Toxic Purge"
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "DEFENSE 05 | YAWN EAR-PRESSURE FIX",
+        "stat_pill": "OPENS EUSTACHIAN TUBES",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Deep yawns simultaneously stretch tiny tensor veli palatini muscles linking throat pressure toward middle ears—explaining why jaw yawns equalize painful cabin pressure shifts mid-flight."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "cyan",
+        "chapter_tag": "DEFENSE 06 | VAGUS ALARM",
+        "stat_pill": "EXHALING CALMS THE VAGUS",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "When nausea or fear strikes, vagus pathways divert energy urgently or clear spoiled meals swiftly—while steady slow exhales signal safety once false alarms pass."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "cyan",
+        "chapter_tag": "CONCLUSION | RESPECTING SIGNALS",
+        "stat_pill": "QUIET BODY INTELLIGENCE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Across fever heat, sneezes, pruny skin, and stomach flutters runs one biological rule: annoying daily symptoms usually protect vital organs before conscious logic catches up.",
+        "chapter_open": true,
+        "chapter_kicker": "THE CONCLUSION",
+        "chapter_headline": "Listen Before Silencing Signals"
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "crimson",
+        "chapter_tag": "DEFENSE 06 | SEROTONIN VOMIT GUARD",
+        "stat_pill": "STOMACH CELLS DETECT SPOILAGE",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Specialized enterochromaffin cells lining intestinal walls flood vagus receptors with local serotonin within minutes whenever toxic bacterial peptides appear."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "DEFENSE 05 | SOCIAL SAFETY SYNC",
+        "stat_pill": "GROUP ALERTNESS MECHANISM",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Neuroimaging confirms contagious yawns engage right superior temporal regions closely tied to emotional attunement, tuning group awareness cleanly before twilight threats."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "SUMMARY | EVOLUTIONARY SHIELDING",
+        "stat_pill": "PROTECT BEFORE AWARENESS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Your body runs billions of years of survival testing quietly beneath conscious thought—fighting pathogens, physics hazards, and gravity every sleeping minute cleanly."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "amber",
+        "chapter_tag": "DEFENSE 06 | HEART-BREATH HARMONY",
+        "stat_pill": "VAGAL BRAKE DROPS PULSE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Because heart rate drops transiently during slow exhalation, steady nasal inhales followed by six-second sighs shut needless adrenaline panic off safely."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "amber",
+        "chapter_tag": "CTA | VOTE YOUR #1",
+        "stat_pill": "COMMENT 1-6 & SUBSCRIBE",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "I'm Suraj — which of these six body defenses surprised you most (1 to 6)? Comment the number below, subscribe to UnsolvedScience, and watch 7 Everyday Habits right next."
+      }
+    ]
+  },
+  {
+    "id": "ep_long_05_circadian_traps",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "category_id": "28",
+    "seed": 305,
+    "thumbnail_img": "sci_blue_light_night.jpg",
+    "thumb_kicker": "CIRCADIAN NEUROSCIENCE",
+    "thumb_line1": "WHY YOU WAKE UP TIRED",
+    "thumb_line2": "AFTER 8 HOURS SLEEP",
+    "yt_title": "5 Hidden Traps Destroying Your Deep Sleep Every Single Night",
+    "yt_tags": [
+      "why tired after sleep",
+      "deep sleep science",
+      "melatonin traps",
+      "unsolvedscience",
+      "circadian rhythm"
+    ],
+    "yt_description": "Why can someone sleep eight full hours and still wake up exhausted with heavy brain fog?\n\nHost Suraj traces 5 circadian and thermal traps ruining slow-wave deep sleep — and the simple fixes starting tonight.\n\n{CHAPTERS}\n\nWhich sleep trap hits you nightly (1 through 5)? Comment the number below and subscribe to @UnsolvedScience_Suraj!\n\n#sleep #neuroscience #circadian #unsolvedscience",
+    "danger_words": [
+      "danger",
+      "overload",
+      "damage",
+      "crash",
+      "fracture",
+      "warning",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "neurons",
+      "melatonin",
+      "sleep",
+      "dopamine",
+      "cortisol",
+      "physics"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "number",
+      "below",
+      "watch"
+    ],
+    "segments": [
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "cyan",
+        "chapter_tag": "INTRO | THE 8-HOUR MYSTERY",
+        "stat_pill": "QUANTITY DOESN'T EQUAL DEEP REST",
+        "rate": "+1%",
+        "pause_after": 0.22,
+        "text": "You go to bed on time, sleep eight full hours straight, yet your morning eyes feel weighted like concrete. Why does quantity fail quality?"
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "INTRO | GLYMPHATIC WASH",
+        "stat_pill": "DEEP SLOW-WAVE REQUIRED",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "I'm Suraj on UnsolvedScience. Only deep slow-wave sleep flushes daily waste proteins cleanly from brain tissue—and five subtle modern habits block it nightly.",
+        "sfx": "sub"
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "violet",
+        "chapter_tag": "TRAP 01 | 480NM NOON SPECTRUM",
+        "stat_pill": "RETINAL MELANOPSIN TRICKED",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Trap one hides in bright bedtime screens. Specialized retinal sensors peak sharply at four hundred eighty nanometers—treating crisp phone light identical to noon sunlight.",
+        "chapter_open": true,
+        "chapter_kicker": "TRAP 01 / 05",
+        "chapter_headline": "Noon Blue Light At Midnight"
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TRAP 01 | EVENING SPECTRUM AUDIT",
+        "stat_pill": "WARM LAMPS SAVE HORMONES",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Replacing harsh white overhead ceiling LEDs with low warm twenty-seven-hundred-kelvin lamps mimics campfire spectra that human photoreceptors safely ignore."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "violet",
+        "chapter_tag": "TRAP 01 | INTRINSIC GANGLION PATH",
+        "stat_pill": "BYPASSES BLIND COLOR VISION",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Those specialized melanopsin sensors connect directly to your suprachiasmatic master clock rather than visual image centers—tricking circadian clocks even while reading sleepy text."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "crimson",
+        "chapter_tag": "TRAP 01 | 50% MELATONIN CUT",
+        "stat_pill": "DARK MODE STILL TOO BRIGHT",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "That artificial noon signal slashes natural sleep melatonin up to fifty percent. Even dark mode emits glare when screens sit centimeters from dilated midnight pupils."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TRAP 01 | THE FIX",
+        "stat_pill": "30 MIN SCREEN SUNSET",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Switch brightness warm and dock screens thirty minutes before pillows—recovery deep-wave percentages climb noticeably on just the second night."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "amber",
+        "chapter_tag": "TRAP 02 | PALM & FOOT VENTS",
+        "stat_pill": "ARMS & FEET COOL CORE QUICKLY",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Specialized arteriovenous anastomoses inside bare hands and soles act like biological radiators—explaining why sticking one foot out coolly speeds sleep onset."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "TRAP 01 | PHASE DELAY SHIFT",
+        "stat_pill": "SHIFTS INTERNAL CLOCK ~45 MIN",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Consistent midnight scrolling shifts biological melatonin onset forty-five minutes later nightly, creating chronic social jetlag every Monday workday morning."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "TRAP 02 | THERMAL OVERHEAT",
+        "stat_pill": "BRAIN REQUIRES -1°C DROP",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Trap two breaks sleep quietly around three AM. Your brain cannot enter dense slow-wave rest until core body temperature falls nearly one degree Celsius.",
+        "chapter_open": true,
+        "chapter_kicker": "TRAP 02 / 05",
+        "chapter_headline": "Sleeping Inside Too-Warm Rooms"
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TRAP 02 | WARM SHOWER PARADOX",
+        "stat_pill": "COOL ROOM ~18-19°C",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Taking a warm shower ninety minutes earlier pulls blood outward to hands and feet, dumping core heat quickly inside a cool nineteen-Celsius bedroom."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "crimson",
+        "chapter_tag": "TRAP 03 | HALF-LIFE CALCULATION",
+        "stat_pill": "200MG AT 4PM = 50MG AT 2AM",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Drink two hundred milligrams at four PM and roughly fifty milligrams remain circulating past midnight—quietly flattening deep restorative delta amplitudes."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TRAP 02 | VASODILATION COOLING",
+        "stat_pill": "PERIPHERAL SKIN DUMPS HEAT",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Heavy memory-foam mattresses trap body warmth tight around your spine—breathable cotton sheets and slightly cool ambient air unlock rapid slow-wave descent."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "amber",
+        "chapter_tag": "TRAP 03 | CAFFEINE HALF-LIFE",
+        "stat_pill": "ADENOSINE RECEPTORS MASKED",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Trap three arrives from four PM espresso. Because caffeine spans a five-to-seven-hour biological half-life, one quarter remains actively blocking adenosine sleep pressure past midnight.",
+        "chapter_open": true,
+        "chapter_kicker": "TRAP 03 / 05",
+        "chapter_headline": "Hidden Late-Afternoon Adenosine"
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "amber",
+        "chapter_tag": "TRAP 02 | REM FRAGMENTATION RISK",
+        "stat_pill": "HEAT TRIGGERS MICRO-AROUSALS",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "During late REM cycles when sweating responses temporarily switch down, even tiny room heat rises force micro-awakenings right past two AM."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "violet",
+        "chapter_tag": "TRAP 04 | SLEEP ARCHITECTURE HIT",
+        "stat_pill": "LATE REM STITCHES MEMORY",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Final ninety-minute REM blocks integrate emotional coping and procedural skills simultaneously—alarm snoozing slices straight across peak morning brain maintenance."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "violet",
+        "chapter_tag": "TRAP 03 | SILENT SLOW-WAVE TAX",
+        "stat_pill": "CUTS DEEP RECOVERY BY ~20%",
+        "rate": "-2%",
+        "pause_after": 0.4,
+        "text": "Sleeper labs measure up to twenty percent shallower slow-wave recovery even when subjects fall asleep effortlessly after evening coffee. Keep caffeine strictly before one PM."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "crimson",
+        "chapter_tag": "TRAP 04 | MORNING SNOOZE LOOP",
+        "stat_pill": "90-MIN SLEEP INERTIA",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Trap four creates stubborn morning grogginess. Hitting snooze fragments late REM dreams repeatedly with adrenaline bursts, locking adenosine inside receptors for ninety fog-filled minutes.",
+        "chapter_open": true,
+        "chapter_kicker": "TRAP 04 / 05",
+        "chapter_headline": "Fragmented 5-Min Phone Snoozes",
+        "sfx": "sub"
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "crimson",
+        "chapter_tag": "TRAP 03 | CYTOCHROME P450 GENES",
+        "stat_pill": "METABOLISM DIFFERS BY 2X",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Genetic liver enzyme variants determine whether evening espresso clears in four hours or lingers nearly nine—many fast fall-asleep drinkers still lose quiet deep stages."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TRAP 05 | VITAMIN D BONUS",
+        "stat_pill": "MORNING SKYLIGHT + WALKING",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Combining ten minutes of bright morning outdoor light with brisk walking sets circadian cortisol sharpness and tonight's smooth sleep onset together cleanly."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "TRAP 04 | SINGLE ALARM RULE",
+        "stat_pill": "ALARM ACROSS BEDROOM",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Setting one realistic wake time across the bedroom doubles morning alertness faster than triple espresso shots."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TRAP 05 | DIM INDOOR MORNINGS",
+        "stat_pill": "DELAYED 14H CLOCK TIMER",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Trap five starts indoors at nine AM. Office glass windows cut outdoor lux sharply—so night timers never begin unless bright sky hits your retinas early.",
+        "chapter_open": true,
+        "chapter_kicker": "TRAP 05 / 05",
+        "chapter_headline": "Zero Outdoor Morning Light"
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "violet",
+        "chapter_tag": "TRAP 03 | ADENOSINE REBOUND",
+        "stat_pill": "DEEP CLEARANCE NEEDS UNBLOCKED SLEEP",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Clearing accumulated waking adenosine cleanly without synthetic blocks turns morning clarity automatic without needing heavy stimulants at seven AM."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "amber",
+        "chapter_tag": "BONUS | WEEKEND JETLAG TRAP",
+        "stat_pill": "KEEP WAKE TIME WITHIN 60 MIN",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Sleeping three hours past normal weekday schedules each Sunday shifts peripheral organ clocks Monday morning like flying eastward across whole timezones."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "cyan",
+        "chapter_tag": "CONCLUSION | 10-MINUTE ANCHOR",
+        "stat_pill": "RESYNC NIGHTS NATURALLY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Step outdoors ten minutes each morning, stop late caffeine, keep bedrooms cool, and kill midnight glare—all four work together automatically within days.",
+        "chapter_open": true,
+        "chapter_kicker": "THE CONCLUSION",
+        "chapter_headline": "How To Reset Sleep Tonight"
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "cyan",
+        "chapter_tag": "SUMMARY | ARCHITECTING RECOVERY",
+        "stat_pill": "DEEP SLEEP REPAIRS SYNAPSES",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Fix light contrast, core cooling, afternoon stimulants, and alarm discipline together—and eight rested hours finally deliver sharp energy from waking hour one."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "TRAP 04 | CORTISOL AWAKENING PULSE",
+        "stat_pill": "SNOOZE CONFUSES TIMING",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Interrupting morning cortisol surges repeatedly across twenty-five minutes of jagged alarms scrambles daily blood-sugar and energy rhythms before breakfast begins."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "violet",
+        "chapter_tag": "BONUS | AMBIENT NOISE SHIELD",
+        "stat_pill": "STEADY PINK NOISE MASKING",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Consistent soft fan hum masks jarring hallway door slams that pull light Stage-Two sleepers repeatedly back toward surface arousal."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "violet",
+        "chapter_tag": "TRAP 05 | EVENING DIMMING CUE",
+        "stat_pill": "CONTRAST DRIVES MELATONIN",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Pairing bright outdoor mornings with warm amber lamps after sunset gives human brains crystal day-night contrast unmatched by sleep supplements."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TRAP 05 | LUX CONTRAST RATIO",
+        "stat_pill": "OUTDOOR SKY: ~10,000+ LUX",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Indoor overhead bulbs emit barely three hundred lux whereas cloudy morning sky floods over ten thousand lux straight into circadian clock photoreceptors."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "amber",
+        "chapter_tag": "CTA | IDENTIFY YOUR TRAP",
+        "stat_pill": "COMMENT 1-5 & SUBSCRIBE",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "I'm Suraj — which sleep trap hits your routine hardest (1 to 5)? Comment below, subscribe to UnsolvedScience, and watch 5 Brain Glitches right next."
+      }
+    ]
+  },
+  {
+    "id": "ep_long_06_memory_glitches",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "category_id": "28",
+    "seed": 306,
+    "thumbnail_img": "sci_brain_neural.jpg",
+    "thumb_kicker": "MEMORY NEUROSCIENCE",
+    "thumb_line1": "WHY YOUR MEMORY LIES",
+    "thumb_line2": "PROVEN BY BRAIN SCANS",
+    "yt_title": "5 Everyday Memory Glitches Proven By Brain Science",
+    "yt_tags": [
+      "memory glitches science",
+      "why we forget",
+      "doorway effect",
+      "unsolvedscience",
+      "neuroscience"
+    ],
+    "yt_description": "Why do you forget what you walked into a room for, blank out common words, or rewrite childhood events without noticing?\n\nHost Suraj explores 5 scientifically tested memory glitches inside human recall — plus practical focus anchors.\n\n{CHAPTERS}\n\nWhich memory glitch hits you most (1 through 5)? Comment the number below and subscribe!\n\n#memory #neuroscience #psychology #unsolvedscience",
+    "danger_words": [
+      "danger",
+      "overload",
+      "damage",
+      "crash",
+      "fracture",
+      "warning",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "neurons",
+      "melatonin",
+      "sleep",
+      "dopamine",
+      "cortisol",
+      "physics"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "number",
+      "below",
+      "watch"
+    ],
+    "segments": [
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "cyan",
+        "chapter_tag": "INTRO | NO VIDEO RECORDER",
+        "stat_pill": "MEMORY RECONSTRUCTS LIVE",
+        "rate": "+1%",
+        "pause_after": 0.22,
+        "text": "Human memory never saves clean unedited movie files. Every single time you recall yesterday, your cortex stitches scattered clues together freshly on the fly."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "amber",
+        "chapter_tag": "INTRO | HOST SURAJ REPORT",
+        "stat_pill": "5 EVERYDAY RECALL BUGS",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "I'm Suraj on UnsolvedScience. Here are five bizarre everyday memory glitches captured cleanly in university labs—and why even confident brains drop crucial seconds.",
+        "sfx": "sub"
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "cyan",
+        "chapter_tag": "GLITCH 01 | COMPUTER MODEL TEST",
+        "stat_pill": "VIRTUAL ROOMS STILL RESET",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Even virtual desktop walls reset subject recall nearly identically—proving mental environment updates alone trigger working memory boundaries cleanly."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "crimson",
+        "chapter_tag": "GLITCH 01 | EVENT BOUNDARY",
+        "stat_pill": "DOORWAY RESETS WORKING BUFFER",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Glitch one strikes between rooms. Walking across any physical doorway forces hippocampus circuits to file away old room context—wiping fragile working thoughts instantaneously.",
+        "chapter_open": true,
+        "chapter_kicker": "GLITCH 01 / 05",
+        "chapter_headline": "The Doorway Amnesia Effect"
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "GLITCH 01 | RADVANSKY LAB TEST",
+        "stat_pill": "DOORWAYS DOUBLE FORGETTING",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Notre Dame psychologist Gabriel Radvansky confirmed volunteers forgot carried virtual objects twice as often after walking through doorways compared with moving identical distances inside one room."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "amber",
+        "chapter_tag": "GLITCH 02 | MULTILINGUAL BOOST",
+        "stat_pill": "SECOND LANGUAGES SHARE SPACE",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Bilingual speakers report more tip-of-the-tongue pauses simply because vocal circuits continuously suppress larger competing word neighborhoods across two languages."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "cyan",
+        "chapter_tag": "GLITCH 01 | VERBAL BUFFER FIX",
+        "stat_pill": "WHISPER TASK TWICE",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Speaking your goal quietly aloud before crossing doorways anchors words inside separate phonological loops so room changes never erase your errand."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "GLITCH 02 | TIP-OF-THE-TONGUE",
+        "stat_pill": "NEIGHBOR WORD BLOCKADE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Glitch two freezes answers right on your tongue. Semantic meaning lights up cleanly while neural sound retrieval stalls behind loud similar-sounding wrong words.",
+        "chapter_open": true,
+        "chapter_kicker": "GLITCH 02 / 05",
+        "chapter_headline": "Knowing a Word Without Saying It"
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "violet",
+        "chapter_tag": "GLITCH 02 | FIRST LETTER CLUE",
+        "stat_pill": "UNBLOCKS SYLLABLE NETWORK",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Quietly scanning alphabet letters A through Z frequently unlocks blocked first phonemes instantly by feeding weak target syllables critical activation energy."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "violet",
+        "chapter_tag": "GLITCH 01 | CONTEXT-DEPENDENT BINDING",
+        "stat_pill": "RETURN HELPS RECOVER CLUES",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Stepping backward into the original room genuinely restores missing environmental cues cleanly inside hippocampal recall buffers."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "violet",
+        "chapter_tag": "GLITCH 02 | STOP FORCING IT",
+        "stat_pill": "WALKING AWAY UNBLOCKS",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Forcing the wrong cousin word strengthens neural interference—moving attention briefly elsewhere lets background decay unblock the real word naturally within minutes."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "crimson",
+        "chapter_tag": "GLITCH 03 | HABIT STRIATUM TAKEOVER",
+        "stat_pill": "CORTEX GOES ON DAYDREAM STANDBY",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Driving labs using eye-tracking prove commuters monitor road brakes reliably while hippocampus recording shuts cleanly off across repetitive stretches."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "cyan",
+        "chapter_tag": "GLITCH 03 | BASAL GANGLIA LOOP",
+        "stat_pill": "HIGHWAY HYPNOSIS AUTOPILOT",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Glitch three deletes entire safe drives. Routine steering shifts cleanly down into basal ganglia habit loops, leaving prefrontal recording offline when nothing unexpected interrupts.",
+        "chapter_open": true,
+        "chapter_kicker": "GLITCH 03 / 05",
+        "chapter_headline": "Blank Miles Behind the Wheel"
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "GLITCH 02 | PHONOLOGICAL RETRIEVAL",
+        "stat_pill": "WEAK SYNAPSE CONSOLIDATION",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Tip-of-the-tongue stalls spike under sleep shortage precisely because frontal search regions misfire while semantic meaning sits loud and clear next door."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "amber",
+        "chapter_tag": "GLITCH 04 | LUCID REM TRANSCRIPTION",
+        "stat_pill": "HIPPOCAMPUS READS POORLY AT NIGHT",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Acetylcholine levels rise sharply inside REM while serotonin plunges—creating bizarre emotion-rich imagery without chronological stamping."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "amber",
+        "chapter_tag": "GLITCH 03 | COMMENTARY CUE",
+        "stat_pill": "NAME TURNS TO RE-ENGAGE",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Psychologists fix this easily with commentary narration: calling upcoming signs softly aloud wakes executive attention back into active memory encoding."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "crimson",
+        "chapter_tag": "GLITCH 04 | DREAM WIPE SWITCH",
+        "stat_pill": "LOW NOREPINEPHRINE DURING REM",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Glitch four melts vivid adventures minutes after morning eyes open. Low REM norepinephrine leaves hippocampal printers offline until jarring alarms wash weak traces cleanly out.",
+        "chapter_open": true,
+        "chapter_kicker": "GLITCH 04 / 05",
+        "chapter_headline": "Dreams Dissolving in 120 Seconds",
+        "sfx": "sub"
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "cyan",
+        "chapter_tag": "GLITCH 05 | CHALLENGER DISASTER STUDY",
+        "stat_pill": "90% CHANGED DETAILS WITHIN YRS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Psychologist Ulric Neisser tested students hours after historical events and retested years later—even crystal-certain flashbulb memories drifted substantially."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "crimson",
+        "chapter_tag": "GLITCH 03 | SELECTIVE NOVELTY GATE",
+        "stat_pill": "PREDICTABLE ROUTES DISCARDED",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Your nervous system evolved to discard predictable everyday scenery safely to preserve precious metabolic glucose for genuine traffic surprises."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "violet",
+        "chapter_tag": "GLITCH 04 | FREEZE BODY FIX",
+        "stat_pill": "STILLNESS SAVES RECALL",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Staying completely still thirty seconds before reaching for phones lets waking prefrontal cortex transcribe delicate dream imagery safely."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "violet",
+        "chapter_tag": "GLITCH 05 | SOURCE AMNESIA ERROR",
+        "stat_pill": "FORGETTING WHERE YOU HEARD IT",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Brains often remember vivid headlines cleanly while losing source tags—causing old movie fiction or rumors to masquerade falsely as real memories."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "GLITCH 03 | CHANGE ONE DETAIL",
+        "stat_pill": "BREAKS AUTOPILOT HABITS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Changing one tiny morning cue or route snaps visual awareness back into present-time encoding immediately without compromising safety."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "GLITCH 05 | RECONSOLIDATION DRIFT",
+        "stat_pill": "EACH RECALL EDITS MEMORY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Finally, glitch five proves flashbulb memories drift annually. Recalling emotional moments pulls memory open temporarily, blending current moods permanently before saving again.",
+        "chapter_open": true,
+        "chapter_kicker": "GLITCH 05 / 05",
+        "chapter_headline": "Confidence Never Proves Accuracy"
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "amber",
+        "chapter_tag": "BONUS | SLEEP LOCK-IN RULE",
+        "stat_pill": "SLEEP AFTER STUDYING WINS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Hippocampal sharp-wave ripples replay daytime math or vocabulary up to twenty times faster during slow-wave sleep—fixing facts before morning wakes."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "CONCLUSION | CAPTURE IT EARLY",
+        "stat_pill": "NOTES BEAT CONFIDENCE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Your nervous system optimizes survival speed rather than spotless archival recordings—capturing key details quickly on paper saves memories time would silently rewrite.",
+        "chapter_open": true,
+        "chapter_kicker": "THE CONCLUSION",
+        "chapter_headline": "How To Trust What Matters"
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "violet",
+        "chapter_tag": "GLITCH 04 | AUDIO JOURNAL TEST",
+        "stat_pill": "RECALL JUMPS ~3X WITH STILLNESS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Sleep researchers confirm keeping eyes closed and reciting dream fragments quietly triples preserved dream memories across just five mornings."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "violet",
+        "chapter_tag": "BONUS | SPACED RECALL RULE",
+        "stat_pill": "TEST YOURSELF > RE-READING",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Active recall forces synapses to rebuild retrieval trails rather than passively recognizing ink—doubling long-term learning speed across exams and skills."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "SUMMARY | EXTERNAL MEMORY ANCHORS",
+        "stat_pill": "WRITE IMMEDIATELY, RELY LESS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Because working buffers evaporate cleanly across doorways, snoozes, and conversations, external notes consistently outperform unverified gut confidence."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "GLITCH 05 | EYEWITNESS LAB PROOF",
+        "stat_pill": "SUGGESTIONS ALTER REAL MEMORY",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Cognitive trials repeatedly show leading questions alter vivid memories—making people recall broken glass or extra signs that never appeared onscreen."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "crimson",
+        "chapter_tag": "GLITCH 05 | MEMORY RECONSOLIDATION",
+        "stat_pill": "PROTEIN RE-SYNTHESIS WINDOW",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Whenever stored events reopen into active thought, fresh present emotions stitch cleanly directly onto old memory proteins before locking back in."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "CTA | WHICH HIT YOU?",
+        "stat_pill": "COMMENT 1-5 & SUBSCRIBE",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "I'm Suraj — which memory glitch catches you most (1 to 5)? Comment below, subscribe to UnsolvedScience, and watch 5 Ways Your Brain Warps Time next."
+      }
+    ]
+  },
+  {
+    "id": "ep_long_07_quantum_everyday",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "category_id": "28",
+    "seed": 307,
+    "thumbnail_img": "sci_cosmic_paradox.jpg",
+    "thumb_kicker": "EVERYDAY PHYSICS",
+    "thumb_line1": "5 QUANTUM LAWS",
+    "thumb_line2": "RUNNING INSIDE YOUR HOUSE",
+    "yt_title": "5 Quantum & Physics Rules Running Inside Your Kitchen Right Now",
+    "yt_tags": [
+      "everyday physics",
+      "quantum physics kitchen",
+      "induction physics",
+      "unsolvedscience",
+      "physics documentary"
+    ],
+    "yt_description": "Physics isn't locked inside billion-dollar colliders — quantum tunneling, standing waves, entropy, and Einstein relativity run silently inside your house.\n\nHost Suraj breaks down 5 astonishing physics laws hiding inside everyday appliances.\n\n{CHAPTERS}\n\nWhich household physics law surprised you most (1 through 5)? Comment below and subscribe!\n\n#physics #quantum #science #unsolvedscience",
+    "danger_words": [
+      "danger",
+      "overload",
+      "damage",
+      "crash",
+      "fracture",
+      "warning",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "neurons",
+      "melatonin",
+      "sleep",
+      "dopamine",
+      "cortisol",
+      "physics"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "number",
+      "below",
+      "watch"
+    ],
+    "segments": [
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "INTRO | HIDDEN HOUSEHOLD PHYSICS",
+        "stat_pill": "EXOTIC LAWS IN PLAIN SIGHT",
+        "rate": "+1%",
+        "pause_after": 0.22,
+        "text": "Quantum mechanics and relativity sound like distant chalkboard math—yet five textbook physics laws quietly heat meals, illuminate screens, and time deliveries inside your kitchen daily."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "INTRO | HOST SURAJ BREAKDOWN",
+        "stat_pill": "5 LAWS BEHIND DAILY TECH",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "I'm Suraj on UnsolvedScience. Look closely past ordinary plastic shells, and your apartment turns into a working quantum physics laboratory.",
+        "sfx": "sub"
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "cyan",
+        "chapter_tag": "LAW 01 | RESONANCE MYTH BUSTED",
+        "stat_pill": "NON-RESONANT BROAD TWIST",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Contrary to viral myths, microwaves don't vibrate a special single resonant water peak—2.45 gigahertz sits purely chosen to penetrate thick soup centimeters deeply."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "crimson",
+        "chapter_tag": "LAW 01 | DIPOLE & NODES",
+        "stat_pill": "MICROWAVE STANDING WAVES",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Law one spins dinner in circles. Microwave emitters bounce 2.45-gigahertz waves inside metal walls, forming frozen hot and cold interference nodes—just like vibrating guitar strings.",
+        "chapter_open": true,
+        "chapter_kicker": "LAW 01 / 05",
+        "chapter_headline": "Why Microwaves Need Spinning Plates"
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "crimson",
+        "chapter_tag": "LAW 01 | FARADAY MESH DOOR",
+        "stat_pill": "12CM WAVELENGTH BLOCKED",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Notice tiny black window dots inside microwave doors: twelve-centimeter cooking wavelengths are far too large to squeeze cleanly through two-millimeter conductive metal holes."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "LAW 02 | ENERGY GAP COLOR MIX",
+        "stat_pill": "GALLIUM NITRIDE BREAKTHROUGH",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Engineers spent three decades hunting gallium nitride crystals bright enough for pure blue quantum emissions before yellow phosphor coatings created white room LEDs."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "cyan",
+        "chapter_tag": "LAW 01 | MOLECULAR TWIST",
+        "stat_pill": "WATER MOLECULES FLIP 2.4B/SEC",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Turntables rotate food evenly through hot antinodes while oscillating electromagnetic fields twist asymmetrical water molecules billions of times per second into friction heat."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "violet",
+        "chapter_tag": "LAW 02 | SEMICONDUCTOR BANDGAP",
+        "stat_pill": "QUANTUM PHOTONS INSIDE LEDS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Law two lights up dark ceilings without glowing hot tungsten wires. Blue and white LEDs operate entirely on discrete quantum energy steps inside doped crystal junctions.",
+        "chapter_open": true,
+        "chapter_kicker": "LAW 02 / 05",
+        "chapter_headline": "Quantum Jumps Lighting Your Room"
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "violet",
+        "chapter_tag": "LAW 03 | SKIN EFFECT & FERROMAGNETISM",
+        "stat_pill": "COPPER & ALUMINUM MISS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Aluminum cookware feels cold atop magnetic burners because aluminum lacks magnetic hysteresis loss—forcing engineers to bond steel plates underneath sleek bases."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "LAW 01 | MYTH CHECK: RADIATION",
+        "stat_pill": "NON-IONIZING HEAT ONLY",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Unlike medical X-rays, low-energy microwave photons cannot snap DNA covalent bonds—their sole cooking mechanism rotates liquid water molecules into clean thermal vibration."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "amber",
+        "chapter_tag": "LAW 02 | DISCRETE ENERGY PACKETS",
+        "stat_pill": "NOBEL-WINNING BLUE DIODE",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "When electrical voltage pushes electrons across a forbidden crystal gap, falling electrons release exact photon wavelengths—producing bright cold room light with tiny wasted heat."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "crimson",
+        "chapter_tag": "LAW 04 | LATENT EVAPORATION HEAT",
+        "stat_pill": "PHASE CHANGE PULLS HUGE ENERGY",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Expanding liquid refrigerant cleanly into vapor absorbs dramatic latent heat straight from frozen trays—identical thermodynamics cooling human sweat outside."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "crimson",
+        "chapter_tag": "LAW 03 | FARADAY EDDY CURRENTS",
+        "stat_pill": "INDUCTION WARMS ONLY STEEL",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Law three boils soup rapidly across cool glass tops. Copper coils generate rapid alternating magnetic fields piercing straight through non-magnetic glass harmlessly.",
+        "chapter_open": true,
+        "chapter_kicker": "LAW 03 / 05",
+        "chapter_headline": "Cool Glass Cooking Boiling Water"
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "violet",
+        "chapter_tag": "LAW 02 | PHOTOELECTRIC REVERSE",
+        "stat_pill": "QUANTUM MECHANICS IN EVERY PIXEL",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Every crisp smartphone OLED subpixel converts semiconductor quantum bandgap jumps into millions of exact color mixtures every sixtieth of one second."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "LAW 04 | BOLTZMANN MOLECULAR CHAOS",
+        "stat_pill": "ENTROPY ALWAYS INCREASES",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Heat flows spontaneously only toward cooler zones—requiring electrical work every second you keep chilled milk four degrees colder than warm hallways."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "cyan",
+        "chapter_tag": "LAW 03 | MAGNETIC FRICTION",
+        "stat_pill": "PAN BECOMES THE HEATER",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Inside ferromagnetic iron pans, swirling eddy currents fight electrical resistance directly inside metal bases—turning the cookware itself into an instant precision heating element."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "LAW 04 | SECOND THERMODYNAMICS",
+        "stat_pill": "OPEN FRIDGE HEATS YOUR ROOM",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Law four catches summer misconceptions fast. Leaving refrigerator doors open will never chill an uninsulated bedroom—thermal physics actually forces room temperatures slightly higher.",
+        "chapter_open": true,
+        "chapter_kicker": "LAW 04 / 05",
+        "chapter_headline": "Why Open Fridges Never Cool Kitchens",
+        "sfx": "sub"
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "cyan",
+        "chapter_tag": "LAW 05 | TRIANGULATION TIMESTAMPS",
+        "stat_pill": "FOUR SATELLITES LOCK ALTITUDE",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Your smartphone compares light-speed timestamps from four orbiting atomic satellites cleanly—requiring billionth-of-a-second mathematical accuracy simultaneously."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "LAW 03 | INSTANT RESPONSE PHYSICS",
+        "stat_pill": "~85% ENERGY EFFICIENCY",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Whereas gas burners dump nearly half their thermal flames harmlessly up around pots into kitchen air, magnetic induction keeps up to eighty-five percent energy inside broth."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "violet",
+        "chapter_tag": "LAW 04 | HEAT PUMP REALITY",
+        "stat_pill": "COMPRESSOR DUMPS MORE WASTE HEAT",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Fridges pump heat from cold trays out through rear coils—adding electrical compressor waste energy straight back into the exact same room air."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "violet",
+        "chapter_tag": "LAW 05 | EINSTEIN FIELD PROOF",
+        "stat_pill": "DAILY NAVIGATION TEST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Every flawless package arrival proves spacetime geometry shifts clock speeds realistically right above Earth's cloud tops."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "LAW 05 | RELATIVITY TIME SHIFT",
+        "stat_pill": "GPS NEEDS EINSTEIN MATH",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Finally, law five runs silently every time phone maps track traffic. Orbiting GPS satellites fly far faster yet experience weaker Earth gravity than living rooms below.",
+        "chapter_open": true,
+        "chapter_kicker": "LAW 05 / 05",
+        "chapter_headline": "Relativity Guiding Your Delivery Map"
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "LAW 04 | MAXWELL ENTROPY TAX",
+        "stat_pill": "COOLING ONE ZONE HEATS ANOTHER",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "No air conditioner or refrigerator creates pure cold—every cooling machine physically pumps indoor heat energy outside while spending extra compressor electricity."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "amber",
+        "chapter_tag": "BONUS | STATIC SPARK SCIENCE",
+        "stat_pill": "30,000 VOLTS ON WINTER DOOR",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Dry winter socks peel trillions of stray electrons across carpets—discharging harmless ten-thousand-volt sparks cleanly at grounded brass doorknobs."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "LAW 05 | +38 MICROSECONDS/DAY",
+        "stat_pill": "UNCORRECTED = 10 KM ERROR",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Special and general relativity shift satellite atomic clocks thirty-eight microseconds faster daily—without Einstein offsets, map pins would drift ten kilometers wrong every afternoon."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "violet",
+        "chapter_tag": "BONUS | TRIPLE POINT CURIOUS",
+        "stat_pill": "PRESSURE DETERMINES BOIL",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Even locking pressure cookers raises internal vapor pressure so water boils hotter near one hundred twenty Celsius, softening dense beans in half the duration."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "violet",
+        "chapter_tag": "LAW 04 | SEAL RUBBER CHECK",
+        "stat_pill": "SAVES COMPRESSOR RUNTIME",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Brushing dust quietly off rear condenser coils and keeping door gaskets airtight drops wasted electricity measurably across hot months."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "cyan",
+        "chapter_tag": "SUMMARY | INVISIBLE ENGINEERING",
+        "stat_pill": "MODERN HOMES RUN ON PHYSICS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Behind every quiet switch sits relativity, Maxwell electromagnetism, thermodynamics, and quantum mechanics solving real physical bottlenecks silently all day."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "LAW 05 | SPEED OF LIGHT PINPOINT",
+        "stat_pill": "300,000 KM/S PRECISION",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Because radio signals sprint thirty centimeters every nanosecond, tiny relativistic clock drift guarantees Einstein math guides your taxi map seamlessly."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "LAW 05 | GRAVITY VS VELOCITY",
+        "stat_pill": "-7US SPECIAL, +45US GENERAL",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Moving at fourteen thousand kilometers per hour slows satellite clocks seven microseconds daily—yet weaker orbital gravity speeds those same clocks forty-five microseconds faster."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "CTA | VOTE YOUR FAVORITE",
+        "stat_pill": "COMMENT 1-5 & SUBSCRIBE",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "I'm Suraj — which household physics rule shocked you most (1 to 5)? Comment the number below, subscribe to UnsolvedScience, and watch 5 Time Illusions next."
+      }
+    ]
+  },
+  {
+    "id": "ep_long_08_attention_hijack",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "category_id": "28",
+    "seed": 308,
+    "thumbnail_img": "sci_blue_light_night.jpg",
+    "thumb_kicker": "DOPAMINE SCIENCE",
+    "thumb_line1": "HOW INFINITE FEEDS",
+    "thumb_line2": "REWIRE YOUR MOTIVATION",
+    "yt_title": "How Infinite Apps & Caffeine Quietly Rewire Your Dopamine",
+    "yt_tags": [
+      "dopamine science",
+      "attention span",
+      "scrolling addiction",
+      "unsolvedscience",
+      "neuroscience"
+    ],
+    "yt_description": "Why do hard focus tasks feel painful while endless short feeds swallow two hours without satisfaction?\n\nHost Suraj unpacks striatal dopamine loops, variable reward schedules, and the simple boredom reset restoring focus.\n\n{CHAPTERS}\n\nWhich habit traps your focus most (1 through 4)? Comment below and subscribe!\n\n#dopamine #focus #neuroscience #unsolvedscience",
+    "danger_words": [
+      "danger",
+      "overload",
+      "damage",
+      "crash",
+      "fracture",
+      "warning",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "neurons",
+      "melatonin",
+      "sleep",
+      "dopamine",
+      "cortisol",
+      "physics"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "number",
+      "below",
+      "watch"
+    ],
+    "segments": [
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "cyan",
+        "chapter_tag": "INTRO | THE FRICTION PARADOX",
+        "stat_pill": "HARD TASKS VS ENDLESS SCROLL",
+        "rate": "+1%",
+        "pause_after": 0.22,
+        "text": "Why does reading five important pages feel impossibly draining—yet your thumb glides smoothly across two hundred short clips without tasting time passing?"
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "INTRO | MISUNDERSTOOD MOLECULE",
+        "stat_pill": "CRAVING CHEMICAL, NOT PLEASURE",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "I'm Suraj on UnsolvedScience. Dopamine isn't pleasure itself—neuroscientists proved it regulates wanting, baseline drive, and how cheap easy peaks crush ordinary patience.",
+        "sfx": "sub"
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "LOOP 01 | INFINITE PULL MEASURE",
+        "stat_pill": "AVG CHECK EXCEEDS ~100/DAY",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Digital behavior studies reveal heavy phone users unlock pockets over one hundred times daily—splitting mental stamina cleanly into tiny unrecoverable fragments."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "crimson",
+        "chapter_tag": "LOOP 01 | VARIABLE REWARD RATIO",
+        "stat_pill": "SLOT-MACHINE FEED PHYSICS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Loop one runs on unpredictable reward psychology. If every swipe thrilled equally, brains grew bored—intermittent surprise spikes dopamine twice as violently as steady payoffs.",
+        "chapter_open": true,
+        "chapter_kicker": "LOOP 01 / 04",
+        "chapter_headline": "The Digital Slot Machine Pull"
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "crimson",
+        "chapter_tag": "LOOP 01 | PREDICTION ERROR SPIKE",
+        "stat_pill": "NOVELTY BEATS PREDICTABLE PAY",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Neuroscientist Wolfram Schultz showed dopamine spikes sharpest during uncertain anticipation rather than guaranteed rewards—making unpredictable swipe decks biologically gripping."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "crimson",
+        "chapter_tag": "LOOP 01 | RED BADGE TRIGGERS",
+        "stat_pill": "THREAT COLOR HIJACKS EYE",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Human eyes detect warm red badges rapidly inside peripheral vision—making red notification dots trigger subconscious urgency before conscious reading starts."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "violet",
+        "chapter_tag": "LOOP 01 | NO NATURAL EXIT CUE",
+        "stat_pill": "INFINITE SCROLL REMOVES PAGES",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Paper newspapers force clear page endings giving executive control exit checkpoints. Infinite algorithmic feeds eliminate boundaries seamlessly so craving pulses never face conscious pause."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "LOOP 02 | HOMEOTASIS DIP",
+        "stat_pill": "CHEAP PEAKS DROP BASELINE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Loop two explains sudden emptiness after long scrolls. Steep unnatural dopamine floods push homeostatic balance below baseline—leaving homework or hobbies feeling strangely dull afterward.",
+        "chapter_open": true,
+        "chapter_kicker": "LOOP 02 / 04",
+        "chapter_headline": "Why Easy Hits Make Work Painful"
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "LOOP 02 | HEDONIC DOWNREGULATION",
+        "stat_pill": "D2 RECEPTORS RECEDE QUIETLY",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Overstimulated striatal synapses pull surface D2 dopamine receptors inward protectively—meaning identical viral stimulation buys less satisfaction next month."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "violet",
+        "chapter_tag": "LOOP 01 | CONTEXT FRAGMENTATION",
+        "stat_pill": "SHORTENS ATTENTION MEMORY",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Jumping cleanly through thirty unrelated emotional topics every ten minutes fatigues executive task-switching hardware without leaving fulfilling memories."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "cyan",
+        "chapter_tag": "LOOP 02 | MORNING BUFFER",
+        "stat_pill": "PROTECT FIRST 30 MIN AWAKE",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Flooding morning wakefulness immediately with intense outrage clips spikes early tolerance—keeping phones outside bedrooms saves natural focus drive all day."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "violet",
+        "chapter_tag": "LOOP 02 | REBUILDING PATIENCE",
+        "stat_pill": "LOW-STIMULUS DAYS WORK FAST",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Notice how boring reading turns noticeably gripping within forty-eight hours of quiet walks once upregulated striatal sensitivity bounces naturally back."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "crimson",
+        "chapter_tag": "LOOP 03 | MORNING CAFFEINE CRASH",
+        "stat_pill": "ADENOSINE DAM BREAKS AT 2 PM",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Loop three pairs scrolling fatigue with early espresso. Waking cortisol peaks naturally for forty minutes while lingering sleep adenosine hasn't cleared yet.",
+        "chapter_open": true,
+        "chapter_kicker": "LOOP 03 / 04",
+        "chapter_headline": "Chugging Coffee Right On Waking",
+        "sfx": "sub"
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "LOOP 02 | TONIC VS PHASIC WAVE",
+        "stat_pill": "CHRONIC PEAKS FLATTEN DRIVE",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Repeated intense spikes compress the gap between tonic motivation and boring life tasks, explaining why resting patiently suddenly feels restless."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "cyan",
+        "chapter_tag": "LOOP 03 | ELECTROLYTE + CORTISOL",
+        "stat_pill": "CORTISOL PEAKS AT +45 MIN",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Letting morning light trigger your healthy natural cortisol surge before drinking espresso preserves steady afternoon output past four PM."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "cyan",
+        "chapter_tag": "LOOP 03 | 60-MIN DELAY + WATER",
+        "stat_pill": "CLEARS SLEEP ADENOSINE CLEANLY",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Hydrating with cold water first and delaying coffee sixty minutes prevents dramatic afternoon crashes cleanly without doubling daily caffeine."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "violet",
+        "chapter_tag": "LOOP 04 | GRAYSCALE FRICTION",
+        "stat_pill": "STRIPE NEON URGENCY BY 50%",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Finally, loop four uses environment friction to beat willpower. Switching phone screens to dull monochrome grayscale strips artificial color salience almost instantaneously.",
+        "chapter_open": true,
+        "chapter_kicker": "LOOP 04 / 04",
+        "chapter_headline": "Adding Friction Restores Motivation"
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "amber",
+        "chapter_tag": "LOOP 03 | DEEP BREATHING PAUSE",
+        "stat_pill": "REPLACES DOOMSCROLL BREAKS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Staring across distant windows without screens between work blocks truly rests optic muscles instead of taxing visual attention across another feed."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "cyan",
+        "chapter_tag": "LOOP 02 | 30-MIN SCREEN-FREE START",
+        "stat_pill": "PRESERVES NATURAL ANCHORS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Finishing breakfast, sunlight, and one focused morning priority before checking algorithms keeps dopamine anchored toward real personal goals."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "cyan",
+        "chapter_tag": "CONCLUSION | EMBRACE 10 MIN BOREDOM",
+        "stat_pill": "REBUILDS NATURAL FOCUS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Boredom without feeds allows Default Mode neurons to consolidate goals cleanly—two days of deliberate friction flips ordinary reading and building back into crisp rewards.",
+        "chapter_open": true,
+        "chapter_kicker": "THE CONCLUSION",
+        "chapter_headline": "Reset Baseline Motivation Tonight"
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "crimson",
+        "chapter_tag": "LOOP 04 | APP TIMER WALLS",
+        "stat_pill": "ADDING 5-SEC DELAY WORKS",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Even adding a tiny five-second breathing pause prompt before distracting apps opens lowers habitual mindless taps by roughly forty percent."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "BONUS | SINGLE-TASK RULE",
+        "stat_pill": "~23 MIN TO RECOVER FOCUS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Workplace attention trials indicate switching briefly to distracting notifications takes nearly twenty minutes before deep creative problem solving locks back at full capacity."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "crimson",
+        "chapter_tag": "LOOP 03 | TOLERANCE AMPLIFICATION",
+        "stat_pill": "MORE COFFEE, LESS BENEFIT",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Heavy chronic espresso forces brain cells to sprout extra adenosine receptors—meaning skipping one morning mug plunges alertness straight below baseline."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "violet",
+        "chapter_tag": "LOOP 04 | ONE FOLDER WORKFLOW",
+        "stat_pill": "MOVE DISTRACTING APPS OFF HOME",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Clearing algorithmic icons off your first lockscreen breaks automatic thumb muscle memory cleanly without deleting useful tools forever."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "SUMMARY | RECLAIMING CURIOSITY",
+        "stat_pill": "ATTENTION IS SCARCE GOLD",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Protect morning baselines, remove glowing cues, and let unhurried boredom return—curiosity and deep concentration bounce back rapidly within one week."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "cyan",
+        "chapter_tag": "LOOP 04 | BEDROOM PHONE DOCK",
+        "stat_pill": "PHYSICAL DISTANCE BEATS WILLPOWER",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Charging screens outside arm's reach cures both late midnight scrolling and sluggish bedside snoozes cleanly in a single physical habit tweak."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "cyan",
+        "chapter_tag": "BONUS | PROTECT NIGHT SLEEP",
+        "stat_pill": "RESTORED FOCUS STARTS AT 10 PM",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Exhausted prefrontal networks always fold first under bright notifications—meaning sharp tomorrow willpower depends directly on tonight's deep sleep."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "amber",
+        "chapter_tag": "LOOP 03 | BREATH + COLD RESET",
+        "stat_pill": "ZERO ADENOSINE HANGOVER",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Splashing cold tap water and stepping briefly into bright outdoor daylight lifts waking norepinephrine cleanly without spiking afternoon adenosine rebounds."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "violet",
+        "chapter_tag": "LOOP 04 | NOTIFICATION SILENCING",
+        "stat_pill": "BATCH CHECK TWICE DAILY",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Disabling non-human app badges turns reactive reflex pickups back into intentional calm work blocks lasting forty uninterrupted minutes."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "CTA | PICK YOUR FOCUS FIX",
+        "stat_pill": "COMMENT 1-4 & SUBSCRIBE",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "I'm Suraj — which dopamine fix will you test tomorrow morning (1 to 4)? Comment below, subscribe to UnsolvedScience, and watch 7 Everyday Habits right next."
+      }
+    ]
+  },
+  {
+    "id": "ep_long_09_stress_biology",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "category_id": "28",
+    "seed": 309,
+    "thumbnail_img": "sci_sleep_cortisol.jpg",
+    "thumb_kicker": "STRESS PHYSIOLOGY",
+    "thumb_line1": "WHAT CHRONIC STRESS",
+    "thumb_line2": "DOES TO YOUR BODY",
+    "yt_title": "What Chronic Nighttime Stress Actually Does Inside Your Body",
+    "yt_tags": [
+      "stress biology",
+      "cortisol effects",
+      "vagus nerve reset",
+      "unsolvedscience",
+      "human body"
+    ],
+    "yt_description": "Why was ancient physical fear resolved in five minutes, while modern midnight inbox stress traps cortisol inside your bloodstream for hours?\n\nHost Suraj traces the biological cascade of chronic stress and the 2-minute vagal brake.\n\n{CHAPTERS}\n\nWhich stress symptom do you notice first (1 through 4)? Comment below and subscribe!\n\n#stress #cortisol #vagusnerve #unsolvedscience",
+    "danger_words": [
+      "danger",
+      "overload",
+      "damage",
+      "crash",
+      "fracture",
+      "warning",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "neurons",
+      "melatonin",
+      "sleep",
+      "dopamine",
+      "cortisol",
+      "physics"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "number",
+      "below",
+      "watch"
+    ],
+    "segments": [
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "cyan",
+        "chapter_tag": "INTRO | MODERN PREDATOR MISMATCH",
+        "stat_pill": "SURVIVAL ALARM STUCK ON",
+        "rate": "+1%",
+        "pause_after": 0.22,
+        "text": "When ancient ancestors spotted real predators, adrenaline triggered an instant physical sprint that burned emergency stress hormones cleanly away within minutes."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "INTRO | SITTING WHILE PANICKING",
+        "stat_pill": "NO PHYSICAL RELEASE VALVE",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "I'm Suraj on UnsolvedScience. Modern midnight stress sends identical blood-pressure alarms while you sit frozen inside dim rooms—here is what happens inside.",
+        "sfx": "sub"
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "cyan",
+        "chapter_tag": "STAGE 01 | CHRONIC THREAT FILTER",
+        "stat_pill": "SENSORY GAIN TUNES HIGHER",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Prolonged amygdala activity primes auditory and tactile alertness too tightly—explaining why tired stressed workers flinch over minor door clicks."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "crimson",
+        "chapter_tag": "STAGE 01 | 12MS AMYGDALA HIJACK",
+        "stat_pill": "SHUTS DOWN RATIONAL THINKING",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Stage one rewires blood away from reason. Threat signals take twelve milliseconds straight to your amygdala—quieting prefrontal logic before complex problem solving begins.",
+        "chapter_open": true,
+        "chapter_kicker": "STAGE 01 / 04",
+        "chapter_headline": "Why Stress Kills Clear Judgment"
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "crimson",
+        "chapter_tag": "STAGE 01 | HPA AXIS CASCADE",
+        "stat_pill": "CRH -> ACTH -> CORTISOL",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Within minutes of unresolved worry, your hypothalamus signals pituitary glands to release ACTH, bathing adrenal cortexes into sustained overnight cortisol pumping."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "amber",
+        "chapter_tag": "STAGE 01 | COGNITIVE TUNNELING",
+        "stat_pill": "NARROW VISION UNDER PANIC",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Emergency adrenaline narrows both visual breadth and creative problem space, locking tired minds stubbornly onto unhelpful circular rumination."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "violet",
+        "chapter_tag": "STAGE 01 | TUNNEL ATTENTION",
+        "stat_pill": "AMPLIFIES WORST-CASE GUESSES",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Chronic adrenaline biases attention selectively toward looming threats, explaining why minor worries expand frighteningly around one AM."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "STAGE 02 | CORTISOL GLUCOSE DUMP",
+        "stat_pill": "CRAVES QUICK LATE SUGAR",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Stage two spikes cortisol to unlock instant bloodstream sugar for fighting danger—causing insulin surges and sudden salt-sugar cravings even when resting flat.",
+        "chapter_open": true,
+        "chapter_kicker": "STAGE 02 / 04",
+        "chapter_headline": "Why Stress Fuels Midnight Cravings"
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "violet",
+        "chapter_tag": "STAGE 02 | STOMACH ACID SHIFT",
+        "stat_pill": "MUCUS PROTECTIVE LAYER THINS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Reduced gastric circulation lowers protective mucous barriers temporarily, explaining stressful stomach discomfort and sudden appetite loss during intense weeks."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "STAGE 01 | PREFRONTAL NOISE",
+        "stat_pill": "REDUCES WORKING MEMORY CLARITY",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "High nocturnal catecholamines dampen prefrontal synaptic steadiness—which explains why tough problems look catastrophic at midnight yet manageable after rested sleep."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "cyan",
+        "chapter_tag": "STAGE 02 | DIGESTIVE SHUTDOWN",
+        "stat_pill": "ENTERIC BLOOD YANKED AWAY",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Simultaneously, gut blood flow throttles downward sharply—turning tense dinners into indigestion, heartburn, and classic stomach butterflies."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "crimson",
+        "chapter_tag": "STAGE 02 | DIAPHRAGM LOCK",
+        "stat_pill": "SHALLOW CHEST BREATHING",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Rigid protective posture traps breathing upward inside tight ribs rather than gentle belly expansion—accidentally signaling continuous alarm back upward."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "crimson",
+        "chapter_tag": "STAGE 03 | HAIR & SLEEP TOLL",
+        "stat_pill": "MELANOCYTE + DEEP SLEEP HIT",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Stage three leaves lasting visible marks. Sustained noradrenaline surges deplete hair pigment reserves early while blocking core cooldown needed for deep restorative slumber.",
+        "chapter_open": true,
+        "chapter_kicker": "STAGE 03 / 04",
+        "chapter_headline": "Follicles & Lightened Sleep",
+        "sfx": "sub"
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "cyan",
+        "chapter_tag": "STAGE 02 | ENERGY MOBILIZATION",
+        "stat_pill": "UNUSED BLOOD SUGAR LINGERS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Because zero physical sprint follows seated screen panic, liberated blood glucose and stress triglycerides circulate unspent across sedentary evenings."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "amber",
+        "chapter_tag": "STAGE 03 | TELOMERE & RECOVERY TAX",
+        "stat_pill": "LONG CHRONIC WEAR ADDS UP",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Cellular aging research shows prolonged unbuffered caregiving or work stress accelerates wear unless steady recovery sleep and social support intervene nightly."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "violet",
+        "chapter_tag": "STAGE 03 | COGNITIVE MEMORY DRAIN",
+        "stat_pill": "HIGH CORTISOL SHRINKS RECALL",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Over weeks, prolonged cortisol hampers hippocampal focus—leaving stressed days feeling strangely blurry and difficult to recall cleanly."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "cyan",
+        "chapter_tag": "STAGE 04 | PHYSIOLOGICAL SIGH",
+        "stat_pill": "TWO INHALES + LONG EXHALE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Fortunately, humans hold one direct mechanical remote over autonomic stress. Thinking calm thoughts rarely works—altering breathing rhythm flips heart rate immediately.",
+        "chapter_open": true,
+        "chapter_kicker": "STAGE 04 / 04",
+        "chapter_headline": "The Mechanical 2-Minute Vagal Brake"
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "cyan",
+        "chapter_tag": "STAGE 03 | PARASYMPATHETIC DEFICIT",
+        "stat_pill": "DEEP REPAIR GETS DEFERRED",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Evolution prioritizes immediate predator survival cleanly ahead of tissue repair—keeping healing paused as long as stress chemistry screams alert."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "crimson",
+        "chapter_tag": "STAGE 02 | MUSCLE BRACING LOOP",
+        "stat_pill": "NECK & JAW STAY LOCKED",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Chronic threat posture contracts upper trapezius shoulders and jaw muscles unknowingly—quietly creating tension headaches long after emails close."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "amber",
+        "chapter_tag": "CONCLUSION | VAGUS BRAKE PHYSICS",
+        "stat_pill": "LONG EXHALE SLOWS PULSE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Two quick nasal inhales pop tiny lung alveoli open cleanly, followed by one long slow sigh out—activating vagus deceleration impulses straight on the spot.",
+        "chapter_open": true,
+        "chapter_kicker": "THE CONCLUSION",
+        "chapter_headline": "Double Inhale, Slow Exhale"
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "violet",
+        "chapter_tag": "STAGE 04 | VOCAL & HUMMING TRICK",
+        "stat_pill": "LARYNX VIBRATES VAGUS BRANCH",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Slow low vocal humming or singing engages laryngeal vagal branches gently—sending steady calming deceleration cues smoothly along heart fibers."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "violet",
+        "chapter_tag": "BONUS | JOURNAL BRAIN DUMP",
+        "stat_pill": "CUTS SLEEP ONSET DELAY",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Baylor sleep trials found writing tomorrow's concrete to-do items for five minutes before bed speeds falling asleep far better than reciting finished accomplishments."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "violet",
+        "chapter_tag": "STAGE 03 | HRV RECOVERY DROP",
+        "stat_pill": "LOW VARIABILITY SIGNALS STRAIN",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Smartwatches measure cardiac strain directly via heart rate variability drops—revealing how unresolved stress suppresses healing parasympathetic sleep waves."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "STAGE 04 | 90-SECOND ADRENALINE WAVE",
+        "stat_pill": "DON'T FEED SECOND STORY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Initial acute adrenaline molecules clear circulation cleanly within roughly ninety seconds unless fearful repetitive thoughts keep ordering fresh doses."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "SUMMARY | PHYSICAL RESET FIRST",
+        "stat_pill": "CALM BODY -> CALM THOUGHTS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Never wait to out-think biological panic with pure willpower—slow breathing, bright mornings, and evening movement shut stress hormones off mechanically."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "STAGE 04 | WALK BURNS RESIDUALS",
+        "stat_pill": "10-MIN WALK CLEARS MUSCLE TONE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Adding a brief brisk ten-minute evening walk completes your stress cycle physically—burning stagnant adrenaline and relaxing stiff spinal muscles cleanly."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "cyan",
+        "chapter_tag": "BONUS | SUNLIGHT & MOVEMENT",
+        "stat_pill": "MOVES LIMBS, FINISHES CYCLE",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Even stretching calves and shoulders calmly outside restores healthy heart-rate oscillations faster than scrolling indoors under harsh lamps."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "STAGE 03 | IMMUNE INFLAMMATION",
+        "stat_pill": "PROLONGED SIGNALS TIRE DEFENSES",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "While brief short stress sharpens acute immunity briefly, weeks of unbroken high stress elevate inflammatory cytokines and delay tissue healing."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "cyan",
+        "chapter_tag": "STAGE 04 | CO2 CHEMORECEPTORS",
+        "stat_pill": "DIAPHRAGM CONTROLS PULSE SPEED",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Slowing exhalations slightly lifts chest pressure gently, engaging aortic stretch receptors that command sinoatrial heart pacemakers to decelerate naturally."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "amber",
+        "chapter_tag": "CTA | IDENTIFY YOUR SIGNAL",
+        "stat_pill": "COMMENT 1-4 & SUBSCRIBE",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "I'm Suraj — which stress symptom shows up first in your body (1 to 4)? Comment below, subscribe to UnsolvedScience, and watch 5 Deep Sleep Traps next."
+      }
+    ]
+  },
+  {
+    "id": "ep_long_10_sensory_illusions",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "category_id": "28",
+    "seed": 310,
+    "thumbnail_img": "sci_cochlea_sound.jpg",
+    "thumb_kicker": "PERCEPTION ILLUSIONS",
+    "thumb_line1": "5 WAYS YOUR SENSES",
+    "thumb_line2": "EDIT REALITY SECRETLY",
+    "yt_title": "5 Ways Your Eyes & Ears Lie To You Every Single Day",
+    "yt_tags": [
+      "sensory illusions",
+      "visual cortex lies",
+      "mcgurk effect",
+      "unsolvedscience",
+      "perception science"
+    ],
+    "yt_description": "You never experience raw reality directly — your brain actively paints over blind holes, blends lip-reading into audio, and shifts skull acoustics.\n\nHost Suraj unpacks 5 daily sensory illusions.\n\n{CHAPTERS}\n\nWhich illusion shocked you most (1 through 5)? Comment below and subscribe!\n\n#illusions #perception #neuroscience #unsolvedscience",
+    "danger_words": [
+      "danger",
+      "overload",
+      "damage",
+      "crash",
+      "fracture",
+      "warning",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "neurons",
+      "melatonin",
+      "sleep",
+      "dopamine",
+      "cortisol",
+      "physics"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "number",
+      "below",
+      "watch"
+    ],
+    "segments": [
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "INTRO | DELAYED EDITING ROOM",
+        "stat_pill": "CONSCIOUSNESS LAGS ~100 MS",
+        "rate": "+1%",
+        "pause_after": 0.22,
+        "text": "Real light and sound hit sensory nerves at wildly different speeds—yet everything feels effortlessly synchronized because your brain edits reality before presenting consciousness."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "INTRO | HOST SURAJ REPORT",
+        "stat_pill": "5 EVERYDAY SENSORY TRICKS",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "I'm Suraj on UnsolvedScience. Here are five subtle illusions happening silently across your eyes and ears right now as you watch this.",
+        "sfx": "sub"
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "cyan",
+        "chapter_tag": "ILLUSION 01 | CHROMATIC EDGES",
+        "stat_pill": "RODS & CONES SPLIT LABOR",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Sharp color cone receptors crowd tightly inside central vision while low-light rods cover wide edges—leaving peripheral sight nearly black-and-white until brains infer hues."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "crimson",
+        "chapter_tag": "ILLUSION 01 | RETINAL BLIND HOLE",
+        "stat_pill": "NERVE EXIT HAS ZERO SENSORS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Illusion one patches literal black voids inside both eyeballs. Optic cables punch directly through retinal tissue leaving two blind circles registering zero photons.",
+        "chapter_open": true,
+        "chapter_kicker": "ILLUSION 01 / 05",
+        "chapter_headline": "The Real Blind Hole In Both Eyes"
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "crimson",
+        "chapter_tag": "ILLUSION 01 | TRY THE BLIND DOT",
+        "stat_pill": "15° OUTWARD FROM CENTER",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Covering your left eye while focusing cleanly on a fixed dot lets neighboring objects vanish smoothly once passing fifteen degrees outward into retinal blind zones."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "amber",
+        "chapter_tag": "ILLUSION 02 | BONE CONDUCTION TECH",
+        "stat_pill": "OPEN-EAR HEADSETS USE SKULL",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Modern sports bone-conduction headphones sit clean on cheekbones, vibrating temple bones straight into cochleas while leaving ear canals completely open to traffic."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "cyan",
+        "chapter_tag": "ILLUSION 01 | REAL-TIME INPAINTING",
+        "stat_pill": "BRAIN PAINTS OVER TEXTURE",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Instead of drifting dark holes, visual cortex areas sample surrounding backgrounds cleanly—live Photoshop filling gaps dynamically before conscious awareness notices."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "violet",
+        "chapter_tag": "ILLUSION 02 | BONE CONDUCTION",
+        "stat_pill": "SKULL DISTORTS OWN VOICE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Illusion two fools every speaker daily. While speaking, jawbones vibrate low bass through skull fluid straight to inner ears—making self-heard voices far deeper than mics capture.",
+        "chapter_open": true,
+        "chapter_kicker": "ILLUSION 02 / 05",
+        "chapter_headline": "Why Recordings Sound Unfamiliar"
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "violet",
+        "chapter_tag": "ILLUSION 02 | ECHO FEEDBACK SHOCK",
+        "stat_pill": "DELAYED VOICE CONFUSES SPEECH",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Playing your own speech back two hundred milliseconds delayed disrupts motor speech fluency immediately—showing how tightly hearing feedback calibrates tongue speed."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "violet",
+        "chapter_tag": "ILLUSION 01 | PERIPHERAL LOW COLOR",
+        "stat_pill": "FOVEA IS ONLY SHARP CENTER",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Your sharp fovea covers barely two degrees wide—almost everything outside direct reading focus stays colorful purely from memory stitches."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "amber",
+        "chapter_tag": "ILLUSION 02 | PURE AIR WAVE",
+        "stat_pill": "FRIENDS HEAR RECORDED TONE",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Friends only hear thin air-conducted waves—meaning your unfamiliar audio recording is actually how everyone else always hears you cleanly."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "crimson",
+        "chapter_tag": "ILLUSION 03 | PHONEME RESTORATION",
+        "stat_pill": "COUGH COVERS SYLLABLE SAFELY",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "When loud coughs replace single speech consonants inside clean sentences, brains hallucinate missing letters cleanly so listeners swear audio never broke."
+      },
+      {
+        "img": "sci_blue_light_night.jpg",
+        "grade": "cyan",
+        "chapter_tag": "ILLUSION 03 | LIP-AUDIO OVERRIDE",
+        "stat_pill": "EYES CHANGE HEARD SYLLABLES",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Illusion three proves ears bow silently to visual clues. In the famous McGurk experiment, watching silent lips say 'ga' transforms identical 'ba' audio into 'da' inside your mind.",
+        "chapter_open": true,
+        "chapter_kicker": "ILLUSION 03 / 05",
+        "chapter_headline": "When Your Eyes Rewrite What You Hear",
+        "sfx": "sub"
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "amber",
+        "chapter_tag": "ILLUSION 02 | INNER RESONANCE TRAP",
+        "stat_pill": "WHY SINGERS USE HEADPHONES",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Professional studio singers wear headphones during tracking specifically to bypass internal skull coloration and monitor true external microphone pitch."
+      },
+      {
+        "img": "sci_sneeze_pressure.jpg",
+        "grade": "amber",
+        "chapter_tag": "ILLUSION 03 | EXPECTATION FILTERS",
+        "stat_pill": "HEAR WHAT CAPTIONS PREDICT",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Confusing misheard song lyrics flip completely mid-listen the instant subtitles suggest alternative phonetic words inside noisy static."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "crimson",
+        "chapter_tag": "ILLUSION 03 | MULTISENSORY MERGE",
+        "stat_pill": "STITCHES HIGHEST CONFIDENCE",
+        "rate": "-1%",
+        "pause_after": 0.4,
+        "text": "Hearing literally shifts based purely on mouth movement—showing consciousness fuses senses together aggressively rather than isolating pure audio channels."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "amber",
+        "chapter_tag": "ILLUSION 04 | SACCADIC MASKING",
+        "stat_pill": "BLIND EVERY TIME YOU LOOK",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Illusion four wipes motion smears cleanly. Whenever eyes dart between screens and mirrors, brains mute visual awareness temporarily—erasing minutes of blurred life daily.",
+        "chapter_open": true,
+        "chapter_kicker": "ILLUSION 04 / 05",
+        "chapter_headline": "Spending Minutes Blind Every Hour"
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "ILLUSION 04 | ~3 SACCADES PER SEC",
+        "stat_pill": "40 MIN BLINDNESS PER DAY?",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Executing roughly three rapid eye shifts every waking second drops tens of waking minutes daily into hidden neural silence without interrupting continuity."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "cyan",
+        "chapter_tag": "ILLUSION 03 | VENTRILOQUIST EFFECT",
+        "stat_pill": "SCREEN SPEAKERS FEEL ALIGNED",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Watching movies demonstrates spatial audio capture daily: your eyes lock dialogue straight inside moving onscreen lips even when actual stereo speakers sit far beside walls."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "violet",
+        "chapter_tag": "ILLUSION 05 | COLOR CONSTANCY",
+        "stat_pill": "SHADOW COLORS INVENTED",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Finally, illusion five invents consistent white paper across yellow lamps and blue shade. Cortex calculators estimate ambient lighting guesses dynamically rather than reading raw pixels.",
+        "chapter_open": true,
+        "chapter_kicker": "ILLUSION 05 / 05",
+        "chapter_headline": "Why Colors Never Truly Stay Fixed"
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "violet",
+        "chapter_tag": "ILLUSION 04 | STABILIZED MOTION TRACK",
+        "stat_pill": "VESTIBULAR REFLEX LOCKS EYES",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Shaking your head while reading works effortlessly only because inner-ear balance crystals rotate eyeballs opposite every wobble within ten milliseconds cleanly."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "cyan",
+        "chapter_tag": "CONCLUSION | CONTROLLED PREDICTIONS",
+        "stat_pill": "SENSES VERIFY GUESSES",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Your eyes and ears never record neutral reality passively—human consciousness acts like a continuous predictive engine updated only when sensory reality breaks expectations.",
+        "chapter_open": true,
+        "chapter_kicker": "THE CONCLUSION",
+        "chapter_headline": "How Consciousness Really Builds Sight"
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "violet",
+        "chapter_tag": "ILLUSION 03 | NOISY CAFE DECODING",
+        "stat_pill": "EYES BOOST SPEECH CLARITY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Visual lip timing boosts syllable recognition across loud rooms markedly—proving hearing is silently audiovisual rather than isolated inside ears."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "ILLUSION 05 | BAYESIAN LIGHTING",
+        "stat_pill": "SHADOWS SHIFT CONTRAST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Checkerboard shadow illusions prove identical RGB grey tiles appear bright snow white inside painted shadow simply because brains compensate ambient lighting cues."
+      },
+      {
+        "img": "sci_brain_neural.jpg",
+        "grade": "amber",
+        "chapter_tag": "SUMMARY | PREDICTION MEETS TRUTH",
+        "stat_pill": "~80 MS CONSCIOUS INTEGRATION",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Wait eighty quiet milliseconds and brain editors synchronize touch, light, and audio cleanly—crafting one seamless timeline from messy offset nerve signals."
+      },
+      {
+        "img": "sci_microplastics_water.jpg",
+        "grade": "violet",
+        "chapter_tag": "ILLUSION 05 | BAYESIAN GUESSING",
+        "stat_pill": "PAST EXPERIENCE COLORS LIGHT",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Early birds exposed strongly to bright morning skies often bias toward daylight discounting—creating genuine disagreements over identical pixel values."
+      },
+      {
+        "img": "sci_cosmic_paradox.jpg",
+        "grade": "cyan",
+        "chapter_tag": "BONUS | TEST YOURSELF TONIGHT",
+        "stat_pill": "OBSERVE HOW BRAIN EDITS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Test the clock trick, blind-spot dot, and mirror gaze tonight—watching your own brain negotiate real time feels truly uncanny firsthand."
+      },
+      {
+        "img": "sci_spine_posture.jpg",
+        "grade": "amber",
+        "chapter_tag": "ILLUSION 04 | MIRROR EYE TRICK",
+        "stat_pill": "IMPOSSIBLE TO SEE OWN EYES SHIFT",
+        "rate": "-2%",
+        "pause_after": 0.22,
+        "text": "Stare alternately between left and right eyes inside a mirror—you will never witness your own eyeballs traveling mid-flick because suppression erases every transit frame."
+      },
+      {
+        "img": "sci_sleep_cortisol.jpg",
+        "grade": "cyan",
+        "chapter_tag": "ILLUSION 05 | WHITE-GOLD DRESS",
+        "stat_pill": "DIFFERENT DAYLIGHT ASSUMPTIONS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Remember the viral blue-black versus white-gold dress debate? People's brains silently subtracted either warm yellow lamps or cool blue skylights automatically."
+      },
+      {
+        "img": "sci_cochlea_sound.jpg",
+        "grade": "amber",
+        "chapter_tag": "CTA | VOTE YOUR ILLUSION",
+        "stat_pill": "COMMENT 1-5 & SUBSCRIBE",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "I'm Suraj — which sensory lie amazed you most (1 to 5)? Comment below, subscribe to UnsolvedScience, and watch 5 Terrifying Brain Glitches right next."
       }
     ]
   }

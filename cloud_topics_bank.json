@@ -9,25 +9,102 @@
     "category_id": "28",
     "seed": 201,
     "hook_pill": "EMBARRASSED TO SNEEZE?",
-    "p1_imgs": ["sci_sneeze_pressure.jpg", "sci_cochlea_sound.jpg", "sci_sneeze_pressure.jpg"],
-    "p2_imgs": ["sci_brain_neural.jpg", "sci_sneeze_pressure.jpg"],
+    "p1_imgs": [
+      "sci_sneeze_pressure.jpg",
+      "sci_cochlea_sound.jpg",
+      "sci_sneeze_pressure.jpg"
+    ],
+    "p2_imgs": [
+      "sci_brain_neural.jpg",
+      "sci_sneeze_pressure.jpg"
+    ],
     "twist_kicker": "24X PRESSURE SPIKE",
     "twist_main": "NEVER PINCH YOUR NOSE",
     "cta_kicker": "HOST SURAJ • COMMENT YES OR NO",
     "cta_main": "Watch 7 Habits Harming You (Full 9-Min)",
-    "danger_words": ["never", "rupture", "eardrums", "damage", "24", "throat", "trapped"],
-    "clue_words": ["160", "kilometers", "pressure", "sinus", "elbow", "suraj"],
-    "cta_words": ["comment", "subscribe", "yes", "no", "nine"],
-    "yt_tags": ["science", "human body facts", "dark science", "unsolvedscience", "never hold a sneeze", "shorts"],
+    "danger_words": [
+      "never",
+      "rupture",
+      "eardrums",
+      "damage",
+      "24",
+      "throat",
+      "trapped"
+    ],
+    "clue_words": [
+      "160",
+      "kilometers",
+      "pressure",
+      "sinus",
+      "elbow",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "yes",
+      "no",
+      "nine"
+    ],
+    "yt_tags": [
+      "science",
+      "human body facts",
+      "dark science",
+      "unsolvedscience",
+      "never hold a sneeze",
+      "shorts"
+    ],
     "yt_title": "Why You Should NEVER Hold In a Sneeze ⚠️ #shorts #science #facts",
     "yt_description": "Holding in a sneeze in public feels polite, yet trapped pressure shoots toward your eardrums and sinuses at 24x force.\n\nComment YES or NO if you still hold sneezes — and Subscribe to @unsolvedscience_suraj to watch our full 9-minute episode '7 Everyday Habits Science Says Are Slowly Harming You'!\n\n#science #unsolvedscience #humanbody #sciencefacts #shorts",
     "beats": [
-      {"name": "hook", "text": "Ever pinched your nose to swallow an embarrassing sneeze?", "rate": "+3%", "pitch": "+1Hz", "gain": 1.05, "pause_after": 0.18},
-      {"name": "setup", "text": "It feels polite, yet you block air moving at one hundred sixty kilometers per hour.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.0, "pause_after": 0.18},
-      {"name": "escalate", "text": "Clamp both exits shut, and internal airway pressure explodes up by twenty four times.", "rate": "+0%", "pitch": "-1Hz", "gain": 0.98, "pause_after": 0.20},
-      {"name": "panic", "text": "That shockwave blasts sideways into your delicate eardrums, sinuses, and fragile throat walls.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.05, "pause_after": 0.36},
-      {"name": "twist", "text": "Doctors have recorded torn throats from one held sneeze, so sneeze into your elbow instead.", "rate": "+0%", "pitch": "-2Hz", "gain": 0.98, "pause_after": 0.22},
-      {"name": "cta", "text": "I'm Suraj, comment YES or NO below, and subscribe for our nine-minute habits breakdown.", "rate": "+2%", "pitch": "+1Hz", "gain": 1.04, "pause_after": 0.16}
+      {
+        "name": "hook",
+        "text": "Ever pinched your nose to swallow an embarrassing sneeze?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "It feels polite, yet you block air moving at one hundred sixty kilometers per hour.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Clamp both exits shut, and internal airway pressure explodes up by twenty four times.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "That shockwave blasts sideways into your delicate eardrums, sinuses, and fragile throat walls.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Doctors have recorded torn throats from one held sneeze, so sneeze into your elbow instead.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment YES or NO below, and subscribe for our nine-minute habits breakdown.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
     ]
   },
   {
@@ -40,25 +117,102 @@
     "category_id": "28",
     "seed": 202,
     "hook_pill": "SHADOWS STARING AT 2 AM?",
-    "p1_imgs": ["sci_blue_light_night.jpg", "sci_brain_neural.jpg", "sci_sleep_cortisol.jpg"],
-    "p2_imgs": ["sci_brain_neural.jpg", "sci_sneeze_pressure.jpg"],
+    "p1_imgs": [
+      "sci_blue_light_night.jpg",
+      "sci_brain_neural.jpg",
+      "sci_sleep_cortisol.jpg"
+    ],
+    "p2_imgs": [
+      "sci_brain_neural.jpg",
+      "sci_sneeze_pressure.jpg"
+    ],
     "twist_kicker": "THE TROXLER BRAIN GLITCH",
     "twist_main": "BLINK TO RESET",
     "cta_kicker": "HOST SURAJ • COMMENT YES OR NO",
     "cta_main": "Subscribe for 5 Brain Glitches (6-Min)",
-    "danger_words": ["haunted", "hallucinate", "false", "scary", "darkness", "alarm"],
-    "clue_words": ["brain", "10", "seconds", "troxler", "neurons", "blink", "suraj"],
-    "cta_words": ["comment", "subscribe", "yes", "no", "full"],
-    "yt_tags": ["dark science", "psychology facts", "troxler effect", "brain glitches", "unsolvedscience", "shorts"],
+    "danger_words": [
+      "haunted",
+      "hallucinate",
+      "false",
+      "scary",
+      "darkness",
+      "alarm"
+    ],
+    "clue_words": [
+      "brain",
+      "10",
+      "seconds",
+      "troxler",
+      "neurons",
+      "blink",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "yes",
+      "no",
+      "full"
+    ],
+    "yt_tags": [
+      "dark science",
+      "psychology facts",
+      "troxler effect",
+      "brain glitches",
+      "unsolvedscience",
+      "shorts"
+    ],
     "yt_title": "Why Your Brain Invents Faces in a Pitch Dark Room 👁️ #shorts #darkscience",
     "yt_description": "Ever looked at a dark doorway or dim mirror at night and felt eyes staring back? That isn't paranormal—it's your visual cortex misfiring.\n\nComment YES or NO if this happened to you tonight, and Subscribe for our upcoming 6-minute deep dive on 5 Brain Glitches!\n\n#darkscience #psychology #brainfacts #unsolvedscience #shorts",
     "beats": [
-      {"name": "hook", "text": "Ever stared into a dark doorway at night, and sworn shadows watched back?", "rate": "+3%", "pitch": "+1Hz", "gain": 1.05, "pause_after": 0.18},
-      {"name": "setup", "text": "Your room isn't haunted, your brain is triggering the weird Troxler effect.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.0, "pause_after": 0.18},
-      {"name": "escalate", "text": "After ten still seconds in dim light, tired neurons fade steady shadows into blank gaps.", "rate": "+0%", "pitch": "-1Hz", "gain": 0.98, "pause_after": 0.20},
-      {"name": "panic", "text": "To fill those gaps, ancient facial circuits paint glowing eyes onto coats or dark mirrors.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.05, "pause_after": 0.36},
-      {"name": "twist", "text": "Your brain prefers a scary false alarm over missing threat, yet blinking snaps reality back.", "rate": "+0%", "pitch": "-2Hz", "gain": 0.98, "pause_after": 0.22},
-      {"name": "cta", "text": "I'm Suraj, comment YES or NO below, and subscribe for our full brain glitch episode.", "rate": "+2%", "pitch": "+1Hz", "gain": 1.04, "pause_after": 0.16}
+      {
+        "name": "hook",
+        "text": "Ever stared into a dark doorway at night, and sworn shadows watched back?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Your room isn't haunted, your brain is triggering the weird Troxler effect.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "After ten still seconds in dim light, tired neurons fade steady shadows into blank gaps.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "To fill those gaps, ancient facial circuits paint glowing eyes onto coats or dark mirrors.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Your brain prefers a scary false alarm over missing threat, yet blinking snaps reality back.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment YES or NO below, and subscribe for our full brain glitch episode.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
     ]
   },
   {
@@ -71,25 +225,100 @@
     "category_id": "28",
     "seed": 203,
     "hook_pill": "OLDER THAN THE UNIVERSE?",
-    "p1_imgs": ["sci_cosmic_paradox.jpg", "sci_microplastics_water.jpg", "sci_cosmic_paradox.jpg"],
-    "p2_imgs": ["sci_cosmic_paradox.jpg", "sci_brain_neural.jpg"],
+    "p1_imgs": [
+      "sci_cosmic_paradox.jpg",
+      "sci_microplastics_water.jpg",
+      "sci_cosmic_paradox.jpg"
+    ],
+    "p2_imgs": [
+      "sci_cosmic_paradox.jpg",
+      "sci_brain_neural.jpg"
+    ],
     "twist_kicker": "14.5 BILLION YEARS?",
     "twist_main": "THE METHUSELAH STAR",
     "cta_kicker": "HOST SURAJ • COMMENT SPACE",
     "cta_main": "Subscribe for Unsolved Cosmic Mysteries",
-    "danger_words": ["impossible", "older", "broken", "paradox", "error", "universe"],
-    "clue_words": ["13.8", "billion", "star", "190", "hubble", "suraj"],
-    "cta_words": ["comment", "subscribe", "space", "below"],
-    "yt_tags": ["space mysteries", "methuselah star", "physics paradox", "dark science", "unsolvedscience", "shorts"],
+    "danger_words": [
+      "impossible",
+      "older",
+      "broken",
+      "paradox",
+      "error",
+      "universe"
+    ],
+    "clue_words": [
+      "13.8",
+      "billion",
+      "star",
+      "190",
+      "hubble",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "space",
+      "below"
+    ],
+    "yt_tags": [
+      "space mysteries",
+      "methuselah star",
+      "physics paradox",
+      "dark science",
+      "unsolvedscience",
+      "shorts"
+    ],
     "yt_title": "The Star That Appears Older Than the Universe Itself 🌌 #shorts #space #science",
     "yt_description": "How can a real star in our galaxy look older than the 13.8-billion-year universe? Meet HD 140283, the Methuselah paradox.\n\nComment SPACE if physics paradoxes confuse you too, and Subscribe to @UnsolvedScience_Suraj for daily science episodes and alternate-day 5–8 min documentaries!\n\n#space #astronomy #science #unsolvedscience #shorts",
     "beats": [
-      {"name": "hook", "text": "How can a real star near Earth look older than the entire universe?", "rate": "+3%", "pitch": "+1Hz", "gain": 1.05, "pause_after": 0.18},
-      {"name": "setup", "text": "Astronomers spotted this baffling star nearby, and nicknamed it the Methuselah paradox.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.0, "pause_after": 0.18},
-      {"name": "escalate", "text": "Having almost zero heavy iron proves it forged right near the dawn of time.", "rate": "+0%", "pitch": "-1Hz", "gain": 0.98, "pause_after": 0.20},
-      {"name": "panic", "text": "Early measurements dated it at fourteen point five billion years, older than a thirteen point eight billion cosmos.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.05, "pause_after": 0.36},
-      {"name": "twist", "text": "Hubble distance checks trimmed the gap, yet cosmic expansion speed remains an unsolved puzzle.", "rate": "+0%", "pitch": "-2Hz", "gain": 0.98, "pause_after": 0.22},
-      {"name": "cta", "text": "I'm Suraj, comment SPACE below, and subscribe for our next cosmic mystery episode.", "rate": "+2%", "pitch": "+1Hz", "gain": 1.04, "pause_after": 0.16}
+      {
+        "name": "hook",
+        "text": "How can a real star near Earth look older than the entire universe?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Astronomers spotted this baffling star nearby, and nicknamed it the Methuselah paradox.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Having almost zero heavy iron proves it forged right near the dawn of time.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Early measurements dated it at fourteen point five billion years, older than a thirteen point eight billion cosmos.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Hubble distance checks trimmed the gap, yet cosmic expansion speed remains an unsolved puzzle.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment SPACE below, and subscribe for our next cosmic mystery episode.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
     ]
   },
   {
@@ -102,25 +331,100 @@
     "category_id": "28",
     "seed": 204,
     "hook_pill": "SLEEPING WITH WET HAIR?",
-    "p1_imgs": ["sci_sleep_cortisol.jpg", "sci_microplastics_water.jpg", "sci_sleep_cortisol.jpg"],
-    "p2_imgs": ["sci_cochlea_sound.jpg", "sci_sleep_cortisol.jpg"],
+    "p1_imgs": [
+      "sci_sleep_cortisol.jpg",
+      "sci_microplastics_water.jpg",
+      "sci_sleep_cortisol.jpg"
+    ],
+    "p2_imgs": [
+      "sci_cochlea_sound.jpg",
+      "sci_sleep_cortisol.jpg"
+    ],
     "twist_kicker": "NOT A COLD — SCALP YEAST",
     "twist_main": "DRY ROOTS 2 MINUTES",
     "cta_kicker": "HOST SURAJ • COMMENT WET OR DRY",
     "cta_main": "Watch 7 Habits Harming You (Full 9-Min)",
-    "danger_words": ["snaps", "breakage", "fungal", "yeast", "weak", "itchy"],
-    "clue_words": ["cold", "pillow", "keratin", "30", "minutes", "suraj"],
-    "cta_words": ["comment", "subscribe", "wet", "dry", "seven"],
-    "yt_tags": ["sleeping with wet hair", "science facts", "health science", "unsolvedscience", "shorts"],
+    "danger_words": [
+      "snaps",
+      "breakage",
+      "fungal",
+      "yeast",
+      "weak",
+      "itchy"
+    ],
+    "clue_words": [
+      "cold",
+      "pillow",
+      "keratin",
+      "30",
+      "minutes",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wet",
+      "dry",
+      "seven"
+    ],
+    "yt_tags": [
+      "sleeping with wet hair",
+      "science facts",
+      "health science",
+      "unsolvedscience",
+      "shorts"
+    ],
     "yt_title": "Why You Wake Up With Hair Fall & Itchy Scalp After Wet Sleep 🧬 #shorts #science",
     "yt_description": "Sleeping with wet hair doesn't cause viral colds—it weakens keratin bonds and turns your warm pillow into a yeast incubator.\n\nDo you sleep with WET or DRY hair? Comment below and watch Habit #3 in our full 9-minute video!\n\n#science #bodyfacts #sleep #unsolvedscience #shorts",
     "beats": [
-      {"name": "hook", "text": "Ever sleep with wet hair, then wake up with extra breakage and an itchy scalp?", "rate": "+3%", "pitch": "+1Hz", "gain": 1.05, "pause_after": 0.18},
-      {"name": "setup", "text": "Forget the old cold myth, wet sleep hurts hair through physics and scalp yeast.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.0, "pause_after": 0.18},
-      {"name": "escalate", "text": "Water swells keratin bonds thirty percent weaker, while cotton weaves snap lifted cuticles overnight.", "rate": "+0%", "pitch": "-1Hz", "gain": 0.98, "pause_after": 0.20},
-      {"name": "panic", "text": "Worse, body heat plus moisture turns pillow foam into an incubator for scalp yeast and dust mites.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.05, "pause_after": 0.36},
-      {"name": "twist", "text": "Cool-drying your roots for two minutes stops both breakage and fungal buildup completely.", "rate": "+0%", "pitch": "-2Hz", "gain": 0.98, "pause_after": 0.22},
-      {"name": "cta", "text": "I'm Suraj, comment WET or DRY below, and watch all seven habits on our channel.", "rate": "+2%", "pitch": "+1Hz", "gain": 1.04, "pause_after": 0.16}
+      {
+        "name": "hook",
+        "text": "Ever sleep with wet hair, then wake up with extra breakage and an itchy scalp?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Forget the old cold myth, wet sleep hurts hair through physics and scalp yeast.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Water swells keratin bonds thirty percent weaker, while cotton weaves snap lifted cuticles overnight.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Worse, body heat plus moisture turns pillow foam into an incubator for scalp yeast and dust mites.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Cool-drying your roots for two minutes stops both breakage and fungal buildup completely.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment WET or DRY below, and watch all seven habits on our channel.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
     ]
   },
   {
@@ -133,25 +437,100 @@
     "category_id": "28",
     "seed": 205,
     "hook_pill": "HEAR YOUR NAME ALONE?",
-    "p1_imgs": ["sci_cochlea_sound.jpg", "sci_brain_neural.jpg", "sci_cochlea_sound.jpg"],
-    "p2_imgs": ["sci_brain_neural.jpg", "sci_blue_light_night.jpg"],
+    "p1_imgs": [
+      "sci_cochlea_sound.jpg",
+      "sci_brain_neural.jpg",
+      "sci_cochlea_sound.jpg"
+    ],
+    "p2_imgs": [
+      "sci_brain_neural.jpg",
+      "sci_blue_light_night.jpg"
+    ],
     "twist_kicker": "AUDITORY PAREIDOLIA",
     "twist_main": "THE FAN NOISE ILLUSION",
     "cta_kicker": "HOST SURAJ • COMMENT YES OR NO",
     "cta_main": "Subscribe for 5 Brain Glitches (6-Min)",
-    "danger_words": ["ghosts", "hallucination", "static", "illusion", "whispers"],
-    "clue_words": ["name", "brain", "fan", "shower", "pareidolia", "suraj"],
-    "cta_words": ["comment", "subscribe", "yes", "no", "five"],
-    "yt_tags": ["auditory pareidolia", "hearing your name", "psychology", "dark science", "unsolvedscience", "shorts"],
+    "danger_words": [
+      "ghosts",
+      "hallucination",
+      "static",
+      "illusion",
+      "whispers"
+    ],
+    "clue_words": [
+      "name",
+      "brain",
+      "fan",
+      "shower",
+      "pareidolia",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "yes",
+      "no",
+      "five"
+    ],
+    "yt_tags": [
+      "auditory pareidolia",
+      "hearing your name",
+      "psychology",
+      "dark science",
+      "unsolvedscience",
+      "shorts"
+    ],
     "yt_title": "Why You Clearly Hear Your Name in Shower or Fan Noise 🧠 #shorts #science",
     "yt_description": "Ever turned around inside a noisy shower swearing someone called your name? Here is the strange auditory circuit causing it.\n\nComment YES or NO if this happened to you, and Subscribe to @unsolvedscience_suraj!\n\n#psychology #brainscience #unsolvedscience #shorts",
     "beats": [
-      {"name": "hook", "text": "Ever froze inside a loud shower, swearing someone called your name outside?", "rate": "+3%", "pitch": "+1Hz", "gain": 1.05, "pause_after": 0.18},
-      {"name": "setup", "text": "People blame ghosts, yet this illusion strikes near steady white noise like ceiling fans.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.0, "pause_after": 0.18},
-      {"name": "escalate", "text": "Your auditory cortex constantly scans messy static, trying hard to spot human speech melodies.", "rate": "+0%", "pitch": "-1Hz", "gain": 0.98, "pause_after": 0.20},
-      {"name": "panic", "text": "The moment random air hum matches your first name's pitch, your brain locks onto it instantly.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.05, "pause_after": 0.36},
-      {"name": "twist", "text": "Scientists call this auditory pareidolia, and exhausted late-night brains hear phantom whispers twice as often.", "rate": "+0%", "pitch": "-2Hz", "gain": 0.98, "pause_after": 0.22},
-      {"name": "cta", "text": "I'm Suraj, comment YES or NO below, and subscribe for our five brain glitches video.", "rate": "+2%", "pitch": "+1Hz", "gain": 1.04, "pause_after": 0.16}
+      {
+        "name": "hook",
+        "text": "Ever froze inside a loud shower, swearing someone called your name outside?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "People blame ghosts, yet this illusion strikes near steady white noise like ceiling fans.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Your auditory cortex constantly scans messy static, trying hard to spot human speech melodies.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "The moment random air hum matches your first name's pitch, your brain locks onto it instantly.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Scientists call this auditory pareidolia, and exhausted late-night brains hear phantom whispers twice as often.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment YES or NO below, and subscribe for our five brain glitches video.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
     ]
   },
   {
@@ -164,25 +543,100 @@
     "category_id": "28",
     "seed": 206,
     "hook_pill": "GRAVITY WARPS YOUR CLOCK",
-    "p1_imgs": ["sci_cosmic_paradox.jpg", "sci_sneeze_pressure.jpg", "sci_cosmic_paradox.jpg"],
-    "p2_imgs": ["sci_cosmic_paradox.jpg", "sci_sleep_cortisol.jpg"],
+    "p1_imgs": [
+      "sci_cosmic_paradox.jpg",
+      "sci_sneeze_pressure.jpg",
+      "sci_cosmic_paradox.jpg"
+    ],
+    "p2_imgs": [
+      "sci_cosmic_paradox.jpg",
+      "sci_sleep_cortisol.jpg"
+    ],
     "twist_kicker": "MEASURED BY ATOMIC CLOCKS",
     "twist_main": "GPS RELIES ON THIS",
     "cta_kicker": "HOST SURAJ • COMMENT TIME",
     "cta_main": "Subscribe for Unsolved Physics",
-    "danger_words": ["slower", "warps", "fail", "gravity", "drift"],
-    "clue_words": ["feet", "head", "atomic", "clocks", "einstein", "gps", "suraj"],
-    "cta_words": ["comment", "subscribe", "time", "below"],
-    "yt_tags": ["time dilation", "einstein", "physics", "science facts", "unsolvedscience", "shorts"],
+    "danger_words": [
+      "slower",
+      "warps",
+      "fail",
+      "gravity",
+      "drift"
+    ],
+    "clue_words": [
+      "feet",
+      "head",
+      "atomic",
+      "clocks",
+      "einstein",
+      "gps",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "time",
+      "below"
+    ],
+    "yt_tags": [
+      "time dilation",
+      "einstein",
+      "physics",
+      "science facts",
+      "unsolvedscience",
+      "shorts"
+    ],
     "yt_title": "Why Time Moves Slower at Your Feet Than Your Head ⏳ #shorts #physics",
     "yt_description": "Even your own phone GPS relies on Einstein's gravitational time dilation every single second.\n\nComment TIME if you never realized your head ages faster than your feet, and Subscribe for daily science!\n\n#physics #relativity #science #unsolvedscience #shorts",
     "beats": [
-      {"name": "hook", "text": "Sounds like sci-fi, yet right now, your head ages slightly faster than your feet.", "rate": "+3%", "pitch": "+1Hz", "gain": 1.05, "pause_after": 0.18},
-      {"name": "setup", "text": "Albert Einstein proved gravity doesn't just pull down, it physically slows time itself.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.0, "pause_after": 0.18},
-      {"name": "escalate", "text": "Because your shoes sit closer to Earth's core, gravity tugs harder at ankle height.", "rate": "+0%", "pitch": "-1Hz", "gain": 0.98, "pause_after": 0.20},
-      {"name": "panic", "text": "Labs watched atomic clocks drift faster just by lifting one clock thirty centimeters up.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.05, "pause_after": 0.36},
-      {"name": "twist", "text": "Without fixing this tiny time shift in orbit, every GPS map would break within days.", "rate": "+0%", "pitch": "-2Hz", "gain": 0.98, "pause_after": 0.22},
-      {"name": "cta", "text": "I'm Suraj, comment TIME below, and subscribe for daily dark science deep dives.", "rate": "+2%", "pitch": "+1Hz", "gain": 1.04, "pause_after": 0.16}
+      {
+        "name": "hook",
+        "text": "Sounds like sci-fi, yet right now, your head ages slightly faster than your feet.",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Albert Einstein proved gravity doesn't just pull down, it physically slows time itself.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Because your shoes sit closer to Earth's core, gravity tugs harder at ankle height.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Labs watched atomic clocks drift faster just by lifting one clock thirty centimeters up.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Without fixing this tiny time shift in orbit, every GPS map would break within days.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment TIME below, and subscribe for daily dark science deep dives.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
     ]
   },
   {
@@ -195,25 +649,100 @@
     "category_id": "28",
     "seed": 207,
     "hook_pill": "STILL GROGGY AFTER COFFEE?",
-    "p1_imgs": ["sci_microplastics_water.jpg", "sci_sleep_cortisol.jpg", "sci_brain_neural.jpg"],
-    "p2_imgs": ["sci_microplastics_water.jpg", "sci_cochlea_sound.jpg"],
+    "p1_imgs": [
+      "sci_microplastics_water.jpg",
+      "sci_sleep_cortisol.jpg",
+      "sci_brain_neural.jpg"
+    ],
+    "p2_imgs": [
+      "sci_microplastics_water.jpg",
+      "sci_cochlea_sound.jpg"
+    ],
     "twist_kicker": "TRIGEMINAL NERVE HACK",
     "twist_main": "WAKE IN 15 SECONDS",
     "cta_kicker": "HOST SURAJ • COMMENT COLD",
     "cta_main": "Watch Coffee Mistake #4 (Full 9-Min)",
-    "danger_words": ["crash", "groggy", "fog", "delay", "exhausted"],
-    "clue_words": ["cold", "water", "coffee", "trigeminal", "15", "seconds", "suraj"],
-    "cta_words": ["comment", "subscribe", "cold", "nine"],
-    "yt_tags": ["mammalian dive reflex", "wake up fast", "neuroscience", "science facts", "unsolvedscience", "shorts"],
+    "danger_words": [
+      "crash",
+      "groggy",
+      "fog",
+      "delay",
+      "exhausted"
+    ],
+    "clue_words": [
+      "cold",
+      "water",
+      "coffee",
+      "trigeminal",
+      "15",
+      "seconds",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "cold",
+      "nine"
+    ],
+    "yt_tags": [
+      "mammalian dive reflex",
+      "wake up fast",
+      "neuroscience",
+      "science facts",
+      "unsolvedscience",
+      "shorts"
+    ],
     "yt_title": "Still Tired After Morning Coffee? Try This 15-Second Nerve Trick ⚡ #shorts #science",
     "yt_description": "Chugging coffee right after waking blocks adenosine without clearing sleep fog—ice water flips an instant focus switch.\n\nWill you try COLD water tomorrow? Comment COLD below & watch Habit #4 in our full 9-minute video!\n\n#neuroscience #sciencefacts #morninghabit #unsolvedscience #shorts",
     "beats": [
-      {"name": "hook", "text": "Still dragging through morning brain fog, even after drinking strong coffee first thing?", "rate": "+3%", "pitch": "+1Hz", "gain": 1.05, "pause_after": 0.18},
-      {"name": "setup", "text": "Coffee takes twenty five minutes to hit, while cold water wakes you in fifteen seconds.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.0, "pause_after": 0.18},
-      {"name": "escalate", "text": "Ice water around your eyes fires rapid signals down your cranial trigeminal nerve.", "rate": "+0%", "pitch": "-1Hz", "gain": 0.98, "pause_after": 0.20},
-      {"name": "panic", "text": "Instantly your mammalian dive reflex pushes oxygenated blood straight into your sleepy prefrontal cortex.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.05, "pause_after": 0.36},
-      {"name": "twist", "text": "Splash cold water for ten seconds, and delay coffee one hour to prevent afternoon crashes.", "rate": "+0%", "pitch": "-2Hz", "gain": 0.98, "pause_after": 0.22},
-      {"name": "cta", "text": "I'm Suraj, comment COLD below, and watch why early coffee fails in our nine-minute episode.", "rate": "+2%", "pitch": "+1Hz", "gain": 1.04, "pause_after": 0.16}
+      {
+        "name": "hook",
+        "text": "Still dragging through morning brain fog, even after drinking strong coffee first thing?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Coffee takes twenty five minutes to hit, while cold water wakes you in fifteen seconds.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Ice water around your eyes fires rapid signals down your cranial trigeminal nerve.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Instantly your mammalian dive reflex pushes oxygenated blood straight into your sleepy prefrontal cortex.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Splash cold water for ten seconds, and delay coffee one hour to prevent afternoon crashes.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment COLD below, and watch why early coffee fails in our nine-minute episode.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
     ]
   },
   {
@@ -226,25 +755,98 @@
     "category_id": "28",
     "seed": 208,
     "hook_pill": "DOES THE BRAIN POWER DOWN?",
-    "p1_imgs": ["sci_brain_neural.jpg", "sci_blue_light_night.jpg", "sci_brain_neural.jpg"],
-    "p2_imgs": ["sci_cosmic_paradox.jpg", "sci_brain_neural.jpg"],
+    "p1_imgs": [
+      "sci_brain_neural.jpg",
+      "sci_blue_light_night.jpg",
+      "sci_brain_neural.jpg"
+    ],
+    "p2_imgs": [
+      "sci_cosmic_paradox.jpg",
+      "sci_brain_neural.jpg"
+    ],
     "twist_kicker": "SYNCHRONIZED GAMMA SURGE",
     "twist_main": "STILL UNSOLVED BY SCIENCE",
     "cta_kicker": "HOST SURAJ • COMMENT GAMMA",
     "cta_main": "Subscribe for Unsolved Brain Mysteries",
-    "danger_words": ["stops", "dying", "surge", "plunged", "unsolved"],
-    "clue_words": ["heart", "gamma", "brain", "eeg", "dreaming", "suraj"],
-    "cta_words": ["comment", "subscribe", "gamma", "below"],
-    "yt_tags": ["gamma waves", "neuroscience mystery", "dark science", "unsolvedscience", "shorts"],
+    "danger_words": [
+      "stops",
+      "dying",
+      "surge",
+      "plunged",
+      "unsolved"
+    ],
+    "clue_words": [
+      "heart",
+      "gamma",
+      "brain",
+      "eeg",
+      "dreaming",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "gamma",
+      "below"
+    ],
+    "yt_tags": [
+      "gamma waves",
+      "neuroscience mystery",
+      "dark science",
+      "unsolvedscience",
+      "shorts"
+    ],
     "yt_title": "The Strange Brain Surge Scientists Recorded After Cardiac Arrest 🔬 #shorts #darkscience",
     "yt_description": "Hospital EEG monitors detected organized high-frequency gamma waves even after blood pressure plunged.\n\nComment GAMMA with your theory below, and Subscribe to @unsolvedscience_suraj!\n\n#neuroscience #darkscience #brainmystery #unsolvedscience #shorts",
     "beats": [
-      {"name": "hook", "text": "When the human heart stops beating, why does brain activity suddenly flare brighter?", "rate": "+3%", "pitch": "+1Hz", "gain": 1.05, "pause_after": 0.18},
-      {"name": "setup", "text": "Hospital EEG monitors recorded an unexpected electrical storm inside the dying human cortex.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.0, "pause_after": 0.18},
-      {"name": "escalate", "text": "Minutes after blood flow plunged, neurons fired a synchronized burst of ultra-fast gamma waves.", "rate": "+0%", "pitch": "-1Hz", "gain": 0.98, "pause_after": 0.20},
-      {"name": "panic", "text": "Those exact gamma rhythms ignite only during lucid dreaming and sharp conscious memory recall.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.05, "pause_after": 0.36},
-      {"name": "twist", "text": "Scientists suspect this triggers vivid life flashes, yet why organized consciousness sparks remains unsolved.", "rate": "+0%", "pitch": "-2Hz", "gain": 0.98, "pause_after": 0.22},
-      {"name": "cta", "text": "I'm Suraj, comment GAMMA with your theory, and subscribe for our dark science episodes.", "rate": "+2%", "pitch": "+1Hz", "gain": 1.04, "pause_after": 0.16}
+      {
+        "name": "hook",
+        "text": "When the human heart stops beating, why does brain activity suddenly flare brighter?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Hospital EEG monitors recorded an unexpected electrical storm inside the dying human cortex.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Minutes after blood flow plunged, neurons fired a synchronized burst of ultra-fast gamma waves.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Those exact gamma rhythms ignite only during lucid dreaming and sharp conscious memory recall.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Scientists suspect this triggers vivid life flashes, yet why organized consciousness sparks remains unsolved.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment GAMMA with your theory, and subscribe for our dark science episodes.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
     ]
   },
   {
@@ -257,25 +859,2985 @@
     "category_id": "28",
     "seed": 209,
     "hook_pill": "TIRED AFTER 8H SLEEP?",
-    "p1_imgs": ["sci_blue_light_night.jpg", "sci_sleep_cortisol.jpg", "sci_brain_neural.jpg"],
-    "p2_imgs": ["sci_blue_light_night.jpg", "sci_sneeze_pressure.jpg"],
+    "p1_imgs": [
+      "sci_blue_light_night.jpg",
+      "sci_sleep_cortisol.jpg",
+      "sci_brain_neural.jpg"
+    ],
+    "p2_imgs": [
+      "sci_blue_light_night.jpg",
+      "sci_sneeze_pressure.jpg"
+    ],
     "twist_kicker": "480 NM NOON LIGHT TRAP",
     "twist_main": "LIGHTS OFF 30 MIN PRIOR",
     "cta_kicker": "HOST SURAJ • WATCH FULL 9-MIN EPISODE",
     "cta_main": "Subscribe to @unsolvedscience_suraj",
-    "danger_words": ["exhausted", "50%", "slashes", "wrecks", "blocking"],
-    "clue_words": ["blue", "480", "melatonin", "noon", "sleep", "suraj"],
-    "cta_words": ["comment", "subscribe", "nine", "seven"],
-    "yt_tags": ["blue light sleep", "2am scrolling", "melatonin science", "dark science", "unsolvedscience", "shorts"],
+    "danger_words": [
+      "exhausted",
+      "50%",
+      "slashes",
+      "wrecks",
+      "blocking"
+    ],
+    "clue_words": [
+      "blue",
+      "480",
+      "melatonin",
+      "noon",
+      "sleep",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "nine",
+      "seven"
+    ],
+    "yt_tags": [
+      "blue light sleep",
+      "2am scrolling",
+      "melatonin science",
+      "dark science",
+      "unsolvedscience",
+      "shorts"
+    ],
     "yt_title": "Tired Even After 8 Hours of Sleep? Stop This 15-Min Bed Habit 📱 #shorts #science",
     "yt_description": "Even 15 minutes of scrolling in a dark room blasts noon-wavelength 480nm light straight to your circadian clock.\n\nComment your bedtime below, and watch Habit #7 in our full 9-minute video '7 Everyday Habits Science Says Are Slowly Harming You'!\n\n#sleep #neuroscience #science #unsolvedscience #shorts",
     "beats": [
-      {"name": "hook", "text": "Ever slept eight full hours, yet woke up feeling like you barely rested?", "rate": "+3%", "pitch": "+1Hz", "gain": 1.05, "pause_after": 0.18},
-      {"name": "setup", "text": "Fifteen minutes of dark bedtime scrolling quietly wrecks your deepest recovery sleep stage.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.0, "pause_after": 0.18},
-      {"name": "escalate", "text": "Retinal sensors mistake four hundred eighty nanometer phone glow for harsh noon sunlight.", "rate": "+0%", "pitch": "-1Hz", "gain": 0.98, "pause_after": 0.20},
-      {"name": "panic", "text": "Your pineal gland slashes sleep melatonin fifty percent, starving nightly neural toxin clearance.", "rate": "+2%", "pitch": "+0Hz", "gain": 1.05, "pause_after": 0.36},
-      {"name": "twist", "text": "Switching screens off thirty minutes before sleep restores deep slow-wave recovery within two nights.", "rate": "+0%", "pitch": "-2Hz", "gain": 0.98, "pause_after": 0.22},
-      {"name": "cta", "text": "I'm Suraj, comment your bedtime below, and watch all seven habits in our nine-minute episode.", "rate": "+2%", "pitch": "+1Hz", "gain": 1.04, "pause_after": 0.16}
+      {
+        "name": "hook",
+        "text": "Ever slept eight full hours, yet woke up feeling like you barely rested?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Fifteen minutes of dark bedtime scrolling quietly wrecks your deepest recovery sleep stage.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Retinal sensors mistake four hundred eighty nanometer phone glow for harsh noon sunlight.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Your pineal gland slashes sleep melatonin fifty percent, starving nightly neural toxin clearance.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Switching screens off thirty minutes before sleep restores deep slow-wave recovery within two nights.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment your bedtime below, and watch all seven habits in our nine-minute episode.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_yawn_contagion",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 210,
+    "hook_pill": "WHY YOU COPY YAWNS",
+    "p1_imgs": [
+      "sci_brain_neural.jpg",
+      "sci_sleep_cortisol.jpg",
+      "sci_sneeze_pressure.jpg"
+    ],
+    "p2_imgs": [
+      "sci_blue_light_night.jpg",
+      "sci_brain_neural.jpg"
+    ],
+    "twist_kicker": "THERMOREGULATION + EMPATHY",
+    "twist_main": "COOLS OVERHEATED CORTEX",
+    "cta_kicker": "HOST SURAJ • COMMENT YES OR NO",
+    "cta_main": "Do You Yawn Watching This?",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why Looking at Someone Yawn Forces Your Brain to Copy It 🧠 #shorts #science",
+    "yt_description": "Seeing someone yawn triggers mirror neurons and thermoregulation in milliseconds. Did you yawn right now? Comment YES or NO and subscribe to @UnsolvedScience_Suraj!\n\n#neuroscience #science #yawn #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Why does simply watching a stranger yawn force your own jaw wide open?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Your brain isn't tired—two ancient neural systems hijack your breathing automatically.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "First, mirror neurons fire across your premotor cortex when eyes spot stretched faces.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Second, deep slow yawns pull cool ambient air past nasal blood vessels.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "That sharp rush cools overworked brain tissue almost one tenth of a degree.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment YES if you just yawned, and subscribe for daily brain facts.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_eye_floaters",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 211,
+    "hook_pill": "WEIRD WORM SHAPES IN EYES?",
+    "p1_imgs": [
+      "sci_sneeze_pressure.jpg",
+      "sci_blue_light_night.jpg",
+      "sci_microplastics_water.jpg"
+    ],
+    "p2_imgs": [
+      "sci_brain_neural.jpg",
+      "sci_cochlea_sound.jpg"
+    ],
+    "twist_kicker": "VITREOUS COLLAGEN SHADOWS",
+    "twist_main": "FLOATERS INSIDE EYE GEL",
+    "cta_kicker": "HOST SURAJ • COMMENT YES OR NO",
+    "cta_main": "Subscribe for Eye Mysteries",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "What Those Translucent Worms Inside Your Eyes Actually Are 👁️ #shorts #science",
+    "yt_description": "Ever seen tiny squiggly shapes drift across a bright sky? Those aren't dust on your eye. Comment YES or NO if you've spotted them and subscribe!\n\n#science #eyes #humanbody #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Ever stared at bright sky and spotted squiggly translucent worms drifting cleanly across?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "They aren't dust outside your eye—they live permanently inside your eyeball.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Your eye globe holds clear vitreous gel containing microscopic collagen protein strands.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "As years pass, tiny clumps cast blurred shadows directly onto your light-sensitive retina.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Because floaters drift inside gel, chasing them makes them dart out of sight.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment YES if you see them clearly, and subscribe for more science.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_ear_ringing",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 212,
+    "hook_pill": "SUDDEN RINGING IN QUIET ROOM?",
+    "p1_imgs": [
+      "sci_cochlea_sound.jpg",
+      "sci_brain_neural.jpg",
+      "sci_sneeze_pressure.jpg"
+    ],
+    "p2_imgs": [
+      "sci_blue_light_night.jpg",
+      "sci_cochlea_sound.jpg"
+    ],
+    "twist_kicker": "SPONTANEOUS TINNITUS BRIEF",
+    "twist_main": "COCHLEA RECALIBRATING GAIN",
+    "cta_kicker": "HOST SURAJ • COMMENT YES OR NO",
+    "cta_main": "Lower Headphone Volume",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "That Sudden High-Pitch Ringing Inside a Quiet Room Explained 👂 #shorts #science",
+    "yt_description": "Why does one ear suddenly muffle and whistle for ten seconds inside total silence? Comment YES or NO if this happens to you and subscribe!\n\n#earscience #humanbody #neuroscience #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Ever sat inside a silent bedroom, when one ear suddenly hissed with shrill ringing?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Nothing eerie happened—your inner ear cochlea just ran an involuntary electrical reset.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Inside spiral canals, microscopic stereocilia hairs convert air pressure into nerve signals.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "When a tired cell misfires spontaneously, the brain interprets stray static as pure tone.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Most ten-second rings fade safely, yet loud headphones stress those irreplaceable hairs forever.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment YES if you've heard that whistle, and protect your hearing tonight.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_sleep_paralysis",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 213,
+    "hook_pill": "AWAKE IN A FROZEN BODY?",
+    "p1_imgs": [
+      "sci_spine_posture.jpg",
+      "sci_brain_neural.jpg",
+      "sci_blue_light_night.jpg"
+    ],
+    "p2_imgs": [
+      "sci_sleep_cortisol.jpg",
+      "sci_sneeze_pressure.jpg"
+    ],
+    "twist_kicker": "GLYCINE & GABA LOCK",
+    "twist_main": "WIGGLE ONE BIG TOE",
+    "cta_kicker": "HOST SURAJ • COMMENT YES OR NEVER",
+    "cta_main": "Watch 5 Brain Glitches (6-Min)",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why Your Body Freezes While Your Eyes Open at 3 AM 👁️ #shorts #darkscience",
+    "yt_description": "Waking up unable to speak or move while sensing shadows isn't supernatural—it's REM atonia. Comment YES or NEVER and watch our 6-minute 5 Brain Glitches episode!\n\n#sleepparalysis #darkscience #neuroscience #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Ever snapped awake at three AM, wide alert yet completely unable to lift one finger?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "This terrified medieval folklore—yet science proves the paralysis protects your body nightly.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "During vivid dreaming, your brainstem locks spinal muscles with calming glycine and GABA.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "If consciousness wakes seconds before muscles unlock, dream shadows spill into reality.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Don't panic—focus calmly on wiggling just one toe or fingertip to break free.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment YES or NEVER below, and watch our six-minute glitches episode.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_brain_freezes",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 214,
+    "hook_pill": "INSTANT ICE CREAM HEADACHE?",
+    "p1_imgs": [
+      "sci_sneeze_pressure.jpg",
+      "sci_brain_neural.jpg",
+      "sci_microplastics_water.jpg"
+    ],
+    "p2_imgs": [
+      "sci_blue_light_night.jpg",
+      "sci_sneeze_pressure.jpg"
+    ],
+    "twist_kicker": "PALATE ARTERY DILATION",
+    "twist_main": "PRESS TONGUE TO ROOF",
+    "cta_kicker": "HOST SURAJ • COMMENT TRIED OR NEW",
+    "cta_main": "Share With Cold Drink Lovers",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "The Real Nerve Misfire Causing Instant Ice Cream Brain Freeze ⚡ #shorts #science",
+    "yt_description": "Why does freezing water hurt your forehead even though your brain feels zero cold? Press your tongue flat on your roof! Comment TRIED or NEW.\n\n#science #brainfreeze #neuroscience #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Why does sipping icy water stab your forehead even though brains feel zero temperature?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Biologists call this cold stimulus headache a classic cross-wired trigeminal nerve prank.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Freezing liquid chills palate capillaries abruptly, shrinking and rapidly snapping them open.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "That sharp blood surge fires pain along shared trigeminal pathways into forehead skin.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Press your warm tongue flat against your mouth roof to stop spikes in five seconds.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment TRIED or NEW below, and subscribe for daily body science.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_deja_vu_bug",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 215,
+    "hook_pill": "SWORN YOU LIVED THIS BEFORE?",
+    "p1_imgs": [
+      "sci_cosmic_paradox.jpg",
+      "sci_brain_neural.jpg",
+      "sci_blue_light_night.jpg"
+    ],
+    "p2_imgs": [
+      "sci_sleep_cortisol.jpg",
+      "sci_cosmic_paradox.jpg"
+    ],
+    "twist_kicker": "FAMILIARITY WITHOUT DATE",
+    "twist_main": "FRONTAL LOBE CATCHES ERROR",
+    "cta_kicker": "HOST SURAJ • COMMENT WEEKLY OR RARE",
+    "cta_main": "Watch 5 Time Illusions (6-Min)",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why Your Brain Swears a Brand New Moment Happened Before ⏳ #shorts #neuroscience",
+    "yt_description": "Deja vu feels like a reality glitch—it's actually your frontal cortex fact-checking a memory spark! Comment WEEKLY or RARE and watch 5 Ways Your Brain Warps Time.\n\n#dejavu #neuroscience #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Ever paused mid-sentence in a new cafe, swearing every word already happened months ago?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Deja vu isn't past lives—neuroimaging shows your frontal memory checker catching an internal glitch.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Normally two temporal lobe circuits tag familiarity and look up matching past dates.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "When fatigue misfires the familiarity spark alone, your rational brain rejects the false memory.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Ironically, healthy young brains feel deja vu most because their error detection works fast.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment WEEKLY or RARE below, and watch our time illusions documentary.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_morning_memory",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 216,
+    "hook_pill": "DREAMS VANISH IN 120 SEC?",
+    "p1_imgs": [
+      "sci_sleep_cortisol.jpg",
+      "sci_brain_neural.jpg",
+      "sci_blue_light_night.jpg"
+    ],
+    "p2_imgs": [
+      "sci_cosmic_paradox.jpg",
+      "sci_brain_neural.jpg"
+    ],
+    "twist_kicker": "HIPPOCAMPUS STAYS ASLEEP",
+    "twist_main": "LIE STILL FIRST 30 SEC",
+    "cta_kicker": "HOST SURAJ • COMMENT REMEMBER OR ERASED",
+    "cta_main": "Subscribe to @UnsolvedScience_Suraj",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why Vivid Dreams Erase Themself 120 Seconds After Waking 🧠 #shorts #sleep",
+    "yt_description": "Ninety percent of morning dreams vanish minutes after waking—here is the chemical switch erasing them. Comment REMEMBER or ERASED!\n\n#dreams #sleep #neuroscience #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Why does a cinematic dream vanish completely two minutes after your morning eyes open?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "During REM sleep, memory-writing norepinephrine stays shut off across your entire prefrontal cortex.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Even while you dream vividly, your hippocampus barely commits events into permanent storage.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Once loud alarms flood alertness chemicals back, temporary dream traces dissolve almost instantly.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Lie completely still with eyes closed thirty seconds to lock dream headlines into memory.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment REMEMBER or ERASED below, and subscribe for daily sleep science.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_stomach_second_brain",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 217,
+    "hook_pill": "STOMACH FLIPS WHEN NERVOUS?",
+    "p1_imgs": [
+      "sci_spine_posture.jpg",
+      "sci_sleep_cortisol.jpg",
+      "sci_brain_neural.jpg"
+    ],
+    "p2_imgs": [
+      "sci_sneeze_pressure.jpg",
+      "sci_sleep_cortisol.jpg"
+    ],
+    "twist_kicker": "GUT-BRAIN VAGUS HIGHWAY",
+    "twist_main": "EXHALE SLOWER THAN INHALE",
+    "cta_kicker": "HOST SURAJ • COMMENT YES OR NO",
+    "cta_main": "Try 2-Min Slow Exhale",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why Anxiety Immediately Triggers Stomach Butterflies ⚡ #shorts #humanbody",
+    "yt_description": "Why does bad news hit your stomach before your mind even finishes reading? Meet your enteric second brain. Comment YES or NO!\n\n#gutbrain #science #anxiety #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Why does an intimidating message tie physical knots inside your stomach within two seconds?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Your digestive tract houses five hundred million neurons scientists call your second brain.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "When threats trigger fight-or-flight hormones, nerves yank warm blood straight toward skeletal muscles.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Reduced gut blood flow slows stomach churning abruptly, creating tense fluttering butterflies.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Extending your exhale longer than inhaling activates the vagus brake, calming gut nerves fast.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment YES if anxiety hits your gut first, and subscribe for science.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_pruny_fingers",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 218,
+    "hook_pill": "PRUNY FINGERS IN WATER?",
+    "p1_imgs": [
+      "sci_microplastics_water.jpg",
+      "sci_spine_posture.jpg",
+      "sci_brain_neural.jpg"
+    ],
+    "p2_imgs": [
+      "sci_microplastics_water.jpg",
+      "sci_cochlea_sound.jpg"
+    ],
+    "twist_kicker": "NERVE-CONTROLLED GRIP",
+    "twist_main": "ONLY WRINKLES IF NERVES WORK",
+    "cta_kicker": "HOST SURAJ • COMMENT WATER OR GRIP",
+    "cta_main": "Subscribe for Body Mysteries",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why Fingers Wrinkle in Water Only When Nerves Work Properly 💧 #shorts #science",
+    "yt_description": "Shower skin doesn't prune from water absorption—damaged finger nerves prevent wrinkling completely! Comment WATER or GRIP below.\n\n#science #evolution #humanbody #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Most people assume bath-wrinkled fingertips swell up like wet sponges—that science is totally wrong.",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Doctors discovered something shocking: fingers with severed median nerves never wrinkle in water.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Submerged wet skin triggers sympathetic nerves to shrink tiny blood vessels underneath.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Collapsing fingertips form rigid drainage grooves built to channel water away like tire treads.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Experiments proved pruned hands grab slick wet marbles nearly twelve percent faster cleanly.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment GRIP if that surprised you, and subscribe for daily body facts.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_song_stuck",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 219,
+    "hook_pill": "SAME SONG STUCK ALL DAY?",
+    "p1_imgs": [
+      "sci_cochlea_sound.jpg",
+      "sci_brain_neural.jpg",
+      "sci_blue_light_night.jpg"
+    ],
+    "p2_imgs": [
+      "sci_cochlea_sound.jpg",
+      "sci_sneeze_pressure.jpg"
+    ],
+    "twist_kicker": "UNFINISHED LOOP EFFECT",
+    "twist_main": "LISTEN TO SONG ENDING",
+    "cta_kicker": "HOST SURAJ • COMMENT YES OR NO",
+    "cta_main": "Chew Gum To Break Loop",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why One Annoying Song Loops Forever Inside Your Head 🎵 #shorts #psychology",
+    "yt_description": "Stuck with an earworm chorus all workday? Here is why the phonological loop won't stop—and how to clear it. Comment YES or NO!\n\n#psychology #earworm #brainfacts #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Why does one catchy six-second chorus repeat inside your skull for five straight hours?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Cognitive scientists trace sticky earworms to an unfinished-task itch called the Zeigarnik effect.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Hearing just half a chorus leaves your auditory loop hunting awkwardly for missing resolution.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Your working memory replays the fragment nonstop like an open mental browser tab.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Listening through the song's real ending or chewing gum disrupts speech motor rehearsal immediately.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment YES if one song is stuck right now, and subscribe daily.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_hiccup_reflex",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 220,
+    "hook_pill": "CAN'T STOP RANDOM HICCUPS?",
+    "p1_imgs": [
+      "sci_spine_posture.jpg",
+      "sci_sneeze_pressure.jpg",
+      "sci_brain_neural.jpg"
+    ],
+    "p2_imgs": [
+      "sci_microplastics_water.jpg",
+      "sci_brain_neural.jpg"
+    ],
+    "twist_kicker": "ANCIENT SWALLOW REFLEX",
+    "twist_main": "HOLD BREATH + SWALLOW TWICE",
+    "cta_kicker": "HOST SURAJ • COMMENT TRIED OR NEW",
+    "cta_main": "Reset Phrenic Rhythm",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why Hiccups Strike Randomly & The Nerve Reset That Stops Them ⚡ #shorts #science",
+    "yt_description": "Why do sudden diaphragm spasms lock your vocal cords shut—and what actually stops hiccups biologically? Comment TRIED or NEW!\n\n#science #hiccups #humanbody #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Why does a harmless fizzy drink suddenly launch violent spasms inside your chest diaphragm?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Hiccups begin when an irritated vagus nerve misfires commands to your diaphragm muscle.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Air inhales abruptly, then your throat snaps glottis cords shut creating that awkward sound.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Evolutionists trace the circuit back to infant suckling and ancient amphibious gill breathing reflexes.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Calmly holding breath raises blood carbon dioxide, forcing brainstem centers to resume normal breathing.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment TRIED or NEW below, and subscribe for daily body hacks.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_cracking_knuckles",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 221,
+    "hook_pill": "DO KNUCKLE CRACKS HURT JOINTS?",
+    "p1_imgs": [
+      "sci_spine_posture.jpg",
+      "sci_sneeze_pressure.jpg",
+      "sci_brain_neural.jpg"
+    ],
+    "p2_imgs": [
+      "sci_sneeze_pressure.jpg",
+      "sci_spine_posture.jpg"
+    ],
+    "twist_kicker": "GAS CAVITATION POP ONLY",
+    "twist_main": "ZERO ARTHRITIS LINK PROVEN",
+    "cta_kicker": "HOST SURAJ • COMMENT CRACK OR NEVER",
+    "cta_main": "60-Year Self-Experiment Facts",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "What Actually Explodes Inside Your Knuckles When You Crack Them 🦴 #shorts #science",
+    "yt_description": "Your knuckles don't grind bone when popping—MRI scans caught microscopic gas bubbles forming inside joint fluid! Comment CRACK or NEVER.\n\n#science #bones #myths #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Does cracking your knuckles actually grind bone together and ruin your joints later?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Real-time MRI scans finally caught that loud snap on video inside healthy human hands.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Pulling a finger drops fluid pressure abruptly, pulling dissolved nitrogen gas out into bubbles.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Bubble formation or collapse pops audibly, needing twenty minutes before gas dissolves back.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Doctor Donald Unger cracked left knuckles sixty years straight—showing zero arthritis difference ever.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment CRACK or NEVER below, and subscribe for daily science truth.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_hot_shower_ideas",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 222,
+    "hook_pill": "GENIUS IDEAS IN THE SHOWER?",
+    "p1_imgs": [
+      "sci_microplastics_water.jpg",
+      "sci_brain_neural.jpg",
+      "sci_cosmic_paradox.jpg"
+    ],
+    "p2_imgs": [
+      "sci_microplastics_water.jpg",
+      "sci_brain_neural.jpg"
+    ],
+    "twist_kicker": "ZERO SCREEN DISTRACTION",
+    "twist_main": "DEFAULT NETWORK CONNECTS DOTS",
+    "cta_kicker": "HOST SURAJ • COMMENT SHOWER OR BED",
+    "cta_main": "Capture Nighttime Ideas",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why Your Best Ideas Always Appear Inside a Hot Shower 💡 #shorts #neuroscience",
+    "yt_description": "Why do brilliant solutions appear effortlessly when your phone isn't around in the shower? Comment SHOWER or BED below!\n\n#creativity #neuroscience #psychology #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Why do stubborn work breakthroughs hit effortlessly in the shower—yet never at your desk?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Warm water and repetitive rinsing put boring analytical focus quietly onto background autopilot.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Without buzzing screens feeding new input, brain regions switch into Default Mode Network.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Combined with light relaxing dopamine, distant memories collide into sudden creative aha moments.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Leaving your phone outside even ten daily minutes unlocks that exact subconscious problem solver.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment SHOWER or BED for where you think best, and subscribe.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_cold_room_sleep",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 223,
+    "hook_pill": "WAKING UP AT 3 AM SWEATING?",
+    "p1_imgs": [
+      "sci_sleep_cortisol.jpg",
+      "sci_blue_light_night.jpg",
+      "sci_brain_neural.jpg"
+    ],
+    "p2_imgs": [
+      "sci_sleep_cortisol.jpg",
+      "sci_blue_light_night.jpg"
+    ],
+    "twist_kicker": "CORE MUST COOL ~1°C",
+    "twist_main": "SET BEDROOM NEAR 18-19°C",
+    "cta_kicker": "HOST SURAJ • COMMENT COOL OR WARM",
+    "cta_main": "Fix 3 AM Wakeups Tonight",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why You Always Wake Up at 3 AM Inside a Warm Bedroom 🌡️ #shorts #sleep",
+    "yt_description": "Why does a cozy warm bedroom break deep sleep right at 3 AM? Brain cooling science explains the ideal sleep temp. Comment COOL or WARM!\n\n#sleep #neuroscience #insomnia #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Ever noticed how even soft blankets inside a warm bedroom wake you around three?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Human sleep relies critically on dropping your core body temperature roughly one full degree.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Trapped room heat prevents skin blood vessels from dumping internal warmth out efficiently.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "When thermal drift rises near early morning, brain alertness pulls you straight out of deep rest.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Cooling rooms toward nineteen Celsius or taking warm pre-bed showers accelerates internal cooldown.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment COOL or WARM sleeper below, and subscribe for sleep fixes.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_walking_doorway",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 224,
+    "hook_pill": "FORGOT WHY YOU WALKED IN?",
+    "p1_imgs": [
+      "sci_brain_neural.jpg",
+      "sci_sleep_cortisol.jpg",
+      "sci_cosmic_paradox.jpg"
+    ],
+    "p2_imgs": [
+      "sci_brain_neural.jpg",
+      "sci_blue_light_night.jpg"
+    ],
+    "twist_kicker": "ROOM BOUNDARY MEMORY WIPE",
+    "twist_main": "SAY TASK ALOUD BEFORE ENTERING",
+    "cta_kicker": "HOST SURAJ • COMMENT DAILY OR RARE",
+    "cta_main": "Watch Memory Science Next",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why Walking Through a Doorway Erases What You Came For 🚪 #shorts #psychology",
+    "yt_description": "Forgetting what you walked into the kitchen for isn't bad memory—doorways tell your brain to file chapters! Comment DAILY or RARE.\n\n#memory #psychology #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Ever walked briskly into the kitchen, stopped cold, and forgot why you entered completely?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Psychologists actually tested this across rooms and virtual doorways—naming it the event boundary effect.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Human brains chop continuous life into separate mental episodes tied closely to room environments.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Crossing one doorway signals the old episode ended, cleanly archiving fragile working thoughts.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Repeating your item aloud twice before moving keeps that working memory loop surviving transitions.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment DAILY or RARE below, and subscribe for daily psychology facts.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_phantom_vibration",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 225,
+    "hook_pill": "POCKET BUZZING WITH NO MESSAGE?",
+    "p1_imgs": [
+      "sci_blue_light_night.jpg",
+      "sci_sneeze_pressure.jpg",
+      "sci_brain_neural.jpg"
+    ],
+    "p2_imgs": [
+      "sci_blue_light_night.jpg",
+      "sci_sleep_cortisol.jpg"
+    ],
+    "twist_kicker": "SENSORY GAIN OVERDRIVE",
+    "twist_main": "SWAP POCKETS TO RESET",
+    "cta_kicker": "HOST SURAJ • COMMENT YES OR NEVER",
+    "cta_main": "Tame Notification Fatigue",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why Your Pocket Buzzes Even When Your Phone Never Rang 📱 #shorts #psychology",
+    "yt_description": "Phantom vibration syndrome hits almost ninety percent of heavy phone users. Does your pocket buzz falsely? Comment YES or NEVER!\n\n#phone #psychology #brainfacts #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Ever snatched your phone out quickly—only to see black screen with zero new notifications?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Nearly ninety percent of regular phone carriers experience phantom vibration syndrome every week.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Constant message anticipation forces cerebral cortex regions to crank up pocket tactile sensitivity.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Tiny trouser wrinkles or faint leg muscle twitches instantly get hallucinated into crisp digital buzzes.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Switching pockets weekly or turning off non-urgent badge buzzes resets nervous sensitivity cleanly.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment YES or NEVER below, and subscribe for daily brain science.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_sunset_melatonin",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 226,
+    "hook_pill": "CAN'T FALL ASLEEP AT NIGHT?",
+    "p1_imgs": [
+      "sci_blue_light_night.jpg",
+      "sci_sleep_cortisol.jpg",
+      "sci_cosmic_paradox.jpg"
+    ],
+    "p2_imgs": [
+      "sci_sleep_cortisol.jpg",
+      "sci_brain_neural.jpg"
+    ],
+    "twist_kicker": "MORNING LIGHT STARTS TIMER",
+    "twist_main": "GET 10 MIN OUTSIDE EARLY",
+    "cta_kicker": "HOST SURAJ • COMMENT TRIED OR TOMORROW",
+    "cta_main": "Fix Sleep Clock Naturally",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why 10 Minutes of Morning Sunlight Fixes Nighttime Insomnia ☀️ #shorts #sleep",
+    "yt_description": "Struggling to fall asleep at midnight actually starts at 8 AM—retinal melanopsin starts a 14-hour countdown timer! Comment TRIED or TOMORROW.\n\n#sleep #circadian #science #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Lying awake wide-eyed at midnight often starts inside your bright office morning eight hours prior.",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Window glass filters intense outdoor spectrums needed to trigger special melanopsin retinal cells.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Only ten minutes of outdoor morning daylight sends sharp anchor signals to sleep centers.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "That bright morning burst starts an internal countdown releasing natural melatonin fourteen hours later.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Stepping outside before checking feeds wakes brains rapidly and locks tonight's sleep naturally.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment TOMORROW if you'll test sunlight first, and subscribe daily.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_blind_spot_eye",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 227,
+    "hook_pill": "YOUR EYES HIDE A HOLE?",
+    "p1_imgs": [
+      "sci_sneeze_pressure.jpg",
+      "sci_brain_neural.jpg",
+      "sci_cosmic_paradox.jpg"
+    ],
+    "p2_imgs": [
+      "sci_brain_neural.jpg",
+      "sci_blue_light_night.jpg"
+    ],
+    "twist_kicker": "OPTIC NERVE GAP PATCHED",
+    "twist_main": "BRAIN PHOTOSHOPS YOUR VIEW",
+    "cta_kicker": "HOST SURAJ • COMMENT SMART OR CREEPY",
+    "cta_main": "See Reality Illusions Next",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Your Eyes Have a Literal Blind Hole That Your Brain Fakes 👁️ #shorts #science",
+    "yt_description": "Every human eye carries a true blind spot with zero light receptors—yet your brain paints over it seamlessly! Comment SMART or CREEPY.\n\n#eyes #illusion #neuroscience #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Right inside both of your eyes sits a literal blind hole capturing zero light.",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Where optic nerve cables punch straight through retinal tissue, zero light sensors fit there.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Yet staring across patterned tiles never leaves black empty holes inside your field.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Your visual cortex samples neighboring shapes and colors, painting plausible textures seamlessly live.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "In fact, what you call real vision is part optical sensor and part educated guess.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment CREEPY or SMART below, and subscribe for perception science.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_stress_gray_hair",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 228,
+    "hook_pill": "CAN STRESS TURN HAIR WHITE?",
+    "p1_imgs": [
+      "sci_sleep_cortisol.jpg",
+      "sci_spine_posture.jpg",
+      "sci_brain_neural.jpg"
+    ],
+    "p2_imgs": [
+      "sci_sleep_cortisol.jpg",
+      "sci_sneeze_pressure.jpg"
+    ],
+    "twist_kicker": "STEM CELL OVER-DEPLETION",
+    "twist_main": "SYMPATHETIC NERVES TRIGGER PIGMENT",
+    "cta_kicker": "HOST SURAJ • COMMENT STRESS OR GENES",
+    "cta_main": "Lower Daily Cortisol Spikes",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why Extreme Stress Actually Turns Hair Roots Silver ⚡ #shorts #biology",
+    "yt_description": "Science finally proved extreme stress really bleaches hair follicles permanently via sympathetic nerves! Comment STRESS or GENES below.\n\n#biology #stress #science #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Parents always blamed kids for gray hairs—Harvard biologists found that isn't just folklore.",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Extreme psychological stress fires sympathetic nerves buried deep inside every living hair root.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Noradrenaline floods dormant melanocyte stem cells, forcing rapid pigment bursts that exhaust reserves completely.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Once reserve stem cells burn through all pigment, new hair grows clear silver forever.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Slow breathing and regular deep sleep keep sympathetic surges from burning follicle factories early.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment STRESS or GENES for white hairs, and subscribe daily.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_voice_recording",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 229,
+    "hook_pill": "HATE YOUR RECORDED VOICE?",
+    "p1_imgs": [
+      "sci_cochlea_sound.jpg",
+      "sci_brain_neural.jpg",
+      "sci_sneeze_pressure.jpg"
+    ],
+    "p2_imgs": [
+      "sci_cochlea_sound.jpg",
+      "sci_blue_light_night.jpg"
+    ],
+    "twist_kicker": "SKULL BOOSTS DEEP BASS",
+    "twist_main": "OTHERS HEAR THE MIC VERSION",
+    "cta_kicker": "HOST SURAJ • COMMENT HATE IT OR FINE",
+    "cta_main": "Voice Physics Explained",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why Your Recorded Voice Sounds Like a Stranger to You Only 🎙️ #shorts #science",
+    "yt_description": "Why does your voice sound warm in your head yet squeaky on recordings? Bone conduction tricks only your own ears! Comment HATE IT or FINE.\n\n#acoustics #science #voice #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Why does hearing your own voice inside a voice note instantly make people cringe?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "When speaking aloud, listeners only hear vibrations traveling across room air into outer ears.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "You hear double pathways: air waves plus heavy jawbone vibrations humming through your skull.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Solid skull bones conduct deeper bass frequencies powerfully straight into inner cochlea fluid.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Recordings strip skull bass away, revealing the exact bright voice your friends actually recognize.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment HATE IT or FINE below, and subscribe for physics facts.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_salt_sugar_craving",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 230,
+    "hook_pill": "CAN'T STOP LATE SNACKS?",
+    "p1_imgs": [
+      "sci_sleep_cortisol.jpg",
+      "sci_microplastics_water.jpg",
+      "sci_brain_neural.jpg"
+    ],
+    "p2_imgs": [
+      "sci_sleep_cortisol.jpg",
+      "sci_blue_light_night.jpg"
+    ],
+    "twist_kicker": "FATIGUE LOWERS SELF-CONTROL",
+    "twist_main": "DRINK WATER + WAIT 10 MIN",
+    "cta_kicker": "HOST SURAJ • COMMENT SALT OR SWEET",
+    "cta_main": "Stop 11 PM Snack Loops",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why One Late-Night Salty Snack Triggers Unstoppable Cravings 🧂 #shorts #biology",
+    "yt_description": "Late-night tiredness crushes willpower by cutting prefrontal control while boosting hunger ghrelin! Comment SALT or SWEET below.\n\n#biology #sleep #nutrition #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Why is skipping just one cookie near midnight easy, yet eating half the box unstoppable?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Sleep restriction raises appetite hormone ghrelin while dimming fullness signals from stomach fat stores.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Tired prefrontal judgment loses control right as salty crunch floods striatal reward pathways rapidly.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Because dehydration mimics hunger signals closely, craving spikes hit strongest after long dry days.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Drinking full cold water and brushing teeth early stops late kitchen raids cold.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment SALT or SWEET craving below, and subscribe for body science.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_posture_mood",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 231,
+    "hook_pill": "SLOUCHING DROPS YOUR FOCUS?",
+    "p1_imgs": [
+      "sci_spine_posture.jpg",
+      "sci_brain_neural.jpg",
+      "sci_sleep_cortisol.jpg"
+    ],
+    "p2_imgs": [
+      "sci_spine_posture.jpg",
+      "sci_sneeze_pressure.jpg"
+    ],
+    "twist_kicker": "HUNCHED RIBS CUT BREATH",
+    "twist_main": "STACK EARS OVER SHOULDERS",
+    "cta_kicker": "HOST SURAJ • COMMENT CHECKING NOW or GOOD",
+    "cta_main": "Watch 7 Habits (Full 9-Min)",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why Slouching Over a Laptop Quietly Drops Focus & Mood 💻 #shorts #science",
+    "yt_description": "Hunching over desks compresses lower lungs and feeds slump fatigue back to your brain. Are you slouching right now? Comment CHECKING NOW or GOOD!\n\n#posture #science #focus #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Ever noticed heavy mid-afternoon brain fog kicking in faster when hunched over screens?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Dropping head forward adds nearly twenty-seven kilograms of leverage strain onto neck muscles.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Slumped shoulders fold over lower rib cages, cutting clean downward room for deep diaphragm breath.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Shallow chest breathing increases neck tension while subtly reinforcing low-energy feedback inside brain centers.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Lift screens toward eye level and roll shoulders back once per half hour.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment CHECKING NOW if you sat straight, and watch seven habits next.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_clock_freeze",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 232,
+    "hook_pill": "WATCHED CLOCK HAND FREEZES?",
+    "p1_imgs": [
+      "sci_cosmic_paradox.jpg",
+      "sci_brain_neural.jpg",
+      "sci_blue_light_night.jpg"
+    ],
+    "p2_imgs": [
+      "sci_cosmic_paradox.jpg",
+      "sci_sneeze_pressure.jpg"
+    ],
+    "twist_kicker": "CHRONOSTASIS BRAIN EDIT",
+    "twist_main": "PASTED OVER BLIND GAP",
+    "cta_kicker": "HOST SURAJ • COMMENT SEEN IT OR TEST",
+    "cta_main": "Watch 5 Time Illusions (6-Min)",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why a Wall Clock Hand Freezes the Split-Second You Look ⏱️ #shorts #physics",
+    "yt_description": "Look sharply at a ticking second hand—that extra frozen second is your visual cortex rewriting past milliseconds! Comment SEEN IT or TEST.\n\n#chronostasis #neuroscience #time #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Ever glanced fast at a ticking clock, swearing the first second froze oddly long?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Neuroscientists call this everyday reality glitch chronostasis, or the eerie stopped-clock illusion.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Every rapid eye flick smears vision cleanly—so your brain briefly turns sight completely blind.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Once eyes lock cleanly onto clocks, memory grafts clear clock frames backward over empty gaps.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "By erasing motion blur, consciousness invents two hundred extra fake milliseconds inside ticking time.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment SEEN IT or TEST below, and watch our six-minute time deep dive.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_music_chills",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 233,
+    "hook_pill": "MUSIC GIVES YOU CHILLS?",
+    "p1_imgs": [
+      "sci_cochlea_sound.jpg",
+      "sci_brain_neural.jpg",
+      "sci_cosmic_paradox.jpg"
+    ],
+    "p2_imgs": [
+      "sci_brain_neural.jpg",
+      "sci_cochlea_sound.jpg"
+    ],
+    "twist_kicker": "DOPAMINE REWARD ON SURPRISE",
+    "twist_main": "SAME CIRCUIT AS SURVIVAL",
+    "cta_kicker": "HOST SURAJ • COMMENT YES OR NEVER",
+    "cta_main": "Share Your Chills Track",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why One Note in Music Sends Electric Chills Down Your Spine 🎶 #shorts #neuroscience",
+    "yt_description": "Half of humans get real goosebumps from harmonic tension—PET scans found why! Comment YES or NEVER below.\n\n#music #neuroscience #frisson #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Why can one unexpected key change send literal electric chills racing down your arms?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Brain PET scans reveal musical goosebumps flood pleasure centers cleanly with powerful natural dopamine.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "First, pattern centers predict upcoming melodies while building tense anticipatory arousal inside caudate nuclei.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "When singers delay or twist harmonies artfully, surprise releases pure euphoric nucleus accumbens surges.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "People experiencing frequent frisson often show denser neural wiring linking sound and emotion centers.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment YES or NEVER below, and subscribe for brain mysteries.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_lizard_brain_dark",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 234,
+    "hook_pill": "JUMPY AT NIGHT NOISES?",
+    "p1_imgs": [
+      "sci_sneeze_pressure.jpg",
+      "sci_brain_neural.jpg",
+      "sci_blue_light_night.jpg"
+    ],
+    "p2_imgs": [
+      "sci_blue_light_night.jpg",
+      "sci_sneeze_pressure.jpg"
+    ],
+    "twist_kicker": "LOW ROAD BEATS THINKING",
+    "twist_main": "SURVIVE FIRST, ANALYZE SECOND",
+    "cta_kicker": "HOST SURAJ • COMMENT FAST OR CALM",
+    "cta_main": "Subscribe for Dark Science",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Why Sudden Loud Static Startles You Before You Know What It Is ⚡ #shorts #darkscience",
+    "yt_description": "Your survival circuit triggers jump reflexes 20 times faster than conscious thought—meet LeDoux's low road! Comment FAST or CALM.\n\n#darkscience #amygdala #neuroscience #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Why do you flinch at a falling spoon before logic even identifies harmless noise?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Neuroscientist Joseph LeDoux discovered emotional danger takes an ultra-fast shortcut bypassing rational thinking entirely.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Raw signals shoot straight from ears to your amygdala alarm center in twelve milliseconds.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Conscious visual analysis crawls behind taking nearly two hundred fifty slow analytical milliseconds.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Evolution built this split-second bias because reacting late in ancient dark meant fatal trouble.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment FAST or CALM reflex below, and subscribe for dark science.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
+    ]
+  },
+  {
+    "id": "sci_plastic_bottle_heat",
+    "lang": "en",
+    "theme": "science",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • UNSOLVED SCIENCE",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "28",
+    "seed": 235,
+    "hook_pill": "NEVER DRINK CAR WATER?",
+    "p1_imgs": [
+      "sci_microplastics_water.jpg",
+      "sci_sleep_cortisol.jpg",
+      "sci_spine_posture.jpg"
+    ],
+    "p2_imgs": [
+      "sci_sneeze_pressure.jpg",
+      "sci_microplastics_water.jpg"
+    ],
+    "twist_kicker": "UV + HEAT WEAKENS PET BONDS",
+    "twist_main": "KEEP INSULATED STEEL BOTTLE",
+    "cta_kicker": "HOST SURAJ • COMMENT STEEL OR PLASTIC",
+    "cta_main": "Simple Daily Swap",
+    "danger_words": [
+      "never",
+      "danger",
+      "overload",
+      "glitch",
+      "crash",
+      "damage",
+      "surge",
+      "panic"
+    ],
+    "clue_words": [
+      "brain",
+      "nerve",
+      "sleep",
+      "neurons",
+      "science",
+      "percent",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "yes",
+      "no"
+    ],
+    "yt_tags": [
+      "unsolvedscience",
+      "science facts",
+      "neuroscience",
+      "human body",
+      "dark science",
+      "shorts"
+    ],
+    "yt_title": "Never Drink Water Left Inside a Parked Car — Here's Why 🚗 #shorts #science",
+    "yt_description": "Closed summer cars easily exceed 60°C, accelerating chemical & microplastic shedding into thin PET bottles. Comment STEEL or PLASTIC!\n\n#microplastics #chemistry #healthscience #unsolvedscience #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Left a half-empty clear water bottle baking inside a sunny car all afternoon?",
+        "rate": "+3%",
+        "pitch": "+1Hz",
+        "gain": 1.05,
+        "pause_after": 0.18
+      },
+      {
+        "name": "setup",
+        "text": "Closed parked cabins easily pass sixty degrees Celsius, turning bottles into warm chemical reactors.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.0,
+        "pause_after": 0.18
+      },
+      {
+        "name": "escalate",
+        "text": "Sustained heat and sunlight stress thin polyethylene chains, accelerating microscopic plastic fragments into water.",
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "gain": 0.98,
+        "pause_after": 0.2
+      },
+      {
+        "name": "panic",
+        "text": "Warm temperatures also speed trace antimony leakage far faster than cool indoor shelf storage.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "gain": 1.05,
+        "pause_after": 0.36
+      },
+      {
+        "name": "twist",
+        "text": "Swapping single-use car bottles for stainless steel keeps drinking water clean across any heat.",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "gain": 0.98,
+        "pause_after": 0.22
+      },
+      {
+        "name": "cta",
+        "text": "I'm Suraj, comment STEEL or PLASTIC below, and subscribe for everyday science.",
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "gain": 1.04,
+        "pause_after": 0.16
+      }
     ]
   }
 ]
