@@ -1,6 +1,8 @@
 .env
 .agents/
 client_secret.json
+client_secret*.json
+yt_token.json
 *.mp4
 *.wav
 *.mp3

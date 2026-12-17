@@ -9,12 +9,43 @@ Usage:
 import argparse
 import json
 import os
+import subprocess
 import sys
 
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 
 
-def get_credentials(client_secrets: str | None = None):
+def _save_token_cache(token_path: str, creds):
+    payload = {
+        "client_id": creds.client_id,
+        "client_secret": creds.client_secret,
+        "refresh_token": creds.refresh_token,
+        "token_uri": creds.token_uri or "https://oauth2.googleapis.com/token",
+        "scopes": list(creds.scopes or SCOPES),
+    }
+    with open(token_path, "w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2)
+
+
+def sync_github_secrets(repo: str, creds):
+    """Push YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN via gh stdin without printing values."""
+    for name, val in [
+        ("YT_CLIENT_ID", creds.client_id),
+        ("YT_CLIENT_SECRET", creds.client_secret),
+        ("YT_REFRESH_TOKEN", creds.refresh_token),
+    ]:
+        if not val:
+            raise RuntimeError(f"Missing {name} from OAuth credentials")
+        subprocess.run(
+            ["gh", "secret", "set", name, "-R", repo],
+            input=val,
+            text=True,
+            check=True,
+        )
+    print(f"Synced 3 YouTube API secrets cleanly to GitHub repo {repo}.")
+
+
+def get_credentials(client_secrets: str | None = None, token_file: str = "yt_token.json"):
     from google.oauth2.credentials import Credentials
     from google.auth.transport.requests import Request
 
@@ -34,6 +65,21 @@ def get_credentials(client_secrets: str | None = None):
         creds.refresh(Request())
         return creds
 
+    if os.path.exists(token_file):
+        with open(token_file, encoding="utf-8") as f:
+            tok = json.load(f)
+        if tok.get("refresh_token") and tok.get("client_id") and tok.get("client_secret"):
+            creds = Credentials(
+                token=None,
+                refresh_token=tok["refresh_token"],
+                token_uri=tok.get("token_uri", "https://oauth2.googleapis.com/token"),
+                client_id=tok["client_id"],
+                client_secret=tok["client_secret"],
+                scopes=tok.get("scopes", SCOPES),
+            )
+            creds.refresh(Request())
+            return creds
+
     if not client_secrets or not os.path.exists(client_secrets):
         sys.exit(
             "Missing YouTube credentials. Set YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN "
@@ -43,11 +89,9 @@ def get_credentials(client_secrets: str | None = None):
     from google_auth_oauthlib.flow import InstalledAppFlow
 
     flow = InstalledAppFlow.from_client_secrets_file(client_secrets, SCOPES)
-    creds = flow.run_local_server(port=0)
-    print("\n=== SAVE THESE TO GITHUB SECRETS ===")
-    print(f"YT_CLIENT_ID={creds.client_id}")
-    print(f"YT_CLIENT_SECRET={creds.client_secret}")
-    print(f"YT_REFRESH_TOKEN={creds.refresh_token}")
+    creds = flow.run_local_server(port=0, prompt="consent")
+    _save_token_cache(token_file, creds)
+    print(f"OAuth login succeeded. Credentials cached securely to {token_file} (gitignored).")
     return creds
 
 
@@ -105,6 +149,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--auth-only", action="store_true")
     ap.add_argument("--client-secrets", default="client_secret.json")
+    ap.add_argument("--token-file", default="yt_token.json")
+    ap.add_argument("--sync-gh-repo", default=None, help="Optional owner/repo to upload OAuth secrets via gh CLI")
     ap.add_argument("--video")
     ap.add_argument("--title", default="Unsolved Science Video")
     ap.add_argument("--description", default="#science #unsolvedscience #facts")
@@ -115,7 +161,9 @@ def main():
     ap.add_argument("--privacy", default="private", choices=["private", "unlisted", "public"])
     args = ap.parse_args()
 
-    creds = get_credentials(args.client_secrets)
+    creds = get_credentials(args.client_secrets, token_file=args.token_file)
+    if args.sync_gh_repo:
+        sync_github_secrets(args.sync_gh_repo, creds)
     if args.auth_only:
         return
     if not args.video:
