@@ -8,6 +8,7 @@ Hyperframes, and renders short.mp4 + youtube_upload_pack.md into --out-dir.
 """
 import argparse
 import asyncio
+import glob
 import json
 import math
 import os
@@ -28,7 +29,13 @@ WIN_HF_CLI = r"C:\Users\KINGSURAJSUMAN\AppData\Local\npm-cache\_npx\702923228c2c
 
 def hf_cmd(*args: str) -> list[str]:
     if os.path.exists(WIN_HF_CLI):
-        return ["node", WIN_HF_CLI, *args]
+        nvm_nodes = sorted(glob.glob(os.path.expanduser(r"~\AppData\Local\nvm\v*\node.exe")), reverse=True)
+        node_bin = shutil.which("node") or (
+            nvm_nodes[0] if nvm_nodes else (
+                r"C:\Program Files\nodejs\node.exe" if os.path.exists(r"C:\Program Files\nodejs\node.exe") else "node"
+            )
+        )
+        return [node_bin, WIN_HF_CLI, *args]
     hf_bin = shutil.which("hyperframes")
     if hf_bin:
         return [hf_bin, *args]
@@ -38,8 +45,35 @@ def hf_cmd(*args: str) -> list[str]:
 sys.path.insert(0, SK_SCRIPTS)
 import hk_audio as A
 
-VOICE = "en-US-AndrewNeural"
+VOICE = "en-US-AndrewMultilingualNeural"
 SR = A.SR
+
+HOST_BADGE_CSS = """
+    .host-strip {
+      position: absolute; left: 140px; top: 205px; width: 800px; z-index: 8; pointer-events: none;
+      display: flex; justify-content: center;
+    }
+    .host-pill {
+      display: inline-flex; align-items: center; gap: 12px; padding: 9px 20px; border-radius: 999px;
+      background: rgba(6, 11, 20, 0.84); border: 1px solid rgba(34, 211, 238, 0.45);
+      color: #E2E8F0; font-size: 24px; font-weight: 700; letter-spacing: 0.08em;
+    }
+    .host-dot { width: 10px; height: 10px; border-radius: 50%; background: #22D3EE; display: inline-block; }
+    .host-bars { display: inline-flex; align-items: flex-end; gap: 4px; height: 18px; }
+    .host-bar { width: 4px; border-radius: 2px; background: #22D3EE; height: 8px; }
+"""
+
+HOST_WAVE_JS = """
+    function pulseHostWave(t) {
+      for (let i = 1; i <= 4; i++) {
+        const el = document.getElementById("hb-" + i);
+        if (el) {
+          const h = 6 + Math.abs(Math.sin(t * (5.2 + i * 1.4) + i)) * 12;
+          el.style.height = h.toFixed(1) + "px";
+        }
+      }
+    }
+"""
 
 ATMO_SCRIPT = """
     const cvs = document.getElementById("atmo-canvas");
@@ -85,45 +119,18 @@ def ff_dur(path: str) -> float:
 
 
 async def synth_beat(proj: str, idx: int, b: dict, voice: str = VOICE):
-    raw_mp3 = os.path.join(proj, f"assets/vo_parts/beat_{idx}.mp3")
     wav_path = os.path.join(proj, f"assets/vo_parts/beat_{idx}.wav")
-    for attempt in range(4):
-        try:
-            comm = edge_tts.Communicate(
-                b["text"], voice, rate=b["rate"], pitch="+0Hz", boundary="WordBoundary"
-            )
-            words = []
-            audio = bytearray()
-            async for ch in comm.stream():
-                if ch["type"] == "audio":
-                    audio.extend(ch["data"])
-                elif ch["type"] == "WordBoundary":
-                    s = ch["offset"] / 10_000_000.0
-                    d = ch["duration"] / 10_000_000.0
-                    words.append({"text": ch["text"], "start": s, "end": s + max(d, 0.10)})
-            break
-        except Exception:
-            if attempt == 3:
-                raise
-            await asyncio.sleep(1.5)
-
-    with open(raw_mp3, "wb") as f:
-        f.write(audio)
-
-    af = (
-        f"highpass=f=85,"
-        f"equalizer=f=160:t=q:w=1.2:g=3.0,"
-        f"equalizer=f=2800:t=q:w=1.4:g=1.8,"
-        f"equalizer=f=6500:t=q:w=2.0:g=-3.0,"
-        f"acompressor=threshold=-18dB:ratio=2.5:attack=15:release=120,"
-        f"aecho=0.8:0.9:14:0.06,"
-        f"volume={b['gain']}"
+    words, dur = await A.synth_natural_vo(
+        b["text"],
+        voice,
+        wav_path,
+        os.path.join(proj, "assets/vo_parts"),
+        f"beat_{idx}",
+        rate=b.get("rate", "+0%"),
+        pitch=b.get("pitch", "+0Hz"),
+        gain=float(b.get("gain", 1.0)),
     )
-    subprocess.run(
-        ["ffmpeg", "-y", "-v", "error", "-i", raw_mp3, "-af", af, "-ac", "1", "-ar", "48000", wav_path],
-        check=True,
-    )
-    return wav_path, words, ff_dur(wav_path)
+    return wav_path, words, dur
 
 
 def place(buf, sfx, t_sec, gain=1.0):
@@ -304,7 +311,7 @@ def write_composition(proj: str, cfg: dict, total: float, words: list, beats: di
     @font-face {{ font-family: "DevaBold"; src: url("assets/fonts/FreeSansBold.ttf") format("truetype"); font-weight: 700; }}
     #root {{ position: absolute; inset: 0; overflow: visible; font-family: "DevaBold", sans-serif; pointer-events: none; }}
     .cap-group {{
-      position: absolute; left: 120px; top: 1120px; width: 660px;
+      position: absolute; left: 140px; top: 1120px; width: 760px;
       display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline;
       gap: 10px 16px; padding: 16px 22px; border-radius: 18px;
       background: rgba(6, 7, 11, 0.80); border: 1px solid rgba(255, 255, 255, 0.14);
@@ -359,21 +366,25 @@ def write_composition(proj: str, cfg: dict, total: float, words: list, beats: di
     #atmo-canvas {{ position: absolute; inset: 0; width: 1080px; height: 1920px; pointer-events: none; z-index: 5; }}
     .vignette {{ position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 50% 42%, rgba(0,0,0,0) 34%, rgba(3,4,8,0.82) 100%); z-index: 6; }}
     .flash-white {{ position: absolute; inset: 0; pointer-events: none; background: rgba(220,235,255,0.72); opacity: 0; z-index: 7; }}
-    .hook-badge {{ position: absolute; left: 120px; top: 295px; width: 660px; text-align: center; z-index: 8; pointer-events: none; }}
+    {HOST_BADGE_CSS}
+    .hook-badge {{ position: absolute; left: 140px; top: 285px; width: 800px; text-align: center; z-index: 8; pointer-events: none; }}
     .hook-pill {{ display: inline-block; padding: 10px 24px; border-radius: 999px; background: rgba(185,28,28,0.88); border: 1px solid rgba(252,165,165,0.5); color: #FFF; font-size: 32px; font-weight: 700; }}
   </style>
   <div id="root" data-composition-id="scenes-p1" data-width="1080" data-height="1920">
-    <div id="cam-rig-1">
+    <div id="cam-rig-1" data-layout-allow-overflow>
       <div id="p1-hook" class="shot-layer clip" data-start="0" data-duration="{round(t_setup + 0.15, 3)}" style="opacity: 1;">
-        <img id="p1-img-hook" class="shot-img" src="assets/scenes/{cfg['p1_imgs'][0]}" alt="Hook" />
+        <img id="p1-img-hook" class="shot-img" data-layout-allow-overflow src="assets/scenes/{cfg['p1_imgs'][0]}" alt="Hook" />
       </div>
       <div id="p1-setup" class="shot-layer clip" data-start="{round(t_setup - 0.1, 3)}" data-duration="{round(t_esc - t_setup + 0.2, 3)}">
-        <img id="p1-img-setup" class="shot-img" src="assets/scenes/{cfg['p1_imgs'][1]}" alt="Setup" />
+        <img id="p1-img-setup" class="shot-img" data-layout-allow-overflow src="assets/scenes/{cfg['p1_imgs'][1]}" alt="Setup" />
       </div>
       <div id="p1-esc" class="shot-layer clip" data-start="{round(t_esc - 0.1, 3)}" data-duration="{round(split_t - t_esc + 0.2, 3)}">
-        <img id="p1-img-esc" class="shot-img" src="assets/scenes/{cfg['p1_imgs'][2]}" alt="Escalate" />
+        <img id="p1-img-esc" class="shot-img" data-layout-allow-overflow src="assets/scenes/{cfg['p1_imgs'][2]}" alt="Escalate" />
         <div class="cold-tint" data-layout-allow-overlap></div>
       </div>
+    </div>
+    <div class="host-strip" data-layout-allow-overlap>
+      <div class="host-pill"><span class="host-dot"></span><span>{cfg.get('host_badge', 'SURAJ • UNSOLVED SCIENCE')}</span><span class="host-bars"><span id="hb-1" class="host-bar"></span><span id="hb-2" class="host-bar"></span><span id="hb-3" class="host-bar"></span><span id="hb-4" class="host-bar"></span></span></div>
     </div>
     <div id="hook-badge" class="hook-badge clip" data-start="0" data-duration="{round(t_setup - 0.3, 3)}"><span class="hook-pill">{cfg['hook_pill']}</span></div>
     <canvas id="atmo-canvas" width="1080" height="1920" data-layout-allow-overlap></canvas>
@@ -383,11 +394,13 @@ def write_composition(proj: str, cfg: dict, total: float, words: list, beats: di
   <script>
     window.__timelines = window.__timelines || {{}};
     {ATMO_SCRIPT}
+    {HOST_WAVE_JS}
     const tl = gsap.timeline({{
       paused: true,
       onUpdate: function() {{
         const t = this.time();
         renderAtmo(t);
+        pulseHostWave(t);
         const rig = document.getElementById("cam-rig-1");
         if (rig) {{
           const dx = Math.sin(t * 1.9) * 5 + Math.cos(t * 3.7) * 2.5;
@@ -433,30 +446,34 @@ def write_composition(proj: str, cfg: dict, total: float, words: list, beats: di
     #atmo-canvas {{ position: absolute; inset: 0; width: 1080px; height: 1920px; pointer-events: none; z-index: 5; }}
     .vignette {{ position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 50% 42%, rgba(0,0,0,0) 34%, rgba(3,4,8,0.82) 100%); z-index: 6; }}
     .flash-red {{ position: absolute; inset: 0; pointer-events: none; background: rgba(195,12,24,0.68); opacity: 0; z-index: 7; }}
-    .twist-card {{ position: absolute; left: 120px; top: 300px; width: 660px; text-align: center; opacity: 0; z-index: 8; pointer-events: none; }}
+    .twist-card {{ position: absolute; left: 140px; top: 290px; width: 800px; text-align: center; opacity: 0; z-index: 8; pointer-events: none; }}
     .twist-year {{ font-size: 40px; font-weight: 700; letter-spacing: 0.16em; color: #FCA5A5; text-shadow: 0 4px 18px rgba(0,0,0,0.95); }}
-    .twist-name {{ margin-top: 10px; font-size: 80px; font-weight: 900; color: #EF4444; text-shadow: 0 6px 28px rgba(0,0,0,0.98); }}
+    .twist-name {{ margin-top: 10px; font-size: 76px; font-weight: 900; color: #EF4444; text-shadow: 0 6px 28px rgba(0,0,0,0.98); }}
     .cta-card {{
-      position: absolute; left: 120px; top: 295px; width: 660px; text-align: center; opacity: 0; z-index: 8; pointer-events: none;
+      position: absolute; left: 140px; top: 285px; width: 800px; text-align: center; opacity: 0; z-index: 8; pointer-events: none;
       padding: 18px 22px; border-radius: 20px; background: rgba(8,12,22,0.86); border: 1px solid rgba(34,211,238,0.45);
     }}
+    {HOST_BADGE_CSS}
     .cta-kicker {{ font-size: 28px; font-weight: 700; color: #22D3EE; }}
     .cta-main {{ margin-top: 8px; font-size: 40px; font-weight: 700; color: #FFF; line-height: 1.25; }}
   </style>
   <div id="root" data-composition-id="scenes-p2" data-width="1080" data-height="1920">
-    <div id="cam-rig-2">
+    <div id="cam-rig-2" data-layout-allow-overflow>
       <div id="p2-panic" class="shot-layer clip" data-start="0" data-duration="{round(tw_loc + 0.1, 3)}" style="opacity: 1;">
-        <img id="p2-img-panic" class="shot-img" src="assets/scenes/{cfg['p2_imgs'][0]}" alt="Panic" />
+        <img id="p2-img-panic" class="shot-img" data-layout-allow-overflow src="assets/scenes/{cfg['p2_imgs'][0]}" alt="Panic" />
         <div class="night-blue" data-layout-allow-overlap></div>
       </div>
       <div id="p2-twist" class="shot-layer clip" data-start="{round(tw_loc - 0.1, 3)}" data-duration="{round(cta_loc - tw_loc + 0.3, 3)}">
-        <img id="p2-img-twist" class="shot-img" src="assets/scenes/{cfg['p2_imgs'][1]}" alt="Twist" />
+        <img id="p2-img-twist" class="shot-img" data-layout-allow-overflow src="assets/scenes/{cfg['p2_imgs'][1]}" alt="Twist" />
         <div id="p2-crimson" class="crimson-tint" data-layout-allow-overlap></div>
       </div>
       <div id="p2-cta" class="shot-layer clip" data-start="{cta_loc}" data-duration="{round(p2_dur - cta_loc, 3)}">
-        <img id="p2-img-cta" class="shot-img" src="assets/scenes/{cfg.get('cta_img', cfg['p1_imgs'][0])}" alt="Science CTA" />
+        <img id="p2-img-cta" class="shot-img" data-layout-allow-overflow src="assets/scenes/{cfg.get('cta_img', 'sci_blue_light_night.jpg')}" alt="Host Suraj CTA" />
         <div class="night-blue" data-layout-allow-overlap></div>
       </div>
+    </div>
+    <div class="host-strip" data-layout-allow-overlap>
+      <div class="host-pill"><span class="host-dot"></span><span>{cfg.get('host_badge', 'SURAJ • UNSOLVED SCIENCE')}</span><span class="host-bars"><span id="hb-1" class="host-bar"></span><span id="hb-2" class="host-bar"></span><span id="hb-3" class="host-bar"></span><span id="hb-4" class="host-bar"></span></span></div>
     </div>
     <div id="p2-twist-card" class="twist-card clip" data-start="{round(tw_end_loc - 2.3, 3)}" data-duration="2.3">
       <div class="twist-year">{cfg['twist_kicker']}</div>
@@ -473,11 +490,13 @@ def write_composition(proj: str, cfg: dict, total: float, words: list, beats: di
   <script>
     window.__timelines = window.__timelines || {{}};
     {ATMO_SCRIPT}
+    {HOST_WAVE_JS}
     const tl = gsap.timeline({{
       paused: true,
       onUpdate: function() {{
         const t = this.time();
         renderAtmo(t + {split_t});
+        pulseHostWave(t + {split_t});
         const rig = document.getElementById("cam-rig-2");
         if (rig) {{
           const dx = Math.sin(t * 2.1) * 5.5 + Math.cos(t * 4.1) * 2.5;

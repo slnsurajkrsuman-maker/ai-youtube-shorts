@@ -35,7 +35,7 @@ SHARED_FONTS = os.path.join(ROOT, "shared_assets", "fonts")
 sys.path.insert(0, SK_SCRIPTS)
 import hk_audio as A
 
-DEFAULT_VOICE = "en-US-AndrewNeural"
+DEFAULT_VOICE = "en-US-AndrewMultilingualNeural"
 FPS = 30
 SR = A.SR
 
@@ -70,16 +70,16 @@ def esc_ass(text: str) -> str:
 
 
 async def synth_subbeat(proj: str, idx: int, b: dict, voice: str):
-    raw_mp3 = os.path.join(proj, f"assets/vo_parts/seg_{idx:02d}.mp3")
     wav_path = os.path.join(proj, f"assets/vo_parts/seg_{idx:02d}.wav")
     padded_wav = os.path.join(proj, f"assets/vo_parts/seg_{idx:02d}_pad.wav")
     gain = float(b.get("gain", 1.0))
     rate = b.get("rate", "+0%")
+    pitch = b.get("pitch", "+0Hz")
     pause_after = float(b.get("pause_after", 0.25))
 
     cache_dir = os.path.join(proj, "assets/vo_cache")
     os.makedirs(cache_dir, exist_ok=True)
-    sig = hashlib.sha1(f"{voice}|{rate}|{gain}|{pause_after}|{b['text']}".encode("utf-8")).hexdigest()[:16]
+    sig = hashlib.sha1(f"{voice}|{rate}|{pitch}|{gain}|{pause_after}|{b['text']}".encode("utf-8")).hexdigest()[:16]
     cache_wav = os.path.join(cache_dir, f"{sig}.wav")
     cache_meta = os.path.join(cache_dir, f"{sig}.json")
     if os.path.exists(cache_wav) and os.path.exists(cache_meta):
@@ -88,43 +88,16 @@ async def synth_subbeat(proj: str, idx: int, b: dict, voice: str):
         shutil.copy2(cache_wav, padded_wav)
         return padded_wav, meta["words"], meta["n_frames"], meta["exact_dur"]
 
-    for attempt in range(4):
-        try:
-            comm = edge_tts.Communicate(
-                b["text"], voice, rate=rate, pitch="+0Hz", boundary="WordBoundary"
-            )
-            words = []
-            audio = bytearray()
-            async for ch in comm.stream():
-                if ch["type"] == "audio":
-                    audio.extend(ch["data"])
-                elif ch["type"] == "WordBoundary":
-                    s = ch["offset"] / 10_000_000.0
-                    d = ch["duration"] / 10_000_000.0
-                    words.append({"text": ch["text"], "start": s, "end": s + max(d, 0.10)})
-            break
-        except Exception:
-            if attempt == 3:
-                raise
-            await asyncio.sleep(1.5)
-
-    with open(raw_mp3, "wb") as f:
-        f.write(audio)
-
-    af = (
-        f"highpass=f=85,"
-        f"equalizer=f=160:t=q:w=1.2:g=2.8,"
-        f"equalizer=f=2800:t=q:w=1.4:g=1.6,"
-        f"equalizer=f=6500:t=q:w=2.0:g=-3.0,"
-        f"acompressor=threshold=-18dB:ratio=2.4:attack=15:release=120,"
-        f"aecho=0.8:0.9:12:0.05,"
-        f"volume={gain}"
+    words, raw_dur = await A.synth_natural_vo(
+        b["text"],
+        voice,
+        wav_path,
+        os.path.join(proj, "assets/vo_parts"),
+        f"seg_{idx:02d}",
+        rate=rate,
+        pitch=pitch,
+        gain=gain,
     )
-    subprocess.run(
-        ["ffmpeg", "-y", "-v", "error", "-i", raw_mp3, "-af", af, "-ac", "1", "-ar", str(SR), wav_path],
-        check=True,
-    )
-    raw_dur = ff_dur(wav_path)
     # Quantize exact segment duration to whole 30fps frames to guarantee 0.000s A/V drift across 9+ min
     n_frames = max(60, int(math.ceil((raw_dur + pause_after) * FPS)))
     exact_dur = n_frames / float(FPS)

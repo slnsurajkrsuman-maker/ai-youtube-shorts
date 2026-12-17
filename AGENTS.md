@@ -1,24 +1,25 @@
-# AI Video Editor Rules
+# UnsolvedScience_Suraj — AI Video Editor & Cloud Pipeline Rules
 
 - Run `video-use` with the Python inside its `.venv`:
   `.\.agents\skills\video-use\.venv\Scripts\python.exe`
-- Use free local voice and transcription tools instead of paid APIs when no `ELEVENLABS_API_KEY` is set:
-  - Transcription (word-level timestamps): use local `whisper-cpp` (`hyperframes transcribe`, with `HYPERFRAMES_WHISPER_PATH` pointing to `whisper-cli.exe`).
-  - Voiceover / TTS: use local `Kokoro` (`kokoro-onnx` + `soundfile`) or `edge-tts` (`hi-IN-MadhurNeural` / `hi-IN-SwaraNeural`) with natural pitch (`+0Hz`), proper hooks, comma pauses, and beat-specific pacing (no robotic monotone or chopped breaths).
+- Use free local/cloud voice and transcription tools instead of paid APIs when no `ELEVENLABS_API_KEY` is set:
+  - Transcription (word-level timestamps): local `whisper-cpp` (`hyperframes transcribe`, with `HYPERFRAMES_WHISPER_PATH` pointing to `whisper-cli.exe`).
+  - Voiceover / TTS: constant host voice **"Suraj"** via `edge-tts` (`en-US-AndrewMultilingualNeural` default, or local `Kokoro-82M`), processed through `hk_audio.synth_natural_vo()` with natural comma-breath splitting (`110–210ms` micro-pauses), beat-calibrated pitch contours (`-2Hz` to `+1Hz`), and broadcast warmth EQ (never robotic monotone).
 - When the user says **"edit my video"**:
   1. Use `video-use` to analyze and cut `clip.mp4` (removing pauses, filler words, and bad takes) using local transcription if no ElevenLabs key is configured.
   2. Use `hyperframes` to add word-by-word captions and a hook title at `1080x1920` and `30 fps`.
   3. Show the user the plan first, then a preview, and render `reel.mp4` only after the user approves.
 
 ## Story Structure, Audience Growth & YouTube Feb 2027 Policy Rules
-- **Target Audience & Problem:** Address a relatable real-life habit or late-night fear in the first 3 seconds so viewers don't swipe away.
-- **Consistent Character & Realistic Visuals:** Keep one consistent main character/narrator across all scenes (anchor portrait + matched character scenes) synced with the voice, avoiding flat cartoon shapes or unrelated stock slides.
-- **5-Part Shorts/Reels Structure:**
-  1. **0–3.5s Hook:** Direct relatable question or rule with a crisp visual hook.
-  2. **3.5–13s Setup:** Anchor protagonist + clear stakes/rule.
-  3. **13–30s Escalation:** 2–3 tight sensory beats with shifting voice pacing and sound design.
-  4. **30–39s Climax Twist:** Silence drop before the reveal, then fast visual + audio payoff.
-  5. **39–48s Growth CTA:** Natural curiosity/discussion prompt (comment question + Part 2 / Subscribe invite) without spammy engagement bait.
+- **Target Audience & Common Problem:** Address a real daily problem viewers face tonight or this morning (poor sleep, daytime brain fog, night sensory glitches, harmless-looking body habits) inside the **first 2.5 seconds** so curious viewers (16–35) stop scrolling.
+- **Constant Host Voice & Character Identity:** Keep one constant narrator voice (`en-US-AndrewMultilingualNeural` — Host **Suraj**) paired with consistent **Host Suraj** visual HUD signature (`SURAJ • UNSOLVED SCIENCE` badge, reactive waveform bars, and dark-science visual consistency across all Shorts and Long videos).
+- **6-Stage Retention & Conversion Structure:**
+  1. **0–3s Problem Hook:** Call out a real symptom or habit hurting the viewer today.
+  2. **3–9s Relatable Empathy:** Validate the viewer's real-life experience (no textbook intro).
+  3. **9–21s Science Mechanism:** Explain the physiological/physical cause with concrete data badges.
+  4. **21–27s Silence Drop + Reveal:** `0.45s` breath silence, subtle tone shift (`-2Hz`), sharp truth card.
+  5. **27–32s 10-Second Actionable Fix:** Give one practical fix they can apply immediately tonight.
+  6. **32–36s Dual-Goal CTA Funnel:** Personal sign-off from Host Suraj combining an easy specific comment prompt + Subscribe/Watch Long Episode funnel.
 - **YouTube Feb 2027 Policy Compliance:**
-  - Avoid "inauthentic content" flags (no static slideshows or generic recycled templates—use continuous motion, layered cinematography, dynamic pacing, and original storytelling).
-  - Remind the creator to toggle YouTube Studio's **"Altered or synthetic content"** disclosure when uploading photorealistic AI-generated scenes.
+  - Avoid "inauthentic content" flags (no static slideshows, copied tags like `AnimationRelates`, or flat templated TTS—use continuous camera motion, dynamic HUD data overlays, comma-paused narration, and consistent host branding).
+  - Always upload default `Private` and toggle YouTube Studio's **"Altered or synthetic content" → Yes** before publishing whenever photorealistic AI visuals are included.

@@ -3,7 +3,7 @@
     "id": "ep_long_01_habits",
     "lang": "en",
     "theme": "science",
-    "voice": "en-US-AndrewNeural",
+    "voice": "en-US-AndrewMultilingualNeural",
     "category_id": "28",
     "seed": 301,
     "thumbnail_img": "sci_blue_light_night.jpg",
@@ -370,7 +370,7 @@
     "id": "ep_long_02_brain_glitches",
     "lang": "en",
     "theme": "science",
-    "voice": "en-US-AndrewNeural",
+    "voice": "en-US-AndrewMultilingualNeural",
     "category_id": "28",
     "seed": 302,
     "thumbnail_img": "sci_brain_neural.jpg",
@@ -395,21 +395,23 @@
       {
         "img": "sci_brain_neural.jpg",
         "grade": "violet",
-        "chapter_tag": "INTRO | NOCTURNAL BRAIN GLITCHES",
-        "stat_pill": "5 REAL NEUROLOGICAL PHENOMENA",
-        "rate": "+1%",
+        "chapter_tag": "HOST: SURAJ | UNSOLVED SCIENCE",
+        "stat_pill": "5 NOCTURNAL BRAIN GLITCHES",
+        "rate": "+2%",
+        "pitch": "+1Hz",
         "pause_after": 0.25,
-        "text": "Every single night when bedroom lights fade out, the most complex electrical network on Earth temporarily unplugs from physical reality. Between waking executive control and deep REM dreaming, tiny timing delays inside your brainstem trigger five eerie experiences people across centuries mistook for ghosts or dark curses."
+        "text": "Ever felt a sudden cliff-drop jolt right before falling asleep, or sworn you heard your own name inside silent ceiling-fan noise? I'm Suraj, and tonight on UnsolvedScience, we're exposing five weird electrical glitches your own brainstem triggers every night between waking control and deep dreaming."
       },
       {
         "img": "sci_blue_light_night.jpg",
         "grade": "cyan",
-        "chapter_tag": "INTRO | PREDICTIVE CODING",
-        "stat_pill": "SENSORY BLACKOUT TEST",
+        "chapter_tag": "INTRO | WHY THIS HAPPENS AT NIGHT",
+        "stat_pill": "STAGGERED SLEEP SWITCHES",
         "sfx": "riser",
         "rate": "+0%",
+        "pitch": "+0Hz",
         "pause_after": 0.40,
-        "text": "Over the next nine minutes, we are dissecting each brain glitch under real neuroscience, from the sudden cliff-drop jolt before sleep to why dark mirrors morph your reflection and why silent rooms hallucinate familiar voices. Stay until glitch number five, where morning clock time literally seems to bend."
+        "text": "For centuries, people blamed shadows, curses, or haunted bedrooms, yet high-speed neuroscience tells a far stranger story. Over the next nine minutes, you'll see why dark mirrors distort reflections, how to snap out of frozen sleep paralysis in seconds, and why morning snooze alarms bend clock time."
       },
       {
         "img": "sci_spine_posture.jpg",
@@ -688,14 +690,15 @@
         "text": "Notice one practical takeaway across all five glitches: over sixty percent of waking sleep paralysis and loud hypnic jerks vanish simply by shifting from flat back-sleeping onto your side while keeping bright screens dark thirty minutes prior to resting."
       },
       {
-        "img": "sci_cochlea_sound.jpg",
+        "img": "sci_blue_light_night.jpg",
         "grade": "cyan",
-        "chapter_tag": "NEXT EPISODE | YOUR TURN",
+        "chapter_tag": "HOST: SURAJ | JOIN THE COMMUNITY",
         "stat_pill": "COMMENT GLITCH 1 TO 5",
         "sfx": "sub",
-        "rate": "+2%",
+        "rate": "+1%",
+        "pitch": "+1Hz",
         "pause_after": 0.35,
-        "text": "Which of these five nocturnal glitches have you personally experienced—the sudden falling jolt, the whisper inside white noise, or staring into a dark mirror? Comment the number one through five below, hit Subscribe to UnsolvedScience, and watch our investigation into seven daily habits harming your sleep right next."
+        "text": "I'm Suraj — which of these five nocturnal glitches have you personally felt: the falling jolt, whispers in white noise, dark mirror faces, or waking paralyzed? Comment the number one through five below, hit Subscribe to UnsolvedScience, and tap the end screen to watch Seven Everyday Habits Harming Your Sleep right next."
       }
     ]
   }

@@ -330,3 +330,117 @@ def loudnorm(in_wav, out_wav, target=-14):
     except Exception:
         af = "loudnorm=I=%d:TP=-1.5:LRA=11" % target
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", in_wav, "-af", af, "-ar", str(SR), out_wav], check=True)
+
+
+# ------------------------------------------------------------------ natural multi-clause TTS
+def split_spoken_clauses(text: str, min_words: int = 4) -> list[tuple[str, float]]:
+    """Split text into natural breath clauses with pause durations (comma/dash 0.11s, sentence 0.20s)."""
+    raw_parts = re.split(r"(?<=[.!?;:—,])\s+|\s+—\s+", text.strip())
+    clauses = []
+    buf = ""
+    for part in raw_parts:
+        part = part.strip()
+        if not part:
+            continue
+        buf = f"{buf} {part}".strip() if buf else part
+        # Keep short lead-ins ("Never,", "Wait,") attached to avoid unnatural staccato chops
+        if len(buf.split()) >= min_words or buf.endswith((".", "?", "!")):
+            p = 0.20 if buf.endswith((".", "?", "!")) else 0.11
+            clauses.append((buf, p))
+            buf = ""
+    if buf:
+        if clauses and len(buf.split()) < 3:
+            prev_txt, _ = clauses[-1]
+            clauses[-1] = (f"{prev_txt} {buf}".strip(), 0.20 if buf.endswith((".", "?", "!")) else 0.11)
+        else:
+            clauses.append((buf, 0.0))
+    if clauses:
+        last_txt, _ = clauses[-1]
+        clauses[-1] = (last_txt, 0.0)
+    return clauses or [(text.strip(), 0.0)]
+
+
+async def synth_natural_vo(
+    text: str,
+    voice: str,
+    out_wav: str,
+    work_dir: str,
+    prefix: str,
+    rate: str = "+0%",
+    pitch: str = "+0Hz",
+    gain: float = 1.0,
+) -> tuple[list[dict], float]:
+    """Synthesize expressive, comma-paused narration with broadcast studio EQ and aligned WordBoundary timings."""
+    import asyncio
+    import edge_tts
+
+    os.makedirs(work_dir, exist_ok=True)
+    clauses = split_spoken_clauses(text)
+    pieces = []
+    words = []
+    cursor = 0.0
+
+    af = (
+        f"highpass=f=80,"
+        f"equalizer=f=150:t=q:w=1.2:g=3.2,"
+        f"equalizer=f=3000:t=q:w=1.3:g=1.8,"
+        f"equalizer=f=6300:t=q:w=2.0:g=-3.4,"
+        f"acompressor=threshold=-18dB:ratio=2.4:attack=15:release=115,"
+        f"aecho=0.8:0.9:11:0.04,"
+        f"volume={gain}"
+    )
+
+    for ci, (clause_txt, breath_pause) in enumerate(clauses):
+        raw_mp3 = os.path.join(work_dir, f"{prefix}_c{ci:02d}.mp3")
+        raw_wav = os.path.join(work_dir, f"{prefix}_c{ci:02d}.wav")
+        clause_words = []
+        audio_bytes = bytearray()
+
+        for attempt in range(4):
+            try:
+                comm = edge_tts.Communicate(
+                    clause_txt, voice, rate=rate, pitch=pitch, boundary="WordBoundary"
+                )
+                clause_words = []
+                audio_bytes = bytearray()
+                async for ch in comm.stream():
+                    if ch["type"] == "audio":
+                        audio_bytes.extend(ch["data"])
+                    elif ch["type"] == "WordBoundary":
+                        s = ch["offset"] / 10_000_000.0
+                        d = ch["duration"] / 10_000_000.0
+                        clause_words.append({"text": ch["text"], "start": s, "end": s + max(d, 0.10)})
+                break
+            except Exception:
+                if attempt == 3:
+                    raise
+                await asyncio.sleep(1.5)
+
+        with open(raw_mp3, "wb") as f:
+            f.write(audio_bytes)
+
+        subprocess.run(
+            ["ffmpeg", "-y", "-v", "error", "-i", raw_mp3, "-af", af, "-ac", "1", "-ar", str(SR), raw_wav],
+            check=True,
+        )
+        samples = load_audio(raw_wav, SR)
+        dur = len(samples) / float(SR)
+        for w in clause_words:
+            ws = min(w["start"], max(0.0, dur - 0.08))
+            we = min(max(ws + 0.08, w["end"]), dur)
+            words.append({
+                "text": w["text"],
+                "start": round(cursor + ws, 3),
+                "end": round(cursor + we, 3),
+            })
+
+        pieces.append(samples)
+        cursor += dur
+        if breath_pause > 0.0:
+            gap_n = int(round(breath_pause * SR))
+            pieces.append(np.zeros(gap_n, np.float32))
+            cursor += gap_n / float(SR)
+
+    combined = np.concatenate(pieces) if pieces else np.zeros(int(0.5 * SR), np.float32)
+    save_wav(out_wav, combined, SR)
+    return words, len(combined) / float(SR)
