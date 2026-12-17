@@ -57,4 +57,4 @@
 
 ## 5. Free Cloud Automation Upgrade Path
 1. **GitHub Actions Schedule:** Update `.github/workflows/daily_shorts.yml` cron to `30 3,8,14 * * *` (9 AM, 2 PM, 8 PM IST) for 3 English Shorts/day, and add `.github/workflows/alternate_long.yml` (`30 12 */2 * *` UTC) for the 8–10 min English video (`1920×1080`).
-2. **Free Engines:** `Kokoro-82M` (`am_adam` / `af_heart` — 100% offline free) or `edge-tts` (`en-IN-PrabhatNeural` / `en-US-AndrewNeural`), `Hyperframes` rendering, and free **YouTube Data API v3** (`upload_youtube.py`, Privacy: `private` for disclosure check + scheduling).
+2. **Free Engines:** `Kokoro-82M` (`am_adam` / `af_heart` — 100% offline free) or `edge-tts` (`en-US-AndrewMultilingualNeural`), `Hyperframes` + FFmpeg rendering, and free **YouTube Data API v3** (`upload_youtube.py`, always `public` by default with auto `containsSyntheticMedia: true`).

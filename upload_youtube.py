@@ -3,7 +3,7 @@
 Usage:
   1) Local one-time auth helper (prints refresh token for GitHub Secrets):
        python upload_youtube.py --auth-only --client-secrets client_secret.json
-  2) Upload a video (defaults to privacyStatus='private' for Feb 2027 review safety):
+  2) Upload a video (always defaults to privacyStatus='public' with auto Feb 2027 synthetic disclosure):
        python upload_youtube.py --video ready-to-upload/.../short.mp4 --title "..." --description "..."
 """
 import argparse

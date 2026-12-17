@@ -1,5 +1,5 @@
 """Selects the next unposted topic from a topic bank JSON, renders either a Short or Long video,
-and optionally uploads to YouTube as Private if YT_REFRESH_TOKEN is configured.
+and automatically uploads directly to YouTube as Public if YT_REFRESH_TOKEN is configured.
 """
 import argparse
 import datetime
@@ -72,7 +72,7 @@ def main():
             "--tags", tags,
             "--category-id", str(meta.get("category_id", "28")),
             "--language", meta.get("lang", "en"),
-            "--privacy", os.environ.get("YT_PRIVACY", "public"),
+            "--privacy", (os.environ.get("YT_PRIVACY") or "public").strip() or "public",
         ]
         if meta.get("thumbnail_path") and os.path.exists(meta["thumbnail_path"]):
             cmd.extend(["--thumbnail", meta["thumbnail_path"]])
