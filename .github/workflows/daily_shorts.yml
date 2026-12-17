@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   generate-and-upload:
@@ -81,3 +82,13 @@ jobs:
           git add cloud_topics_state.json
           git commit -m "chore: update generated short topic state" || echo "No state change"
           git push || echo "Skip push if no changes"
+
+      - name: Raise instant failure alarm on GitHub
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --repo "${{ github.repository }}" \
+            --title "[FAILURE ALERT] Daily Shorts workflow failed (run ${{ github.run_id }})" \
+            --body "Daily Shorts automation failed on event \`${{ github.event_name }}\`.\n\nInspect logs immediately: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true

@@ -1,0 +1,58 @@
+name: Daily Progress Report & Failure Alarm
+
+on:
+  schedule:
+    # 08:55 UTC = 02:25 PM IST daily (5 min before 2:30 PM IST Antigravity report/alarm check)
+    - cron: '55 8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  progress-and-alarm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run Progress & Failure Monitor
+        id: monitor
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python check_channel_alarm.py --mode cloud-report
+
+      - name: Upload daily progress report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: channel-progress-${{ github.run_number }}
+          path: |
+            progress_reports/*.md
+          retention-days: 14
+
+      - name: Commit daily progress report
+        run: |
+          git config user.name "monitor-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add progress_reports/
+          git commit -m "chore: daily progress report (${{ steps.monitor.outputs.alarm_status }})" || echo "No report change"
+          git push || echo "Skip push if no changes"
+
+      - name: Raise alarm if monitor workflow crashed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --repo "${{ github.repository }}" \
+            --title "[FAILURE ALERT] Daily Progress Monitor failed (run ${{ github.run_id }})" \
+            --body "Progress monitor crashed. Logs: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true

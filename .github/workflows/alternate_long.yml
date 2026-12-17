@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   generate-and-upload-long:
@@ -32,7 +33,7 @@ jobs:
         run: |
           pip install --no-cache-dir edge-tts numpy google-api-python-client google-auth-oauthlib
 
-      - name: Generate 8-10 min English Science Documentary & Upload (Public)
+      - name: Generate 5-8 min English Science Documentary & Upload (Public)
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -58,3 +59,13 @@ jobs:
           git add long_topics_state.json
           git commit -m "chore: update generated long documentary state" || echo "No state change"
           git push || echo "Skip push if no changes"
+
+      - name: Raise instant failure alarm on GitHub
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --repo "${{ github.repository }}" \
+            --title "[FAILURE ALERT] Alternate Long workflow failed (run ${{ github.run_id }})" \
+            --body "Alternate-Day Long documentary automation failed on event \`${{ github.event_name }}\`.\n\nInspect logs immediately: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
