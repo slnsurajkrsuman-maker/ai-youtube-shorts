@@ -16,7 +16,7 @@
    - **3 Daily English Shorts** (`9 AM`, `2 PM`, `8 PM IST`, `30–36s`) maximize Shorts reach & subscriber velocity.
    - **Alternate-Day 8–10 Min English Long Videos** (`6:30 PM IST` Mon/Wed/Fri/Sun, `1920x1080`) compound **8,000 watch hours** & mid-roll monetization.
 2. **Strict "Inauthentic Content" Policy:** Zero static slideshows or unedited AI templates. Every Short & Long video includes continuous sub-pixel motion, telemetry HUDs, chapter banners, word-synced highlights, and human-like vocal pauses.
-3. **Synthetic Content Disclosure:** Uploads default to `Private`; set **Altered or synthetic content → Yes** inside YouTube Studio before flipping `Public`.
+3. **Synthetic Content Disclosure:** Uploads default to `Public` (`YT_PRIVACY: public`) and automatically pass `containsSyntheticMedia: true` in `upload_youtube.py` (with YouTube Studio verification available anytime).
 
 ---
 

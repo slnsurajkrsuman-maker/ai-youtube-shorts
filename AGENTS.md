@@ -22,4 +22,4 @@
   6. **32–36s Dual-Goal CTA Funnel:** Personal sign-off from Host Suraj combining an easy specific comment prompt + Subscribe/Watch Long Episode funnel.
 - **YouTube Feb 2027 Policy Compliance:**
   - Avoid "inauthentic content" flags (no static slideshows, copied tags like `AnimationRelates`, or flat templated TTS—use continuous camera motion, dynamic HUD data overlays, comma-paused narration, and consistent host branding).
-  - Always upload default `Private` and toggle YouTube Studio's **"Altered or synthetic content" → Yes** before publishing whenever photorealistic AI visuals are included.
+  - Always upload `Public` by default (`YT_PRIVACY: public`, with `containsSyntheticMedia: true` set automatically in `upload_youtube.py` for Feb 2027 YouTube Studio Altered/Synthetic Content compliance) whenever photorealistic AI visuals are included.

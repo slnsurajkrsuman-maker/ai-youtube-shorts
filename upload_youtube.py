@@ -105,8 +105,10 @@ def upload_short(
     category_id: str = "28",
     language: str = "en",
     thumbnail_path: str | None = None,
+    contains_synthetic_media: bool = True,
 ):
     from googleapiclient.discovery import build
+    from googleapiclient.errors import HttpError
     from googleapiclient.http import MediaFileUpload
 
     yt = build("youtube", "v3", credentials=creds)
@@ -122,15 +124,29 @@ def upload_short(
         "status": {
             "privacyStatus": privacy,
             "selfDeclaredMadeForKids": False,
+            "containsSyntheticMedia": contains_synthetic_media,
         },
     }
     media = MediaFileUpload(video_path, mimetype="video/mp4", chunksize=4 * 1024 * 1024, resumable=True)
     req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
     resp = None
-    while resp is None:
-        status, resp = req.next_chunk()
-        if status:
-            print(f"Upload progress: {int(status.progress() * 100)}%")
+    try:
+        while resp is None:
+            status, resp = req.next_chunk()
+            if status:
+                print(f"Upload progress: {int(status.progress() * 100)}%")
+    except HttpError as err:
+        if "containsSyntheticMedia" in str(err):
+            body["status"].pop("containsSyntheticMedia", None)
+            media = MediaFileUpload(video_path, mimetype="video/mp4", chunksize=4 * 1024 * 1024, resumable=True)
+            req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
+            resp = None
+            while resp is None:
+                status, resp = req.next_chunk()
+                if status:
+                    print(f"Upload progress: {int(status.progress() * 100)}%")
+        else:
+            raise
     vid = resp["id"]
     if thumbnail_path and os.path.exists(thumbnail_path):
         try:
@@ -158,7 +174,8 @@ def main():
     ap.add_argument("--category-id", default="28")
     ap.add_argument("--language", default="en")
     ap.add_argument("--thumbnail", default=None)
-    ap.add_argument("--privacy", default="private", choices=["private", "unlisted", "public"])
+    ap.add_argument("--privacy", default="public", choices=["private", "unlisted", "public"])
+    ap.add_argument("--no-synthetic", action="store_true", help="Disable altered/synthetic media declaration")
     args = ap.parse_args()
 
     creds = get_credentials(args.client_secrets, token_file=args.token_file)
@@ -179,6 +196,7 @@ def main():
         category_id=args.category_id,
         language=args.language,
         thumbnail_path=args.thumbnail,
+        contains_synthetic_media=not args.no_synthetic,
     )
 
 

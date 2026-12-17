@@ -468,7 +468,7 @@ def write_composition(proj: str, cfg: dict, total: float, words: list, beats: di
         <div id="p2-crimson" class="crimson-tint" data-layout-allow-overlap></div>
       </div>
       <div id="p2-cta" class="shot-layer clip" data-start="{cta_loc}" data-duration="{round(p2_dur - cta_loc, 3)}">
-        <img id="p2-img-cta" class="shot-img" data-layout-allow-overflow src="assets/scenes/{cfg.get('cta_img', 'sci_blue_light_night.jpg')}" alt="Host Suraj CTA" />
+        <img id="p2-img-cta" class="shot-img" data-layout-allow-overflow src="assets/scenes/{cfg.get('cta_img', 'host_suraj.jpg')}" alt="Host Suraj CTA" />
         <div class="night-blue" data-layout-allow-overlap></div>
       </div>
     </div>

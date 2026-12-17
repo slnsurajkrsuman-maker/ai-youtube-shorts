@@ -72,7 +72,7 @@ def main():
             "--tags", tags,
             "--category-id", str(meta.get("category_id", "28")),
             "--language", meta.get("lang", "en"),
-            "--privacy", os.environ.get("YT_PRIVACY", "private"),
+            "--privacy", os.environ.get("YT_PRIVACY", "public"),
         ]
         if meta.get("thumbnail_path") and os.path.exists(meta["thumbnail_path"]):
             cmd.extend(["--thumbnail", meta["thumbnail_path"]])
