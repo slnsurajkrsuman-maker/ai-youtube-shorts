@@ -18,15 +18,18 @@ TOKEN_META_PATH = os.path.join(ROOT, "token_meta.json")
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 
 
-def record_token_meta(mode: str = "testing_7day"):
-    """Update non-secret OAuth refresh timestamp for 5-day pre-expiry alerting."""
+def record_token_meta(mode: str = "production"):
+    """Update non-secret OAuth refresh timestamp and mode (production vs testing_7day)."""
     payload = {
         "oauth_last_refreshed_utc": datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),
         "mode": mode,
-        "warn_after_days": 5.0,
-        "expires_after_days": 7.0,
-        "renew_command": "python upload_youtube.py --auth-only --client-secrets client_secret.json --sync-gh-repo slnsurajkrsuman-maker/ai-youtube-shorts",
+        "renew_command": "python upload_youtube.py --auth-only --reauth --client-secrets client_secret.json --sync-gh-repo slnsurajkrsuman-maker/ai-youtube-shorts",
     }
+    if mode.startswith("testing"):
+        payload["warn_after_days"] = 5.0
+        payload["expires_after_days"] = 7.0
+    else:
+        payload["note"] = "Google OAuth app In production (no 7-day Testing token expiry)."
     with open(TOKEN_META_PATH, "w", encoding="utf-8") as mf:
         json.dump(payload, mf, indent=2)
 
@@ -61,7 +64,7 @@ def sync_github_secrets(repo: str, creds):
     print(f"Synced 3 YouTube API secrets cleanly to GitHub repo {repo}.")
 
 
-def get_credentials(client_secrets: str | None = None, token_file: str = "yt_token.json"):
+def get_credentials(client_secrets: str | None = None, token_file: str = "yt_token.json", force_reauth: bool = False):
     from google.oauth2.credentials import Credentials
     from google.auth.transport.requests import Request
 
@@ -69,7 +72,7 @@ def get_credentials(client_secrets: str | None = None, token_file: str = "yt_tok
     csec = os.environ.get("YT_CLIENT_SECRET")
     rtok = os.environ.get("YT_REFRESH_TOKEN")
 
-    if cid and csec and rtok:
+    if not force_reauth and cid and csec and rtok:
         creds = Credentials(
             token=None,
             refresh_token=rtok,
@@ -81,7 +84,7 @@ def get_credentials(client_secrets: str | None = None, token_file: str = "yt_tok
         creds.refresh(Request())
         return creds
 
-    if os.path.exists(token_file):
+    if not force_reauth and os.path.exists(token_file):
         with open(token_file, encoding="utf-8") as f:
             tok = json.load(f)
         if tok.get("refresh_token") and tok.get("client_id") and tok.get("client_secret"):
@@ -105,9 +108,13 @@ def get_credentials(client_secrets: str | None = None, token_file: str = "yt_tok
     from google_auth_oauthlib.flow import InstalledAppFlow
 
     flow = InstalledAppFlow.from_client_secrets_file(client_secrets, SCOPES)
-    creds = flow.run_local_server(port=0, prompt="consent")
+    creds = flow.run_local_server(
+        port=0,
+        prompt="consent",
+        authorization_prompt_message="Please authorize here if browser did not open: {url}",
+    )
     _save_token_cache(token_file, creds)
-    record_token_meta()
+    record_token_meta(mode="production")
     print(f"OAuth login succeeded. Credentials cached securely to {token_file} (gitignored).")
     return creds
 
@@ -193,6 +200,8 @@ def upload_short(
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--auth-only", action="store_true")
+    ap.add_argument("--reauth", action="store_true", help="Force fresh browser OAuth login (ignores cached token)")
+    ap.add_argument("--token-mode", default="production", choices=["production", "testing_7day"])
     ap.add_argument("--check-token-only", action="store_true", help="Verify refresh token exchanges cleanly without uploading")
     ap.add_argument("--client-secrets", default="client_secret.json")
     ap.add_argument("--token-file", default="yt_token.json")
@@ -209,13 +218,13 @@ def main():
     ap.add_argument("--result-json", default=None, help="Optional path to write verified YouTube upload metadata JSON")
     args = ap.parse_args()
 
-    creds = get_credentials(args.client_secrets, token_file=args.token_file)
+    creds = get_credentials(args.client_secrets, token_file=args.token_file, force_reauth=args.reauth)
     if args.check_token_only:
         print(f"OAUTH_TOKEN_VALID={bool(creds and creds.token)}")
         return
     if args.sync_gh_repo:
         sync_github_secrets(args.sync_gh_repo, creds)
-        record_token_meta()
+        record_token_meta(mode=args.token_mode)
     if args.auth_only:
         return
     if not args.video:

@@ -1,7 +1,6 @@
 {
-  "oauth_last_refreshed_utc": "2026-12-17T19:24:30+00:00",
-  "mode": "testing_7day",
-  "warn_after_days": 5.0,
-  "expires_after_days": 7.0,
-  "renew_command": "python upload_youtube.py --auth-only --client-secrets client_secret.json --sync-gh-repo slnsurajkrsuman-maker/ai-youtube-shorts"
+  "oauth_last_refreshed_utc": "2026-12-18T05:05:40+00:00",
+  "mode": "production",
+  "renew_command": "python upload_youtube.py --auth-only --reauth --client-secrets client_secret.json --sync-gh-repo slnsurajkrsuman-maker/ai-youtube-shorts",
+  "note": "Google OAuth app In production (no 7-day Testing token expiry)."
 }
