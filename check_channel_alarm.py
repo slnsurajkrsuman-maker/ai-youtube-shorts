@@ -359,9 +359,6 @@ def evaluate_report(repo: str, token: str | None, now_ist: datetime.datetime, te
             for _, older in items[1:]:
                 if (older.get("conclusion") or "").lower() in {"failure", "timed_out", "startup_failure", "action_required"}:
                     superseded_runs[str(older.get("id"))] = (wf_name, latest_run.get("id"))
-                    warnings.append(
-                        f"Resolved earlier failure superseded by newer success ({wf_name} run {older.get('id')} -> {latest_run.get('id')})."
-                    )
 
     for fr in failed_runs:
         alerts.append(
