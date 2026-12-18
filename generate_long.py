@@ -356,7 +356,6 @@ def render_segment(proj: str, seg: dict, total_segs: int, danger: set, clue: set
     filters = [
         "format=yuv420p",
         crop,
-        "noise=alls=5:allf=t",
         *(["fade=t=in:st=0:d=0.40"] if b.get("chapter_open") else []),
         *(["fade=t=out:st={:.3f}:d=0.60".format(max(0.2, dur - 0.6))] if idx == total_segs - 1 else []),
         # Top-left Chapter HUD pill (beside 56x56 channel logo badge)
