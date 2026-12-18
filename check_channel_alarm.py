@@ -443,6 +443,12 @@ def main():
     args = ap.parse_args()
 
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if not token:
+        try:
+            import cleanup_published_storage as CPS
+            token = CPS.resolve_repo_token(args.repo, None)
+        except Exception:
+            pass
     now_ist = ist_now()
     report = evaluate_report(args.repo, token, now_ist, test_alarm=args.test_alarm)
     cleanup_res = None

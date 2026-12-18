@@ -256,6 +256,27 @@ def cleanup_local(max_age_hours: float = 3.0, dry_run: bool = False) -> dict:
     }
 
 
+def resolve_repo_token(repo: str, explicit_token: str | None) -> str | None:
+    """Resolve explicit token or per-owner gh keyring token so multi-account repos never collide."""
+    if explicit_token:
+        return explicit_token
+    if "/" in repo:
+        owner = repo.split("/", 1)[0].strip()
+        if owner:
+            try:
+                tok = subprocess.check_output(
+                    ["gh", "auth", "token", "--user", owner],
+                    text=True,
+                    stderr=subprocess.DEVNULL,
+                    timeout=10,
+                ).strip()
+                if tok:
+                    return tok
+            except Exception:
+                pass
+    return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=["pc", "chat", "local", "cloud", "all"], default="local")
@@ -264,7 +285,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
-    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    token = resolve_repo_token(args.repo, os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN"))
     out = {}
     if args.mode in ("pc", "local", "all"):
         out["pc"] = cleanup_pc(max_age_hours=args.max_age_hours, dry_run=args.dry_run)
