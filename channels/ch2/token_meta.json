@@ -1,6 +1,0 @@
-{
-  "oauth_last_refreshed_utc": "2026-12-18T05:49:01+00:00",
-  "mode": "production",
-  "renew_command": "python upload_youtube.py --auth-only --reauth --client-secrets client_secret.json --token-file channels/ch2/yt_token_ch2.json --secret-prefix YT2_ --token-meta-path channels/ch2/token_meta.json --sync-gh-repo slnsurajkrsuman-maker/ai-youtube-shorts",
-  "note": "Google OAuth app In production (no 7-day Testing token expiry)."
-}
