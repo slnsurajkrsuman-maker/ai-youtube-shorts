@@ -14,6 +14,9 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
+
 TOKEN_META_PATH = os.path.join(ROOT, "token_meta.json")
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 
@@ -62,6 +65,11 @@ def sync_github_secrets(repo: str, creds, secret_prefix: str = ""):
         names = ("YT2_CLIENT_ID", "YT2_CLIENT_SECRET", "YT2_REFRESH_TOKEN")
     else:
         names = (f"{prefix}YT_CLIENT_ID", f"{prefix}YT_CLIENT_SECRET", f"{prefix}YT_REFRESH_TOKEN")
+    try:
+        from cleanup_published_storage import gh_env_for_repo
+        env = gh_env_for_repo(repo)
+    except Exception:
+        env = os.environ.copy()
     for name, val in [
         (names[0], creds.client_id),
         (names[1], creds.client_secret),
@@ -73,6 +81,7 @@ def sync_github_secrets(repo: str, creds, secret_prefix: str = ""):
             ["gh", "secret", "set", name, "-R", repo],
             input=val,
             text=True,
+            env=env,
             check=True,
         )
     print(f"Synced 3 YouTube API secrets ({names[0]}, {names[1]}, {names[2]}) cleanly to GitHub repo {repo}.")

@@ -14,13 +14,17 @@ import ctypes
 import datetime
 import json
 import os
+import re
 import shutil
 import subprocess
+import sys
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
 DEFAULT_REPO = os.environ.get("GITHUB_REPOSITORY", "slnsurajkrsuman-maker/ai-youtube-shorts")
 CHANNEL_ID = "UCBtsvnUdmNA2JZHCq5Fhy5Q"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
@@ -47,17 +51,54 @@ def _http_json(url: str, token: str | None = None, method: str = "GET", payload:
         return json.loads(raw) if raw.strip() else {}
 
 
+def _parse_gh_cli_issues(raw_json: str, rest_format: bool = False) -> list[dict]:
+    items = json.loads(raw_json) if raw_json.strip() else []
+    if rest_format:
+        return [
+            {
+                "number": i.get("number"),
+                "title": i.get("title"),
+                "html_url": i.get("html_url"),
+                "created_at": i.get("created_at"),
+            }
+            for i in items
+            if "pull_request" not in i
+        ]
+    return [
+        {
+            "number": i.get("number"),
+            "title": i.get("title"),
+            "html_url": i.get("url"),
+            "created_at": i.get("createdAt"),
+        }
+        for i in items
+    ]
+
+
 def fetch_github_status(repo: str, token: str | None) -> tuple[list[dict], list[dict], str | None]:
     """Fetch recent GitHub Actions runs and open failure-alert issues."""
     if token:
         try:
             runs_res = _http_json(f"https://api.github.com/repos/{repo}/actions/runs?per_page=15", token)
-            issues_res = _http_json(f"https://api.github.com/repos/{repo}/issues?state=open&per_page=15", token)
             runs = runs_res.get("workflow_runs", [])
-            issues = [i for i in issues_res if "pull_request" not in i]
-            return runs, issues, None
         except Exception as exc:
             return [], [], f"GitHub REST API check failed: {exc}"
+        try:
+            issues_res = _http_json(f"https://api.github.com/repos/{repo}/issues?state=open&per_page=15", token)
+            issues = [i for i in issues_res if "pull_request" not in i]
+            return runs, issues, None
+        except urllib.error.HTTPError as exc:
+            if exc.code == 410:
+                return runs, [], None
+            return runs, [], f"GitHub REST issues check failed: {exc}"
+        except Exception as exc:
+            return runs, [], f"GitHub REST issues check failed: {exc}"
+
+    try:
+        from cleanup_published_storage import gh_env_for_repo
+        env = gh_env_for_repo(repo, token)
+    except Exception:
+        env = os.environ.copy()
 
     try:
         runs_raw = subprocess.check_output(
@@ -66,14 +107,7 @@ def fetch_github_status(repo: str, token: str | None) -> tuple[list[dict], list[
                 "--json", "databaseId,workflowName,status,conclusion,createdAt,url,event",
             ],
             text=True,
-            timeout=15,
-        )
-        issues_raw = subprocess.check_output(
-            [
-                "gh", "issue", "list", "--repo", repo, "--state", "open",
-                "--limit", "15", "--json", "number,title,url,createdAt",
-            ],
-            text=True,
+            env=env,
             timeout=15,
         )
         runs = [
@@ -88,18 +122,33 @@ def fetch_github_status(repo: str, token: str | None) -> tuple[list[dict], list[
             }
             for r in json.loads(runs_raw)
         ]
-        issues = [
-            {
-                "number": i.get("number"),
-                "title": i.get("title"),
-                "html_url": i.get("url"),
-                "created_at": i.get("createdAt"),
-            }
-            for i in json.loads(issues_raw)
-        ]
-        return runs, issues, None
     except Exception as exc:
         return [], [], f"Local gh CLI check unavailable: {exc}"
+
+    try:
+        issues_raw = subprocess.check_output(
+            [
+                "gh", "issue", "list", "--repo", repo, "--state", "open",
+                "--limit", "15", "--json", "number,title,url,createdAt",
+            ],
+            text=True,
+            env=env,
+            stderr=subprocess.DEVNULL,
+            timeout=15,
+        )
+        return runs, _parse_gh_cli_issues(issues_raw, rest_format=False), None
+    except Exception:
+        try:
+            rest_issues_raw = subprocess.check_output(
+                ["gh", "api", f"repos/{repo}/issues?state=open&per_page=15"],
+                text=True,
+                env=env,
+                stderr=subprocess.PIPE,
+                timeout=15,
+            )
+            return runs, _parse_gh_cli_issues(rest_issues_raw, rest_format=True), None
+        except Exception as exc:
+            return runs, [], f"Local gh issues check unavailable: {exc}"
 
 
 def fetch_youtube_rss(channel_id: str) -> tuple[list[dict], str | None]:
@@ -199,6 +248,74 @@ def open_failure_issue(repo: str, token: str | None, title: str, body: str) -> s
         return f"Failed creating GitHub issue: {exc}"
 
 
+_ALERT_TITLE_TO_WORKFLOW = (
+    ("Daily Shorts workflow failed", "Daily YouTube Shorts Cloud Automation"),
+    ("Alternate Long workflow failed", "Alternate-Day Long Science Video Automation"),
+    ("Storage Cleanup workflow failed", "Auto-Clean Published Storage (3h Retention)"),
+    ("Daily Progress Monitor failed", "Daily Progress Report & Failure Alarm"),
+)
+
+
+def _parse_iso_utc(ts_str: str) -> datetime.datetime | None:
+    if not ts_str:
+        return None
+    try:
+        return datetime.datetime.fromisoformat(ts_str.replace("Z", "+00:00"))
+    except Exception:
+        return None
+
+
+def _superseded_issue_reason(
+    issue: dict,
+    superseded_runs: dict[str, tuple[str, int]],
+    wf_latest_pass: dict[str, tuple[datetime.datetime, int]],
+) -> str | None:
+    """Return resolution reason if an open failure issue belongs to an already-resolved workflow."""
+    title = issue.get("title") or ""
+    m = re.search(r"\brun\s+(\d+)\b", title, re.IGNORECASE)
+    if m and m.group(1) in superseded_runs:
+        wf_name, pass_id = superseded_runs[m.group(1)]
+        return f"run {m.group(1)} superseded by passing {wf_name} run {pass_id}"
+
+    issue_dt = _parse_iso_utc(issue.get("created_at") or "")
+    for title_frag, wf_name in _ALERT_TITLE_TO_WORKFLOW:
+        if title_frag.lower() in title.lower() and wf_name in wf_latest_pass:
+            pass_dt, pass_id = wf_latest_pass[wf_name]
+            if issue_dt is None or issue_dt <= pass_dt:
+                return f"resolved by newer passing {wf_name} run {pass_id}"
+    return None
+
+
+def close_superseded_issues(repo: str, token: str | None, superseded_issues: list[dict]) -> list[str]:
+    """Auto-close open failure issues whose workflow has already succeeded since the alert."""
+    if not token or not superseded_issues:
+        return []
+    closed = []
+    for entry in superseded_issues:
+        iss = entry["issue"]
+        num = iss.get("number")
+        if not num:
+            continue
+        reason = entry["reason"]
+        try:
+            _http_json(
+                f"https://api.github.com/repos/{repo}/issues/{num}/comments",
+                token=token,
+                method="POST",
+                payload={"body": f"Auto-closing superseded failure alert ({reason})."},
+            )
+            _http_json(
+                f"https://api.github.com/repos/{repo}/issues/{num}",
+                token=token,
+                method="PATCH",
+                payload={"state": "closed"},
+            )
+            closed.append(f"#{num}")
+        except Exception:
+            pass
+    return closed
+
+
 def evaluate_report(repo: str, token: str | None, now_ist: datetime.datetime, test_alarm: bool = False) -> dict:
     """Build complete status evaluation dictionary and alarm list."""
     runs, open_issues, gh_err = fetch_github_status(repo, token)
@@ -221,26 +338,27 @@ def evaluate_report(repo: str, token: str | None, now_ist: datetime.datetime, te
     recent_runs = []
     completed_by_wf: dict[str, list[tuple[datetime.datetime, dict]]] = {}
     for r in runs:
-        ts_str = r.get("created_at") or ""
-        try:
-            dt = datetime.datetime.fromisoformat(ts_str.replace("Z", "+00:00"))
-        except Exception:
-            dt = None
+        dt = _parse_iso_utc(r.get("created_at") or "")
         if dt and dt >= cutoff:
             recent_runs.append(r)
             conc = (r.get("conclusion") or "").lower()
             if conc:
                 completed_by_wf.setdefault(r.get("name") or "workflow", []).append((dt, r))
 
+    superseded_runs: dict[str, tuple[str, int]] = {}
+    wf_latest_pass: dict[str, tuple[datetime.datetime, int]] = {}
     for wf_name, items in completed_by_wf.items():
         items.sort(key=lambda pair: pair[0], reverse=True)
-        latest_run = items[0][1]
+        latest_dt, latest_run = items[0]
         latest_conc = (latest_run.get("conclusion") or "").lower()
         if latest_conc in {"failure", "timed_out", "startup_failure", "action_required"}:
             failed_runs.append(latest_run)
         else:
+            if latest_conc == "success":
+                wf_latest_pass[wf_name] = (latest_dt, latest_run.get("id"))
             for _, older in items[1:]:
                 if (older.get("conclusion") or "").lower() in {"failure", "timed_out", "startup_failure", "action_required"}:
+                    superseded_runs[str(older.get("id"))] = (wf_name, latest_run.get("id"))
                     warnings.append(
                         f"Resolved earlier failure superseded by newer success ({wf_name} run {older.get('id')} -> {latest_run.get('id')})."
                     )
@@ -250,9 +368,16 @@ def evaluate_report(repo: str, token: str | None, now_ist: datetime.datetime, te
             f"Workflow failed: {fr.get('name')} (run {fr.get('id')}, conclusion={fr.get('conclusion')}) -> {fr.get('html_url')}"
         )
 
+    superseded_issues = []
     for iss in open_issues:
-        if "FAILURE" in (iss.get("title") or "").upper() or "ALERT" in (iss.get("title") or "").upper():
-            alerts.append(f"Open GitHub alert #{iss.get('number')}: {iss.get('title')} ({iss.get('html_url')})")
+        title = iss.get("title") or ""
+        if "FAILURE" in title.upper() or "ALERT" in title.upper():
+            reason = _superseded_issue_reason(iss, superseded_runs, wf_latest_pass)
+            if reason:
+                superseded_issues.append({"issue": iss, "reason": reason})
+                warnings.append(f"Superseded open GitHub alert #{iss.get('number')}: {title} ({reason}).")
+            else:
+                alerts.append(f"Open GitHub alert #{iss.get('number')}: {title} ({iss.get('html_url')})")
 
     # Watchdog for Google OAuth 7-day Testing token expiry & live refresh health
     meta_path = os.path.join(ROOT, "token_meta.json")
@@ -317,6 +442,7 @@ def evaluate_report(repo: str, token: str | None, now_ist: datetime.datetime, te
         "today_shorts_completed": len(today_shorts_runs),
         "rss_entries": rss_entries[:5],
         "queue": q,
+        "superseded_issues": superseded_issues,
     }
 
 
@@ -451,6 +577,10 @@ def main():
             pass
     now_ist = ist_now()
     report = evaluate_report(args.repo, token, now_ist, test_alarm=args.test_alarm)
+    if args.mode == "cloud-report" and report.get("superseded_issues"):
+        closed_nums = close_superseded_issues(args.repo, token, report["superseded_issues"])
+        if closed_nums:
+            print(f"CLOSED_SUPERSEDED_ISSUES={','.join(closed_nums)}")
     cleanup_res = None
     if args.mode == "local-alarm" and not args.no_cleanup:
         try:

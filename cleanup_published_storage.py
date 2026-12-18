@@ -176,7 +176,7 @@ def cleanup_chat_storage(max_age_hours: float = 3.0, dry_run: bool = False) -> d
     return {"mode": "chat", "dry_run": dry_run, "deleted": deleted, "skipped": skipped, "reclaimed_mb": round(reclaimed_bytes / 1048576, 2)}
 
 
-def _gh_api(url: str, token: str | None, method: str = "GET") -> dict:
+def _gh_api(url: str, token: str | None, method: str = "GET", env: dict[str, str] | None = None) -> dict:
     if token:
         req = urllib.request.Request(
             f"https://api.github.com/{url}",
@@ -190,18 +190,20 @@ def _gh_api(url: str, token: str | None, method: str = "GET") -> dict:
         with urllib.request.urlopen(req, timeout=15) as resp:
             raw = resp.read().decode("utf-8")
             return json.loads(raw) if raw.strip() else {}
-    raw = subprocess.check_output(["gh", "api", "-X", method, url], text=True, timeout=15)
+    raw = subprocess.check_output(["gh", "api", "-X", method, url], text=True, env=env, timeout=15)
     return json.loads(raw) if raw.strip() else {}
 
 
 def cleanup_cloud_artifacts(repo: str, token: str | None, max_age_hours: float = 3.0, dry_run: bool = False) -> dict:
     """Delete GitHub Actions video artifacts >= max_age_hours after verifying run succeeded & duplicate state is preserved."""
+    token = resolve_repo_token(repo, token)
+    env = None if token else gh_env_for_repo(repo, token)
     now = datetime.datetime.now(datetime.timezone.utc)
     deleted, skipped, errors = [], [], []
     reclaimed_bytes = 0
 
     try:
-        res = _gh_api(f"repos/{repo}/actions/artifacts?per_page=100", token, "GET")
+        res = _gh_api(f"repos/{repo}/actions/artifacts?per_page=100", token, "GET", env=env)
     except Exception as exc:
         return {"mode": "cloud", "dry_run": dry_run, "deleted": [], "skipped": [], "reclaimed_mb": 0.0, "error": str(exc)}
 
@@ -222,7 +224,7 @@ def cleanup_cloud_artifacts(repo: str, token: str | None, max_age_hours: float =
         run_id = (art.get("workflow_run") or {}).get("id")
         if run_id:
             try:
-                run_info = _gh_api(f"repos/{repo}/actions/runs/{run_id}", token, "GET")
+                run_info = _gh_api(f"repos/{repo}/actions/runs/{run_id}", token, "GET", env=env)
                 conc = (run_info.get("conclusion") or "").lower()
                 if conc != "success":
                     skipped.append({"id": art_id, "name": name, "reason": f"run_{run_id}_conclusion_{conc}"})
@@ -234,7 +236,7 @@ def cleanup_cloud_artifacts(repo: str, token: str | None, max_age_hours: float =
         sz = int(art.get("size_in_bytes") or 0)
         try:
             if not dry_run:
-                _gh_api(f"repos/{repo}/actions/artifacts/{art_id}", token, "DELETE")
+                _gh_api(f"repos/{repo}/actions/artifacts/{art_id}", token, "DELETE", env=env)
             reclaimed_bytes += sz
             deleted.append({"id": art_id, "name": name, "age_hours": round(age_hours, 2), "size_mb": round(sz / 1048576, 2)})
         except Exception as exc:
@@ -258,9 +260,10 @@ def cleanup_local(max_age_hours: float = 3.0, dry_run: bool = False) -> dict:
 
 def resolve_repo_token(repo: str, explicit_token: str | None) -> str | None:
     """Resolve explicit token or per-owner gh keyring token so multi-account repos never collide."""
-    if explicit_token:
-        return explicit_token
-    if "/" in repo:
+    tok = (explicit_token or os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or "").strip()
+    if tok:
+        return tok
+    if "/" in repo and shutil.which("gh"):
         owner = repo.split("/", 1)[0].strip()
         if owner:
             try:
@@ -275,6 +278,15 @@ def resolve_repo_token(repo: str, explicit_token: str | None) -> str | None:
             except Exception:
                 pass
     return None
+
+
+def gh_env_for_repo(repo: str, explicit_token: str | None = None) -> dict[str, str]:
+    """Return subprocess environment with GH_TOKEN pinned to repo owner when available."""
+    env = os.environ.copy()
+    tok = resolve_repo_token(repo, explicit_token)
+    if tok:
+        env["GH_TOKEN"] = tok
+    return env
 
 
 def main():
