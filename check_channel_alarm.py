@@ -219,6 +219,7 @@ def evaluate_report(repo: str, token: str | None, now_ist: datetime.datetime, te
     cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=26)
     failed_runs = []
     recent_runs = []
+    completed_by_wf: dict[str, list[tuple[datetime.datetime, dict]]] = {}
     for r in runs:
         ts_str = r.get("created_at") or ""
         try:
@@ -228,8 +229,21 @@ def evaluate_report(repo: str, token: str | None, now_ist: datetime.datetime, te
         if dt and dt >= cutoff:
             recent_runs.append(r)
             conc = (r.get("conclusion") or "").lower()
-            if conc in {"failure", "timed_out", "startup_failure", "action_required"}:
-                failed_runs.append(r)
+            if conc:
+                completed_by_wf.setdefault(r.get("name") or "workflow", []).append((dt, r))
+
+    for wf_name, items in completed_by_wf.items():
+        items.sort(key=lambda pair: pair[0], reverse=True)
+        latest_run = items[0][1]
+        latest_conc = (latest_run.get("conclusion") or "").lower()
+        if latest_conc in {"failure", "timed_out", "startup_failure", "action_required"}:
+            failed_runs.append(latest_run)
+        else:
+            for _, older in items[1:]:
+                if (older.get("conclusion") or "").lower() in {"failure", "timed_out", "startup_failure", "action_required"}:
+                    warnings.append(
+                        f"Resolved earlier failure superseded by newer success ({wf_name} run {older.get('id')} -> {latest_run.get('id')})."
+                    )
 
     for fr in failed_runs:
         alerts.append(
