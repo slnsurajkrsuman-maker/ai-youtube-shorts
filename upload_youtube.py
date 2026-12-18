@@ -18,7 +18,11 @@ if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
 TOKEN_META_PATH = os.path.join(ROOT, "token_meta.json")
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
+SCOPES = [
+    "https://www.googleapis.com/auth/youtube.upload",
+    "https://www.googleapis.com/auth/youtube.readonly",
+    "https://www.googleapis.com/auth/youtube.force-ssl",
+]
 
 
 def record_token_meta(

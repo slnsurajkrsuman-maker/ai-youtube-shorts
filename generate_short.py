@@ -18,6 +18,7 @@ import subprocess
 import sys
 import numpy as np
 import edge_tts
+import script_enhancer as SE
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SHARED_DIR = os.path.join(ROOT, "shared_assets")
@@ -583,7 +584,7 @@ def write_composition(proj: str, cfg: dict, total: float, words: list, beats: di
 
 async def run_pipeline(cfg_path: str, out_dir: str):
     with open(cfg_path, encoding="utf-8") as f:
-        cfg = json.load(f)
+        cfg = SE.enhance_short_config(json.load(f))
     os.makedirs(out_dir, exist_ok=True)
     proj = os.path.join(out_dir, "hf_project")
     if not os.path.exists(os.path.join(proj, "hyperframes.json")):
