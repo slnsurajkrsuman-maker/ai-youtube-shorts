@@ -18,10 +18,10 @@ def _norm_title(title: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (title or "").lower())).strip()
 
 
-def _load_registry() -> dict:
-    if os.path.exists(REGISTRY_PATH):
+def _load_registry(registry_path: str = REGISTRY_PATH) -> dict:
+    if os.path.exists(registry_path):
         try:
-            with open(REGISTRY_PATH, encoding="utf-8") as f:
+            with open(registry_path, encoding="utf-8") as f:
                 data = json.load(f)
             if isinstance(data, dict) and isinstance(data.get("records"), list):
                 return data
@@ -29,7 +29,7 @@ def _load_registry() -> dict:
             pass
     return {
         "version": 1,
-        "note": "Permanent duplicate-prevention and publish-verification ledger for @UnsolvedScience_Suraj. NEVER delete or reset this file.",
+        "note": "Permanent duplicate-prevention and publish-verification ledger. NEVER delete or reset this file.",
         "records": [],
     }
 
@@ -39,6 +39,8 @@ def main():
     ap.add_argument("--mode", default="short", choices=["short", "long"])
     ap.add_argument("--bank", default=os.path.join(ROOT, "cloud_topics_bank.json"))
     ap.add_argument("--state", default=os.path.join(ROOT, "cloud_topics_state.json"))
+    ap.add_argument("--registry", default=REGISTRY_PATH)
+    ap.add_argument("--channel-tag", default="", help="Optional short slug (e.g. ch2) to isolate render subfolders")
     args = ap.parse_args()
 
     with open(args.bank, encoding="utf-8") as f:
@@ -49,7 +51,7 @@ def main():
         with open(args.state, encoding="utf-8") as f:
             done_ids = json.load(f).get("done_ids", [])
 
-    registry = _load_registry()
+    registry = _load_registry(args.registry)
     published_ids = {r.get("topic_id") for r in registry["records"] if r.get("topic_id")}
     published_titles = {_norm_title(r.get("yt_title", "")) for r in registry["records"] if r.get("yt_title")}
     blocked_ids = set(done_ids) | published_ids
@@ -68,7 +70,8 @@ def main():
     topic = pending[0]
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d_%H%M")
     folder = "ready-to-upload-long" if args.mode == "long" else "ready-to-upload"
-    out_dir = os.path.join(ROOT, folder, f"{stamp}_{topic['id']}")
+    prefix = f"{args.channel_tag}_" if args.channel_tag else ""
+    out_dir = os.path.join(ROOT, folder, f"{prefix}{stamp}_{topic['id']}")
     os.makedirs(out_dir, exist_ok=True)
 
     cfg_path = os.path.join(out_dir, "config.json")
@@ -135,9 +138,11 @@ def main():
                 "verified_via": "youtube_videos_insert_api",
                 "published_at_utc": up_res["verified_at_utc"],
             })
-            with open(REGISTRY_PATH, "w", encoding="utf-8") as rf:
+            os.makedirs(os.path.dirname(os.path.abspath(args.registry)), exist_ok=True)
+            with open(args.registry, "w", encoding="utf-8") as rf:
                 json.dump(registry, rf, ensure_ascii=False, indent=2)
         done_ids.append(topic["id"])
+        os.makedirs(os.path.dirname(os.path.abspath(args.state)), exist_ok=True)
         with open(args.state, "w", encoding="utf-8") as f:
             json.dump({"done_ids": done_ids, "last_run": stamp}, f, indent=2)
     else:

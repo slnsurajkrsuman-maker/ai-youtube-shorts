@@ -31,5 +31,11 @@ Automation runs completely free on GitHub Actions even when your PC is powered o
 
 ---
 
-## 3. Refreshing `audience_metrics.json`
+## 3. Optimized 2-Channel Budget (`<= 2,000` Free Private GitHub Minutes/Month)
+- **`cleanup_published_storage.yml`** now runs **2 targeted sweeps/day (`18:25 UTC` and `06:45 UTC`)** instead of 12/day — cutting cleanup usage from `~360` min/mo down to **`~60` min/mo** (`~300` min/mo saved) while still pruning artifacts >= `3.0h` after upload.
+- With this optimization, **Channel #1** uses roughly `~600–750` min/mo (`2` Shorts/day + alternate-day Longs + monitor + shared cleanup), leaving **`~1,250+` min/mo free** inside the same private repository to add a **2nd YouTube channel** (`--bank`, `--state`, `--registry`, `--channel-tag` in `cloud_run_next.py` — see `channels/SECOND_CHANNEL_SETUP.md`).
+
+---
+
+## 4. Refreshing `audience_metrics.json`
 After checking weekly YouTube Studio Analytics, update `shorts_feed_avg_view_pct` and `engagement_rate_pct` inside `audience_metrics.json` (or push an update from Antigravity). Once Shorts Feed retention reaches `70.0%+`, Slot 3 activates automatically on the next `10:30 PM EST` (`03:30 UTC`) cron run.

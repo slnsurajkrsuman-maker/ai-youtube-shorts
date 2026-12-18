@@ -2,8 +2,11 @@ name: Auto-Clean Published Storage (3h Retention)
 
 on:
   schedule:
-    # Runs every 2 hours at :15 past to prune published CI video artifacts >= 3.0h old (YouTube stays untouched)
-    - cron: '15 */2 * * *'
+    # Optimized 2x/day sweeps (~60 min/mo instead of ~360 min/mo) saving ~300 free GitHub Actions min/mo for 2-channel capacity:
+    # - 18:25 UTC cleans US Slot 1 (15:00 UTC) >= 3h after upload
+    # - 06:45 UTC cleans Alternate Long (22:00 UTC), Slot 2 (00:00 UTC), and Slot 3 (03:30 UTC) >= 3h after upload
+    - cron: '25 18 * * *'
+    - cron: '45 6 * * *'
   workflow_dispatch:
 
 permissions:
