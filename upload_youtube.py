@@ -18,19 +18,28 @@ TOKEN_META_PATH = os.path.join(ROOT, "token_meta.json")
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 
 
-def record_token_meta(mode: str = "production"):
+def record_token_meta(
+    mode: str = "production",
+    meta_path: str = TOKEN_META_PATH,
+    secret_prefix: str = "",
+    token_file: str = "yt_token.json",
+):
     """Update non-secret OAuth refresh timestamp and mode (production vs testing_7day)."""
+    renew_extra = f"--token-file {token_file} " if token_file != "yt_token.json" else ""
+    pref_extra = f"--secret-prefix {secret_prefix} " if secret_prefix else ""
+    meta_extra = f"--token-meta-path {meta_path} " if meta_path != TOKEN_META_PATH else ""
     payload = {
         "oauth_last_refreshed_utc": datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),
         "mode": mode,
-        "renew_command": "python upload_youtube.py --auth-only --reauth --client-secrets client_secret.json --sync-gh-repo slnsurajkrsuman-maker/ai-youtube-shorts",
+        "renew_command": f"python upload_youtube.py --auth-only --reauth --client-secrets client_secret.json {renew_extra}{pref_extra}{meta_extra}--sync-gh-repo slnsurajkrsuman-maker/ai-youtube-shorts",
     }
     if mode.startswith("testing"):
         payload["warn_after_days"] = 5.0
         payload["expires_after_days"] = 7.0
     else:
         payload["note"] = "Google OAuth app In production (no 7-day Testing token expiry)."
-    with open(TOKEN_META_PATH, "w", encoding="utf-8") as mf:
+    os.makedirs(os.path.dirname(os.path.abspath(meta_path)), exist_ok=True)
+    with open(meta_path, "w", encoding="utf-8") as mf:
         json.dump(payload, mf, indent=2)
 
 
@@ -46,12 +55,17 @@ def _save_token_cache(token_path: str, creds):
         json.dump(payload, f, indent=2)
 
 
-def sync_github_secrets(repo: str, creds):
-    """Push YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN via gh stdin without printing values."""
+def sync_github_secrets(repo: str, creds, secret_prefix: str = ""):
+    """Push <PREFIX>YT_CLIENT_ID, <PREFIX>YT_CLIENT_SECRET, <PREFIX>YT_REFRESH_TOKEN via gh stdin without printing values."""
+    prefix = (secret_prefix or "").strip()
+    if prefix == "YT2_":
+        names = ("YT2_CLIENT_ID", "YT2_CLIENT_SECRET", "YT2_REFRESH_TOKEN")
+    else:
+        names = (f"{prefix}YT_CLIENT_ID", f"{prefix}YT_CLIENT_SECRET", f"{prefix}YT_REFRESH_TOKEN")
     for name, val in [
-        ("YT_CLIENT_ID", creds.client_id),
-        ("YT_CLIENT_SECRET", creds.client_secret),
-        ("YT_REFRESH_TOKEN", creds.refresh_token),
+        (names[0], creds.client_id),
+        (names[1], creds.client_secret),
+        (names[2], creds.refresh_token),
     ]:
         if not val:
             raise RuntimeError(f"Missing {name} from OAuth credentials")
@@ -61,7 +75,7 @@ def sync_github_secrets(repo: str, creds):
             text=True,
             check=True,
         )
-    print(f"Synced 3 YouTube API secrets cleanly to GitHub repo {repo}.")
+    print(f"Synced 3 YouTube API secrets ({names[0]}, {names[1]}, {names[2]}) cleanly to GitHub repo {repo}.")
 
 
 def get_credentials(client_secrets: str | None = None, token_file: str = "yt_token.json", force_reauth: bool = False):
@@ -202,6 +216,8 @@ def main():
     ap.add_argument("--auth-only", action="store_true")
     ap.add_argument("--reauth", action="store_true", help="Force fresh browser OAuth login (ignores cached token)")
     ap.add_argument("--token-mode", default="production", choices=["production", "testing_7day"])
+    ap.add_argument("--token-meta-path", default=TOKEN_META_PATH, help="Path to write non-secret OAuth metadata JSON")
+    ap.add_argument("--secret-prefix", default="", help="Optional prefix for GitHub Secrets (e.g. YT2_ pushes YT2_CLIENT_ID/SECRET/REFRESH_TOKEN)")
     ap.add_argument("--check-token-only", action="store_true", help="Verify refresh token exchanges cleanly without uploading")
     ap.add_argument("--client-secrets", default="client_secret.json")
     ap.add_argument("--token-file", default="yt_token.json")
@@ -223,8 +239,8 @@ def main():
         print(f"OAUTH_TOKEN_VALID={bool(creds and creds.token)}")
         return
     if args.sync_gh_repo:
-        sync_github_secrets(args.sync_gh_repo, creds)
-        record_token_meta(mode=args.token_mode)
+        sync_github_secrets(args.sync_gh_repo, creds, secret_prefix=args.secret_prefix)
+        record_token_meta(mode=args.token_mode, meta_path=args.token_meta_path, secret_prefix=args.secret_prefix, token_file=args.token_file)
     if args.auth_only:
         return
     if not args.video:

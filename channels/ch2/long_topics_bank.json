@@ -1,0 +1,1137 @@
+[
+  {
+    "id": "wl_long_01_cash_inflation",
+    "lang": "en",
+    "theme": "finance",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • REAL NUMBERS",
+    "logo_img": "channel_logo.jpg",
+    "host_img": "host_suraj.jpg",
+    "category_id": "27",
+    "thumbnail_img": "wealth_cash_inflation.jpg",
+    "thumb_kicker": "THE WEALTH LAB • FULL BREAKDOWN",
+    "thumb_line1": "7 MONEY TRAPS",
+    "thumb_line2": "DRAINING YOUR BANK CASH",
+    "danger_words": [
+      "trap",
+      "inflation",
+      "drains",
+      "apr",
+      "fee",
+      "loss"
+    ],
+    "clue_words": [
+      "budget",
+      "index",
+      "compound",
+      "hysa",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "wealth"
+    ],
+    "yt_tags": [
+      "personal finance",
+      "money traps",
+      "high yield savings",
+      "inflation math",
+      "wealth building",
+      "thewealthlab"
+    ],
+    "yt_title": "7 Wealth Traps Slowly Draining Your Bank Balance",
+    "yt_description": "Stop wondering why hard paychecks vanish quietly. Across seven everyday traps—from 0.01% checking rates to shrinking credit minimums—here is exact US dollar math to protect and grow wealth.\n\n{CHAPTERS}\n\nComment 1 to 7 below for the habit you're fixing tonight, and subscribe to @TheWealthLab-Suraj!\n\nDisclaimer: Educational and informational purposes only — not financial, tax, or investment advice.",
+    "segments": [
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "crimson",
+        "chapter_tag": "THE WEALTH LAB | THE HIDDEN LEAK",
+        "stat_pill": "WHY HARD WORK FEELS BROKE",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Have you ever noticed working harder all year while checking balances somehow stay stuck in neutral? Most people blame coffee runs or small dinners, yet real household wealth leaks through seven silent financial structures nobody explains clearly upfront.",
+        "sfx": "sub_boom"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "INTRO | WHAT REAL NUMBERS SHOW",
+        "stat_pill": "7 TRAPS BROKEN DOWN",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "I'm Suraj at The Wealth Lab—where we replace confusing Wall Street jargon with plain dollar math. Over these next minutes, let's examine seven traps draining regular US paychecks and the practical fixes anyone can set up cleanly tonight."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "TRAP 01 | BIG BANK CHECKING APY",
+        "stat_pill": "0.01% BIG BANK VS 4%+ HYSA",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Trap one happens right inside trusted national bank branches. Standard big-bank savings accounts still pay near zero point zero one percent annual yield—meaning ten thousand sitting dollars earn a single lonely dollar all year.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "TRAP 01 / 07",
+        "chapter_headline": "Why Idle Bank Cash Loses Buying Power"
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "crimson",
+        "chapter_tag": "TRAP 01 | SILENT INFLATION DRAG",
+        "stat_pill": "-3% YEARLY BUYING POWER",
+        "rate": "+0%",
+        "pause_after": 0.24,
+        "text": "Meanwhile, even ordinary three percent inflation shrinks grocery and rent power by three hundred real dollars annually. Moving emergency buffers into an FDIC-insured high-yield savings account flips cash onto a healthier positive curve."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "TRAP 01 | CHECK CHARTER COVERAGE",
+        "stat_pill": "VERIFY FDIC CERTIFICATE #",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Also double check fintech savings apps in thirty seconds online: make sure your money sits inside a directly insured member bank rather than an uninsured middleman intermediary."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TRAP 01 | EMERGENCY CASH RULE",
+        "stat_pill": "KEEP 3-6 MONTHS LIQUID",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Notice the practical sweet spot: keep three to six months of essential bills completely liquid in high-yield savings, then stop letting extra long-term money sit dormant beyond that safety shield."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "crimson",
+        "chapter_tag": "TRAP 02 | MINIMUM CARD PAYMENTS",
+        "stat_pill": "22% APR DOUBLES COST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Trap two catches millions quietly: paying only the shrinking minimum balance shown on credit card bills. At twenty-two percent APR on five thousand dollars, almost ninety dollars monthly disappears strictly to pure interest.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "TRAP 02 / 07",
+        "chapter_headline": "The Shrinking Minimum Payment Illusion"
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "amber",
+        "chapter_tag": "TRAP 02 | STATEMENT SNAPSHOT RULE",
+        "stat_pill": "REPORTED BEFORE DUE DATE",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Adding even one fixed seventy-five dollar extra monthly payment slashes years of interest and keeps credit utilization cleanly below ten percent on statement closing day—boosting your borrowing score rapidly."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "violet",
+        "chapter_tag": "TRAP 03 | MONTHLY CAR PAYMENTS",
+        "stat_pill": "$730+ AVG NEW CAR PAYMENT",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Trap three disguises wealth destruction inside leather seats and shiny dashboards. Locking six or seven hundred monthly into depreciating auto loans blocks forty-year compounding worth hundreds of thousands by retirement.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "TRAP 03 / 07",
+        "chapter_headline": "How Auto Loans Eat Future Net Worth"
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TRAP 03 | 20/3/8 VEHICLE RULE",
+        "stat_pill": "RELIABLE USED BEATS FLASHY",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Instead of rolling endless seven-year loans, smart savers buy dependable three-year-old vehicles, drive them smoothly past one hundred fifty thousand miles, and sweep freed monthly cash into index accounts."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "crimson",
+        "chapter_tag": "TRAP 04 | HIDDEN 1% FUND FEES",
+        "stat_pill": "EATS ~28% AT RETIREMENT",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Trap four lives silently inside fine print inside legacy retirement plans: one-percent annual mutual fund fees look harmless until multiplied over thirty-five working years, quietly slicing over one quarter of final wealth.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "TRAP 04 / 07",
+        "chapter_headline": "How Tiny 1% Fees Shrink Retirements"
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TRAP 04 | CHECK EXPENSE RATIOS",
+        "stat_pill": "AIM <= 0.05% INDEX COST",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Swapping pricey actively managed funds into simple low-fee broad index ETFs costing zero point zero three to zero point zero five percent restores tens of thousands safely into your own account."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "TRAP 05 | MISSING 401K MATCH",
+        "stat_pill": "TURN DOWN 100% INSTANT GAIN",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Trap five leaves guaranteed salary directly on your employer's table: skipping full company retirement matching throws away an instant one hundred percent return before markets even open.",
+        "sfx": "sub_boom",
+        "chapter_open": true,
+        "chapter_kicker": "TRAP 05 / 07",
+        "chapter_headline": "Leaving Free Employer Match Unclaimed"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TRAP 05 | FIRST PAYROLL STEP",
+        "stat_pill": "CAPTURE FULL MATCH FIRST",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Verify payroll deduction settings this week—even small percent boosts unlock every free matching dollar automatically before extra income ever hits checking."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "violet",
+        "chapter_tag": "TRAP 06 | LIFESTYLE CREEP",
+        "stat_pill": "RAISES VANISH IN 90 DAYS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Trap six explains why earning eighty thousand often feels identical to earning fifty thousand: nicer apartments, streaming bundles, and delivery apps quietly consume every single promotion within ninety days.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "TRAP 06 / 07",
+        "chapter_headline": "Why Bigger Paychecks Still Feel Tight"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "TRAP 06 | PAY YOURSELF FIRST",
+        "stat_pill": "SPLIT EVERY RAISE 50/50",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Fix lifestyle creep permanently by automating half of every raise into savings or index investing the exact week payroll increases—spending the rest guilt-free."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "crimson",
+        "chapter_tag": "TRAP 07 | WAITING FOR CRASHES",
+        "stat_pill": "MISS 10 DAYS = HALF RETURNS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Trap seven paralyzes smart beginners indefinitely: keeping cash frozen while waiting for a dramatic crash routinely misses the market's ten strongest rebound mornings, slashing long-term growth almost in half.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "TRAP 07 / 07",
+        "chapter_headline": "Why Waiting On Cash Backfires"
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TRAP 07 | AUTOMATED MONTHLY BUY",
+        "stat_pill": "TIME IN MARKET WINS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Consistent automatic monthly purchases buy extra shares whenever prices dip and compound steadily whenever optimism returns—zero forecasting stress needed."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "amber",
+        "chapter_tag": "TRAP 07 | DIVIDENDS AUTOPILOT",
+        "stat_pill": "REINVEST GAINS AUTOMATICALLY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Turn on automatic dividend reinvestment inside brokerage settings too—every quarterly payout buys fractional index shares quietly while you sleep."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "SUMMARY | BUILD YOUR WEALTH LAB",
+        "stat_pill": "1 HABIT TONIGHT CHANGES EVERYTHING",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "You never need complex options trading or luck to transform net worth—just plugging these seven leaks systematically puts compound math squarely back on your side across every paycheck.",
+        "chapter_open": true,
+        "chapter_kicker": "THE CONCLUSION",
+        "chapter_headline": "Turning Paychecks Into Real Wealth"
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "amber",
+        "chapter_tag": "CTA | VOTE YOUR FIX TONIGHT",
+        "stat_pill": "COMMENT 1-7 & SUBSCRIBE",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "I'm Suraj at The Wealth Lab—which of these seven traps (1 to 7) surprised you most tonight? Comment the number below, subscribe, and watch our FICO Credit Score Secrets video next."
+      }
+    ]
+  },
+  {
+    "id": "wl_long_02_credit_score_fico",
+    "lang": "en",
+    "theme": "finance",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • FICO PLAYBOOK",
+    "logo_img": "channel_logo.jpg",
+    "host_img": "host_suraj.jpg",
+    "category_id": "27",
+    "thumbnail_img": "wealth_credit_score.jpg",
+    "thumb_kicker": "THE WEALTH LAB • FULL BREAKDOWN",
+    "thumb_line1": "800+ CREDIT SCORE",
+    "thumb_line2": "MYTHS COSTING $50,000+",
+    "danger_words": [
+      "50000",
+      "drops",
+      "myth",
+      "penalty",
+      "hurt"
+    ],
+    "clue_words": [
+      "fico",
+      "utilization",
+      "statement",
+      "mortgage",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "wealth"
+    ],
+    "yt_tags": [
+      "credit score",
+      "fico score",
+      "800 credit score",
+      "mortgage interest",
+      "credit card hacks",
+      "thewealthlab"
+    ],
+    "yt_title": "FICO Credit Score Myths Quietly Costing You $50,000+",
+    "yt_description": "One 80-point gap on your FICO score can add over $50,000 in extra mortgage and auto interest. Learn the exact 5 FICO weights and statement-date hack.\n\n{CHAPTERS}\n\nComment your target FICO score below and subscribe to @TheWealthLab-Suraj!\n\nDisclaimer: Educational and informational purposes only — not financial, tax, or investment advice.",
+    "segments": [
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "crimson",
+        "chapter_tag": "THE WEALTH LAB | THE $50,000 GAP",
+        "stat_pill": "640 VS 760 MORTGAGE RATE",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Two neighbors buy the exact same four-hundred-thousand-dollar house on the same Tuesday afternoon—yet one buyer silently pays fifty thousand dollars more interest across thirty years purely because of eighty FICO points.",
+        "sfx": "sub_boom"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "INTRO | WHAT BANKS ACTUALLY READ",
+        "stat_pill": "5 FICO BUCKETS EXPLAINED",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Credit scoring feels mysterious only because banks hide five simple weighted buckets behind three digits. Let's crack open each FICO factor clearly and dismantle the myths hurting everyday savers."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "INTRO | WHY BORROWING COSTS SWING",
+        "stat_pill": "RATE BRACKETS START AT 740+",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Once borrowers cross seven-forty to seven-sixty FICO tiers, top lenders unlock lowest auto notes, cheapest homeowners insurance premiums in most states, and massive mortgage savings automatically."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "amber",
+        "chapter_tag": "PILLAR 01 | PAYMENT HISTORY 35%",
+        "stat_pill": "ONE 30-DAY LATE STINGS 7 YRS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Thirty-five percent of your FICO score comes strictly from payment history. Setting automatic minimum payments across every single card guarantees human forgetfulness never triggers a devastating thirty-day late mark.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "PILLAR 01 / 05",
+        "chapter_headline": "35% Payment History & Autopay Shield"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "PILLAR 01 | BI-WEEKLY PAYMENT HABIT",
+        "stat_pill": "HALF EVERY TWO WEEKS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Paying half your expected balance every two weeks instead of waiting once a month eliminates surprises and prevents forgotten trips from scratching seven-year records."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "cyan",
+        "chapter_tag": "PILLAR 01 | GRACE WINDOW TRICK",
+        "stat_pill": "STATEMENT DUE NEVER MISSED",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Remember: autopaying the minimum does not mean paying interest if you still pay full statement balances manually—it simply acts as ironclad insurance against travel emergencies."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "crimson",
+        "chapter_tag": "PILLAR 02 | UTILIZATION 30%",
+        "stat_pill": "STATEMENT DATE != DUE DATE",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Another thirty percent comes from credit utilization, where millions unknowingly lose points every month. Banks report balances on statement closing day—often twenty-five days before your due date arrives.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "PILLAR 02 / 05",
+        "chapter_headline": "The Statement Closing Date Loophole"
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "PILLAR 02 | 1-TO-9% TARGET",
+        "stat_pill": "ZERO BALANCE PENALTY EXISTS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Paying balances down to roughly two percent just three days before statement close—leaving a tiny charge rather than flat zero—routinely triggers maximum algorithmic utilization scores."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "amber",
+        "chapter_tag": "PILLAR 02 | ASK FOR HIGHER LIMITS",
+        "stat_pill": "LOWERS UTILIZATION RATIO",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Every six to twelve months of clean on-time payments, requesting a soft-pull credit limit increase instantly cuts utilization percentages in half even when monthly spending stays completely flat."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "amber",
+        "chapter_tag": "PILLAR 02 | NO MEMORY RESET",
+        "stat_pill": "FIXES IN JUST ONE CYCLE",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Best secret in FICO scoring: high utilization holds zero multi-year memory—drop balances cleanly before next statement closing day and points rebound inside thirty short days."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "violet",
+        "chapter_tag": "PILLAR 03 | ACCOUNT AGE 15%",
+        "stat_pill": "NEVER CLOSE OLD NO-FEE CARDS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Fifteen percent measures average age of accounts. Canceling your oldest zero-annual-fee starter card shrinks average history immediately once it drops off reports—better to park one tiny monthly subscription on autopay instead.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "PILLAR 03 / 05",
+        "chapter_headline": "Why Closing Old Cards Hurts Scores"
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "cyan",
+        "chapter_tag": "PILLAR 03 | FREEZE UNUSED CARDS CAREFULLY",
+        "stat_pill": "LOCK CARD VS CANCELING",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Rather than canceling an old drawer card completely, lock it digitally inside your bank app and let one five-dollar cloud storage bill auto-pay monthly."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "amber",
+        "chapter_tag": "PILLAR 04 | CREDIT MIX 10%",
+        "stat_pill": "REVOLVING + INSTALLMENT MIX",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Ten percent looks at credit mix—managing revolving cards cleanly alongside installment accounts like auto or student notes shows algorithms you handle varied structures reliably without chasing pointless new debt.",
+        "sfx": "sub_boom",
+        "chapter_open": true,
+        "chapter_kicker": "PILLAR 04 / 05",
+        "chapter_headline": "Credit Mix Without Extra Debt"
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "amber",
+        "chapter_tag": "PILLAR 04 | NEVER CO-SIGN BLINDLY",
+        "stat_pill": "YOU WEAR EVERY LATE MARK",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Never co-sign friends' or relatives' auto notes unless you can absorb every missed payment immediately—one surprise thirty-day slip hits your personal credit report equally hard."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "crimson",
+        "chapter_tag": "PILLAR 05 | HARD INQUIRIES 10%",
+        "stat_pill": "14-DAY MORTGAGE SHOP WINDOW",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "The final ten percent tracks recent credit inquiries. Applying randomly across six retail store cards slashes points fast, whereas shopping five mortgage lenders inside fourteen days counts intelligently as just one inquiry.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "PILLAR 05 / 05",
+        "chapter_headline": "Smart Rate Shopping Protection"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "PILLAR 05 | CREDIT FREEZE PROTECTION",
+        "stat_pill": "STOP IDENTITY FRAUD IN 5 MIN",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Placing free security freezes across Equifax, Experian, and TransUnion prevents strangers from opening surprise accounts in your name while costing zero points."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "crimson",
+        "chapter_tag": "MYTH BUSTER | CARRYING A BALANCE",
+        "stat_pill": "INTEREST NEVER BUILDS CREDIT",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Most destructive credit myth alive: leaving small unpaid balances to pay interest improves FICO faster. Completely false—carrying debt builds bank profits, never your score.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "THE BIG MYTH",
+        "chapter_headline": "Never Pay Interest To Build Credit"
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "violet",
+        "chapter_tag": "MYTH BUSTER | CHECKING YOUR OWN SCORE",
+        "stat_pill": "SOFT PULLS = ZERO PENALTY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Contrary to old rumors, checking your own credit reports inside free tools triggers strictly soft inquiries carrying zero point reduction."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "PAYOFF | FAST 60-DAY SCORE PLAN",
+        "stat_pill": "AUTOPAY + PRE-STATEMENT PAY",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Combine automatic minimum safety nets, statement-date balance paydowns below ten percent, and zero pointless card closures—and scores climb cleanly in sixty to ninety days.",
+        "chapter_open": true,
+        "chapter_kicker": "THE CONCLUSION",
+        "chapter_headline": "Your 60-Day 800 FICO Blueprint"
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "cyan",
+        "chapter_tag": "PAYOFF | AUTO REFINANCE CHECK",
+        "stat_pill": "SAVE $100+/MO ON OLD CAR LOAN",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Once scores rise past seven-forty, refinancing older double-digit car loans through local credit unions frequently trims interest rates dramatically overnight."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "PILLAR 05 | DISPUTE DEADLINE CHECK",
+        "stat_pill": "FIX REPORT ERRORS IN 30 DAYS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Pull all three bureau reports free yearly at AnnualCreditReport dot com and dispute unfamiliar late marks or duplicate collections immediately—creditors must verify accuracy within thirty days."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "MYTH BUSTER | AUTHORIZED USER BOOST",
+        "stat_pill": "SHARE POSITIVE HISTORY ONLY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Adding a disciplined family member to a decades-old clean zero-balance card can lift thin files rapidly—just avoid linking any card carrying high monthly utilization."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "amber",
+        "chapter_tag": "CTA | SHARE YOUR TARGET SCORE",
+        "stat_pill": "COMMENT TARGET SCORE & SUBSCRIBE",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "I'm Suraj at The Wealth Lab—what credit score goal are you aiming for this year? Drop it below, subscribe for US finance breakdowns, and watch 7 Wealth Traps right next."
+      }
+    ]
+  },
+  {
+    "id": "wl_long_03_index_vs_stocks",
+    "lang": "en",
+    "theme": "finance",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • INDEX STUDY",
+    "logo_img": "channel_logo.jpg",
+    "host_img": "host_suraj.jpg",
+    "category_id": "27",
+    "thumbnail_img": "wealth_stock_terminal.jpg",
+    "thumb_kicker": "THE WEALTH LAB • FULL BREAKDOWN",
+    "thumb_line1": "INDEX VS STOCKS",
+    "thumb_line2": "20-YEAR REALITY CHECK",
+    "danger_words": [
+      "fails",
+      "lag",
+      "fee",
+      "underperform",
+      "crash"
+    ],
+    "clue_words": [
+      "index",
+      "etf",
+      "sp500",
+      "diversified",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "wealth"
+    ],
+    "yt_tags": [
+      "index funds vs stocks",
+      "sp500 etf",
+      "investing for beginners",
+      "warren buffett bet",
+      "thewealthlab"
+    ],
+    "yt_title": "Index Funds vs Picking Stocks: The Honest 20-Year Math",
+    "yt_description": "Over 85% of active Wall Street managers trail broad S&P 500 index funds across 15+ years. Here is why simple low-cost ETFs win the math.\n\n{CHAPTERS}\n\nComment INDEX or STOCKS below and subscribe to @TheWealthLab-Suraj!\n\nDisclaimer: Educational and informational purposes only — not financial, tax, or investment advice.",
+    "segments": [
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "crimson",
+        "chapter_tag": "THE WEALTH LAB | THE MILLION DOLLAR BET",
+        "stat_pill": "WARREN BUFFETT VS HEDGE FUNDS",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "In two thousand eight, Warren Buffett staked one million dollars claiming a boring low-cost S&P 500 index fund would crush elite Wall Street hedge funds over ten years—and the index won by a landslide.",
+        "sfx": "sub_boom"
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "INTRO | WHY STOCK PICKING TRAPS",
+        "stat_pill": "85%+ TRAIL ACROSS 15 YEARS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Standard market scorecards consistently show over eighty-five percent of professional active fund managers underperform simple broad market indexes over fifteen-year stretches once trading costs and fees subtract."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "amber",
+        "chapter_tag": "INTRO | WHAT TAXES ALSO TAKE",
+        "stat_pill": "CHURN TRIGGERS HIGHER BRACKETS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Every short-term winning trade held under twelve months gets taxed cleanly at ordinary salary rates rather than lower long-term investment tiers."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "INTRO | SIMPLE BEATS COMPLEX",
+        "stat_pill": "EVEN PRO ANALYSTS STRUGGLE",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Think about what that proves for busy everyday earners: if billion-dollar teams armed with supercomputers struggle to beat the market index, simplifying your strategy becomes an unfair personal advantage."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "amber",
+        "chapter_tag": "REASON 01 | MOST STOCKS LOSE LONG-TERM",
+        "stat_pill": "TOP 4% DRIVE MARKET GAINS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Academic finance research proves most individual stocks barely match Treasury bills across decades—nearly all long-term stock market wealth comes from an unpredictable four percent of superstar companies.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "REASON 01 / 04",
+        "chapter_headline": "Why Finding Winners Is Brutally Hard"
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "cyan",
+        "chapter_tag": "REASON 01 | INDEX AUTOMATICALLY ADAPTS",
+        "stat_pill": "WINNERS RISE, LOSERS EXIT",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Owning the whole market index guarantees you automatically hold tomorrow's mega-winners as rising stars climb inside, while fading giants shrink out cleanly without guessing."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "REASON 01 | SELF-CLEANSING MARKET ENGINE",
+        "stat_pill": "WINNERS WEIGHT UP NATURALLY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Think of broad index funds like self-updating championship rosters: rising winners earn bigger shares naturally while struggling dynasties shrink quietly before pulling you down."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "REASON 01 | SURVIVORSHIP BIAS TRAP",
+        "stat_pill": "YESTERDAY'S GIANTS FADE",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Look at any top-ten company list from twenty years ago—hardly half stayed near the top. Indexes refresh seamlessly every quarter without requiring you to predict disruption."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "crimson",
+        "chapter_tag": "REASON 02 | TAX & FEE FRICTION",
+        "stat_pill": "TURNOVER CREATES TAX DRAG",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Buying and selling individual stocks frequently triggers painful short-term capital gains taxes and bid-ask spreads, starving your compounding engine year after year.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "REASON 02 / 04",
+        "chapter_headline": "How Trading Churn Erodes Profits"
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "cyan",
+        "chapter_tag": "REASON 02 | BUY AND HOLD TAX SHIELD",
+        "stat_pill": "COMPOUNDING STAYS UNTAXED",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Holding broad ETFs peacefully lets unrealized gains compound untouched until you eventually sell decades later under favorable long-term tax brackets."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "REASON 02 | MARGIN DEBT DANGER",
+        "stat_pill": "NEVER BORROW AGAINST STOCKS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Avoid trading on borrowed brokerage margin—forced margin liquidations during sudden twenty-percent pullbacks wipe permanent capital right before rebounds begin."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "violet",
+        "chapter_tag": "REASON 03 | EMOTIONAL PANIC TRAPS",
+        "stat_pill": "BUY HIGH SELL LOW CYCLE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Watching one favorite stock drop forty percent overnight tempts nervous investors into panic selling near lows—whereas owning five hundred businesses softens emotional shocks.",
+        "sfx": "sub_boom",
+        "chapter_open": true,
+        "chapter_kicker": "REASON 03 / 04",
+        "chapter_headline": "Why Diversification Saves Sanity"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "REASON 03 | REBALANCE ONCE A YEAR",
+        "stat_pill": "SELL STRENGTH, BUY LAGGARDS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Checking target stock-to-bond mix just one Sunday every year keeps risk controlled cleanly without touching daily market news feeds."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "crimson",
+        "chapter_tag": "REASON 03 | NOISE VS SIGNAL FILTER",
+        "stat_pill": "IGNORE DAILY TV HEADLINES",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Financial television networks profit from daily fear and urgency, yet wealth compounding rewards calm boredom stretched quietly across boring ten-year horizons."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "cyan",
+        "chapter_tag": "REASON 04 | THE 90 / 10 CORE PLAN",
+        "stat_pill": "SIMPLE CORE + SMALL FUN BUCKET",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "If researching businesses truly excites you, lock ninety percent cleanly inside low-fee broad index ETFs for retirement safety, keeping at most ten percent for individual stock curiosity.",
+        "chapter_open": true,
+        "chapter_kicker": "REASON 04 / 04",
+        "chapter_headline": "The Stress-Free 90/10 Portfolio"
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "amber",
+        "chapter_tag": "REASON 04 | TOTAL MARKET OR S&P",
+        "stat_pill": "UNDER 0.05% EXPENSE RATIO",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Whether picking an S&P five-hundred ETF or total US stock market ETF, staying disciplined on rock-bottom fees beats chasing trendy sector themes."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "CONCLUSION | TIME BEATS CLEVERNESS",
+        "stat_pill": "STAY CONSISTENT EVERY MONTH",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Real investing isn't a thrilling television screen—quietly automating monthly index contributions lets global innovation compound for you while you live your actual life.",
+        "chapter_open": true,
+        "chapter_kicker": "THE CONCLUSION",
+        "chapter_headline": "How Everyday Earners Win Wall Street"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "violet",
+        "chapter_tag": "BONUS TIP | KEEP IT SIMPLE FOR LIFE",
+        "stat_pill": "THE BORING PORTFOLIO WINS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Even legendary index pioneer Jack Bogle proved simplicity beats complexity: low fees, broad ownership, patience, and refusing panic sells win almost every cycle."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "cyan",
+        "chapter_tag": "BONUS TIP | MEASURE SAVINGS RATE FIRST",
+        "stat_pill": "INCOME GAP > STOCK TICKER",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Improving your monthly savings rate from ten percent to twenty percent grows wealth faster over five years than obsessively hunting an extra one percent market return."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "amber",
+        "chapter_tag": "BONUS TIP | CHECK HIDDEN WRAP FEES",
+        "stat_pill": "AVOID 1% ADVISORY LAYERS EARLY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Early-stage portfolios under five hundred thousand rarely justify one-percent annual advisor fees when simple target-date or three-fund index portfolios already rebalance automatically."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "BONUS TIP | DOLLAR COST AVERAGING",
+        "stat_pill": "SAME DAY EVERY MONTH BEATS TIMING",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Automating purchases on the first Friday after payroll converts scary market headlines into routine discounts—letting volatility actually accumulate extra index shares automatically."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "violet",
+        "chapter_tag": "BONUS TIP | CHECK OVERLAPPING ETFS",
+        "stat_pill": "OWNING 5 S&P ETFS ADDS ZERO SAFETY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Buying three different S&P five-hundred funds across three apps adds zero extra diversification—one broad total market or index core works cleanly."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "cyan",
+        "chapter_tag": "BONUS TIP | CASH RESERVE PROTECTS",
+        "stat_pill": "HOLD EMERGENCY FUND FIRST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Never invest cash needed within five years—keeping short-term wedding, home, or car reserves outside stocks prevents forced red-day selling."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "BONUS TIP | INTERNATIONAL BALANCE",
+        "stat_pill": "DON'T RELY ON ONE COUNTRY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Adding a modest twenty-percent total international ETF slice smooths long multi-decade cycles whenever US large-cap valuations cool temporarily."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "CONCLUSION | AUTOMATION WINS EMOTION",
+        "stat_pill": "SET PAYDAY AUTO-INVEST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Automatic payday purchases strip fear and greed clean out of investing—buying cheaper shares on scary red months effortlessly."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "cyan",
+        "chapter_tag": "CTA | PICK YOUR STRATEGY",
+        "stat_pill": "COMMENT INDEX OR STOCKS",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "I'm Suraj at The Wealth Lab—do you prefer broad index ETFs or picking individual companies? Comment INDEX, STOCKS, or BOTH below, and subscribe for 7 Wealth Traps right next."
+      }
+    ]
+  },
+  {
+    "id": "wl_long_04_million_dollar_math",
+    "lang": "en",
+    "theme": "finance",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • COMPOUNDING BLUEPRINT",
+    "logo_img": "channel_logo.jpg",
+    "host_img": "host_suraj.jpg",
+    "category_id": "27",
+    "thumbnail_img": "wealth_compound.jpg",
+    "thumb_kicker": "THE WEALTH LAB • FULL BREAKDOWN",
+    "thumb_line1": "$500 / MONTH",
+    "thumb_line2": "THE $1,000,000 BLUEPRINT",
+    "danger_words": [
+      "slow",
+      "quitting",
+      "delay",
+      "inflation",
+      "cost"
+    ],
+    "clue_words": [
+      "100k",
+      "compound",
+      "exponential",
+      "roth",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "wealth"
+    ],
+    "yt_tags": [
+      "500 a month to 1 million",
+      "compound interest",
+      "first 100k",
+      "charlie munger 100k",
+      "thewealthlab"
+    ],
+    "yt_title": "How $500 a Month Quietly Turns Into $1,000,000+",
+    "yt_description": "Most savers underestimate exponential compounding because the first 7 years look painfully slow. Here is exact year-by-year math from $500/month to $1,000,000+.\n\n{CHAPTERS}\n\nComment START below if you're building your first $100K and subscribe to @TheWealthLab-Suraj!\n\nDisclaimer: Educational and informational purposes only — not financial, tax, or investment advice.",
+    "segments": [
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "THE WEALTH LAB | THE FIRST $100K WALL",
+        "stat_pill": "WHY YEAR 1 TO 7 FEELS SLOW",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Charlie Munger famously warned that saving your first one hundred thousand dollars feels brutally slow—yet once you cross that milestone, exponential compounding suddenly accelerates faster than your own paychecks.",
+        "sfx": "sub_boom"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "INTRO | SEE THE REAL MATH",
+        "stat_pill": "$500/MO @ ~8.5% AVG RETURN",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Let's trace exactly what happens when someone automates five hundred monthly into diversified low-fee broad market index funds earning around eight point five percent long-term historical average returns."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "PHASE 01 | YEAR 3 REALITY CHECK",
+        "stat_pill": "OVER 80% IS YOUR OWN CASH",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Watching accounts grow by only a couple hundred dollars in year two makes beginners wonder whether compounding works at all—yet that quiet foundation carries everything ahead."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "crimson",
+        "chapter_tag": "PHASE 01 | YEARS 1 TO 5",
+        "stat_pill": "YOU CONTRIBUTE 82% OF GROWTH",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "In years one through five, almost everything comes straight from your own sweat. Putting away five hundred monthly feels invisible because market interest barely adds a few hundred annual dollars upfront.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "PHASE 01 / 04",
+        "chapter_headline": "The Boring Valley Where Most Quit"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "PHASE 01 | PROTECT THE STREAK",
+        "stat_pill": "NEVER SKIP AUTOMATIC TRANSFERS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Treating your monthly transfer like an electric bill ensures busy weeks never silently break early momentum during the flattest slope."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "cyan",
+        "chapter_tag": "PHASE 02 | THE $100K TIPPING POINT",
+        "stat_pill": "PASSIVE RETURNS HIT ~$8,500/YR",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Stick cleanly past year ten toward your first one hundred thousand dollars, and something electric shifts: at eight point five percent, your investments quietly generate eight thousand five hundred yearly—more than your six thousand annual contributions.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "PHASE 02 / 04",
+        "chapter_headline": "When Your Money Out-Earns Your Deposits"
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "violet",
+        "chapter_tag": "PHASE 02 | THE TAX-ADVANTAGE ACCELERATOR",
+        "stat_pill": "401K MATCH + ROTH IRA FIRST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Capturing employer matching inside a four-oh-one-k alongside tax-free Roth IRA growth dramatically reduces the monthly personal cash required to cross one hundred thousand dollars."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "amber",
+        "chapter_tag": "PHASE 03 | THE $300K TO $1M CURVE",
+        "stat_pill": "SAME EFFORT, EXPLOSIVE JUMPS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Once balances reach three hundred thousand dollars, annual market compounding earns nearly twenty-five thousand yearly without raising your monthly five hundred habit by a single cent.",
+        "sfx": "sub_boom",
+        "chapter_open": true,
+        "chapter_kicker": "PHASE 03 / 04",
+        "chapter_headline": "How Exponential Jumps Happen"
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "amber",
+        "chapter_tag": "PHASE 02 | THE SECOND $100K SPEEDS UP",
+        "stat_pill": "CUTS TIMELINE NEARLY HALF",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Getting from zero to one hundred thousand might consume seven to nine patient years—yet climbing from one hundred thousand to two hundred thousand commonly takes under four."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "PHASE 04 | CROSSING $1,000,000+",
+        "stat_pill": "32 YEARS -> ~$1.0M+ TOTAL",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "By year thirty-two, total cash you actually deposited out of pocket sits under two hundred thousand dollars—yet compound growth supplies over eight hundred thousand free dollars on top, crossing one million cleanly.",
+        "chapter_open": true,
+        "chapter_kicker": "PHASE 04 / 04",
+        "chapter_headline": "Four Dollars Of Growth For Every $1 Saved"
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "cyan",
+        "chapter_tag": "PHASE 03 | DIVIDENDS GROW EXPONENTIALLY",
+        "stat_pill": "QUARTERLY SNOWBALL COMPOUNDS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "At five hundred thousand invested, even modest two percent annual dividends throw off ten thousand yearly dollars automatically buying fresh shares during dips."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "BOOST HACK | ADD 50% OF RAISES",
+        "stat_pill": "CUTS TIMELINE BY 8+ YEARS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Even faster: bumping that five hundred by just half of each annual pay raise inside Roth IRAs and employer plans shrinks that thirty-two year climb down near twenty-two years effortlessly."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "cyan",
+        "chapter_tag": "BONUS CHECK | RETIREMENT TAX MIX",
+        "stat_pill": "ROTH + PRE-TAX FLEXIBILITY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Balancing Roth tax-free buckets beside pre-tax workplace retirement plans gives retirees clear control over future marginal IRS tax brackets across decades ahead."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "amber",
+        "chapter_tag": "BONUS CHECK | KEEP EMERGENCY SHIELD",
+        "stat_pill": "PREVENT FORCED LIQUIDATIONS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Pair every automated brokerage plan with three to six months high-yield savings cash so surprise layoffs or repairs never force early share sales."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "cyan",
+        "chapter_tag": "BONUS CHECK | HSA TRIPLE ADVANTAGE",
+        "stat_pill": "TAX-FREE HEALTH INVESTING",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "If your health plan qualifies for a Health Savings Account, investing balances quietly alongside index ETFs compounds healthcare freedom completely free of federal tax."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "violet",
+        "chapter_tag": "BONUS CHECK | ZERO BAD DEBT RULE",
+        "stat_pill": "KILL 20% APR BEFORE EXTRAS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Wipe twenty-percent credit cards first before chasing aggressive brokerage trades—eliminating guaranteed twenty-percent interest beats almost every stock return safely."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "amber",
+        "chapter_tag": "BOOST HACK | WIDENING THE GAP",
+        "stat_pill": "INCOME UP + FIXED BILLS FLAT",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Every one hundred extra monthly swept from side work or lowered bills trims roughly two years cleanly off your path to financial independence."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "BOOST HACK | FOUR PERCENT RULE",
+        "stat_pill": "25X EXPENSES = WORK OPTIONAL",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Under classic Trinity retirement math, twenty-five times annual spending invested sustainably inside balanced portfolios targets roughly four percent annual inflation-adjusted withdrawals."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "amber",
+        "chapter_tag": "BOOST HACK | SEQUENCE RISK BUFFER",
+        "stat_pill": "HOLD 2-3 YRS CASH NEAR RETIREMENT",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Within five years of retiring, shifting two years of expenses into safe Treasury bills ensures market dips never disrupt lifestyle income."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "violet",
+        "chapter_tag": "BOOST HACK | AVOID EARLY WITHDRAWALS",
+        "stat_pill": "TAX + 10% PENALTY DESTROYS MATH",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Never raid retirement accounts prematurely for expensive consumer purchases—early income taxes plus ten-percent penalties destroy years of hard-won compound progress instantly."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "PHASE 04 | THE COAST-FI EFFECT",
+        "stat_pill": "EARLY DOLLARS WORK 30+ YRS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Each lonely dollar invested at age twenty-five multiplies roughly fourteen times by sixty-five at eight point five percent—taking pressure clean off your fifties."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "PHASE 03 | INFLATION ADJUSTMENT NOTE",
+        "stat_pill": "INCREASE CONTRIBUTION 3%/YR",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Bumping monthly savings slightly by three percent each spring protects real purchasing power so your million-dollar milestone buys genuine lifestyle freedom later."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "CONCLUSION | AUTOMATE AND FORGET",
+        "stat_pill": "STAY CONSISTENT EVERY MONTH",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Never underestimate humble monthly deposits. Consistency early buys the steep exponential curve most savers wish they started ten years sooner.",
+        "chapter_open": true,
+        "chapter_kicker": "THE CONCLUSION",
+        "chapter_headline": "Don't Break Your Compounding Clock"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "CTA | PICK YOUR MONTHLY GOAL",
+        "stat_pill": "COMMENT YOUR TARGET & SUBSCRIBE",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "I'm Suraj at The Wealth Lab—how much are you investing or aiming to automate monthly right now? Comment your number below, subscribe, and watch Index Funds vs Stocks right next."
+      }
+    ]
+  }
+]

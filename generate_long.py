@@ -452,7 +452,8 @@ async def run_pipeline(cfg_path: str, out_dir: str, tts_only: bool = False, rend
     os.makedirs(os.path.join(proj, "assets/fonts"), exist_ok=True)
     os.makedirs(os.path.join(proj, "assets/segs"), exist_ok=True)
 
-    for src_dir in (SCI_SCENES, FALLBACK_SCENES):
+    custom_scenes = os.path.join(ROOT, "shared_assets", cfg.get("scenes_dir", "science_scenes"))
+    for src_dir in (FALLBACK_SCENES, custom_scenes):
         if os.path.isdir(src_dir):
             for fn in os.listdir(src_dir):
                 shutil.copy2(os.path.join(src_dir, fn), os.path.join(proj, "assets/scenes", fn))
@@ -578,7 +579,7 @@ async def run_pipeline(cfg_path: str, out_dir: str, tts_only: bool = False, rend
             f"# YouTube Long-Form Upload Pack\n\n"
             f"- **Video File:** `{out_mp4}` ({final_dur:.1f}s / {final_dur/60.0:.2f} min, 1920x1080, 30 fps)\n"
             f"- **Thumbnail File:** `{thumb_path}` (1280x720)\n"
-            f"- **Category:** Science & Technology (`{cfg.get('category_id', '28')}`)\n"
+            f"- **Category:** {'Education' if str(cfg.get('category_id', '28')) == '27' else 'Science & Technology'} (`{cfg.get('category_id', '28')}`)\n"
             f"- **Language:** `{cfg.get('lang', 'en')}`\n"
             f"- **Title:** {cfg['yt_title']}\n"
             f"- **Tags:** {', '.join(cfg.get('yt_tags', []))}\n\n"

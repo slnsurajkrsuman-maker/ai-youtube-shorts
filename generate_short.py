@@ -590,8 +590,8 @@ async def run_pipeline(cfg_path: str, out_dir: str):
         subprocess.run(hf_cmd("init", proj, "--skip-skills", "--skill=hyperframes"), check=True)
     os.makedirs(os.path.join(proj, "assets", "scenes"), exist_ok=True)
     os.makedirs(os.path.join(proj, "assets", "fonts"), exist_ok=True)
-    sci_scenes_dir = os.path.join(ROOT, "shared_assets", "science_scenes")
-    for src_dir in (SHARED_SCENES, sci_scenes_dir):
+    custom_scenes_dir = os.path.join(ROOT, "shared_assets", cfg.get("scenes_dir", "science_scenes"))
+    for src_dir in (SHARED_SCENES, custom_scenes_dir):
         if os.path.isdir(src_dir):
             for fn in os.listdir(src_dir):
                 shutil.copy2(os.path.join(src_dir, fn), os.path.join(proj, "assets", "scenes", fn))
@@ -610,7 +610,7 @@ async def run_pipeline(cfg_path: str, out_dir: str):
         f.write(
             f"# YouTube Shorts Upload Pack\n\n"
             f"- **Video File:** `{out_mp4}` ({total}s, 1080x1920, 30 fps)\n"
-            f"- **Category:** Science & Technology (`{cfg.get('category_id', '28')}`)\n"
+            f"- **Category:** {'Education' if str(cfg.get('category_id', '28')) == '27' else 'Science & Technology'} (`{cfg.get('category_id', '28')}`)\n"
             f"- **Language:** `{cfg.get('lang', 'en')}`\n"
             f"- **Title:** {cfg.get('yt_title', cfg['hook_pill'])}\n"
             f"- **Tags:** {', '.join(cfg.get('yt_tags', []))}\n"
