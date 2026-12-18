@@ -360,6 +360,91 @@ def split_spoken_clauses(text: str, min_words: int = 4) -> list[tuple[str, float
     return clauses or [(text.strip(), 0.0)]
 
 
+_VOICE_FALLBACKS = {
+    "en-US-AndrewMultilingualNeural": [
+        "en-US-AndrewNeural",
+        "en-US-BrianMultilingualNeural",
+        "en-US-GuyNeural",
+    ],
+    "en-US-AndrewNeural": [
+        "en-US-AndrewMultilingualNeural",
+        "en-US-BrianMultilingualNeural",
+        "en-US-GuyNeural",
+    ],
+}
+
+
+def _tts_attempt_plan(voice: str, rate: str, pitch: str) -> list[tuple[str, str, str, float]]:
+    """Build ordered TTS attempts prioritizing host voice constancy before same-register fallbacks."""
+    plan = [
+        (voice, rate, pitch, 0.0),
+        (voice, rate, pitch, 2.5),
+        (voice, rate, pitch, 6.0),
+        (voice, "+0%", "+0Hz", 9.0),
+    ]
+    fallbacks = _VOICE_FALLBACKS.get(voice, ["en-US-AndrewNeural", "en-US-GuyNeural"])
+    for fb_idx, fb_voice in enumerate(fallbacks):
+        if fb_voice != voice:
+            fb_rate = rate if fb_idx == 0 else "+0%"
+            fb_pitch = pitch if fb_idx == 0 else "+0Hz"
+            plan.append((fb_voice, fb_rate, fb_pitch, 3.5))
+    return plan
+
+
+async def _synthesize_clause_edge_tts(
+    clause_txt: str,
+    voice: str,
+    rate: str,
+    pitch: str,
+) -> tuple[bytearray, list[dict]]:
+    """Synthesize one spoken clause with bounded timeout, backoff retries, and same-register voice fallback."""
+    import asyncio
+    import edge_tts
+
+    plan = _tts_attempt_plan(voice, rate, pitch)
+    last_err = None
+    for idx, (cand_voice, cand_rate, cand_pitch, delay_s) in enumerate(plan):
+        if delay_s > 0.0:
+            await asyncio.sleep(delay_s)
+
+        async def _stream_once(v: str, r: str, p: str) -> tuple[bytearray, list[dict]]:
+            comm = edge_tts.Communicate(
+                clause_txt,
+                v,
+                rate=r,
+                pitch=p,
+                boundary="WordBoundary",
+            )
+            bytes_buf = bytearray()
+            words_buf = []
+            async for ch in comm.stream():
+                if ch["type"] == "audio":
+                    bytes_buf.extend(ch["data"])
+                elif ch["type"] == "WordBoundary":
+                    s = ch["offset"] / 10_000_000.0
+                    d = ch["duration"] / 10_000_000.0
+                    words_buf.append({"text": ch["text"], "start": s, "end": s + max(d, 0.10)})
+            if not bytes_buf:
+                raise RuntimeError(f"edge_tts returned empty audio for voice={v}")
+            return bytes_buf, words_buf
+
+        try:
+            audio_bytes, clause_words = await asyncio.wait_for(
+                _stream_once(cand_voice, cand_rate, cand_pitch), timeout=15.0
+            )
+            if idx >= 4 or cand_voice != voice:
+                print(
+                    f"[WARN] edge_tts recovered on attempt {idx + 1} with voice={cand_voice} rate={cand_rate} pitch={cand_pitch}"
+                )
+            return audio_bytes, clause_words
+        except Exception as exc:
+            last_err = exc
+            print(
+                f"[WARN] edge_tts attempt {idx + 1}/{len(plan)} failed (voice={cand_voice}, rate={cand_rate}, pitch={cand_pitch}): {type(exc).__name__}: {exc}"
+            )
+    raise last_err
+
+
 async def synth_natural_vo(
     text: str,
     voice: str,
@@ -372,7 +457,6 @@ async def synth_natural_vo(
 ) -> tuple[list[dict], float]:
     """Synthesize expressive, comma-paused narration with broadcast studio EQ and aligned WordBoundary timings."""
     import asyncio
-    import edge_tts
 
     os.makedirs(work_dir, exist_ok=True)
     clauses = split_spoken_clauses(text)
@@ -393,28 +477,10 @@ async def synth_natural_vo(
     for ci, (clause_txt, breath_pause) in enumerate(clauses):
         raw_mp3 = os.path.join(work_dir, f"{prefix}_c{ci:02d}.mp3")
         raw_wav = os.path.join(work_dir, f"{prefix}_c{ci:02d}.wav")
-        clause_words = []
-        audio_bytes = bytearray()
-
-        for attempt in range(4):
-            try:
-                comm = edge_tts.Communicate(
-                    clause_txt, voice, rate=rate, pitch=pitch, boundary="WordBoundary"
-                )
-                clause_words = []
-                audio_bytes = bytearray()
-                async for ch in comm.stream():
-                    if ch["type"] == "audio":
-                        audio_bytes.extend(ch["data"])
-                    elif ch["type"] == "WordBoundary":
-                        s = ch["offset"] / 10_000_000.0
-                        d = ch["duration"] / 10_000_000.0
-                        clause_words.append({"text": ch["text"], "start": s, "end": s + max(d, 0.10)})
-                break
-            except Exception:
-                if attempt == 3:
-                    raise
-                await asyncio.sleep(1.5)
+        if ci > 0:
+            # Small inter-clause pause avoids rapid burst rate-limiting on shared runners
+            await asyncio.sleep(0.25)
+        audio_bytes, clause_words = await _synthesize_clause_edge_tts(clause_txt, voice, rate, pitch)
 
         with open(raw_mp3, "wb") as f:
             f.write(audio_bytes)
