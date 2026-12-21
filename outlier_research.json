@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-20T09:23:48.181227+00:00",
+  "checked_at_utc": "2026-12-21T09:44:29.823809+00:00",
   "handle": "@unsolvedscience_suraj",
   "queries": [
     "unsolved science mysteries shorts",
@@ -7,42 +7,42 @@
   ],
   "outliers": [
     {
-      "video_id": "wNHnwFfSy2o",
-      "title": "Amazon Jungle Mystery Still Unsolved",
-      "channel": "Facts' Mine",
-      "views": 1717897,
-      "likes": 76988,
-      "published_at": "2026-12-17T12:30:15Z"
-    },
-    {
       "video_id": "Ww4aP4kRtAI",
       "title": "😱Ball Lightning Real or Just a Myth?| science #shorts #shortsfeed #news #facts #science #physics",
       "channel": "Xfacto",
-      "views": 562397,
-      "likes": 12466,
+      "views": 562962,
+      "likes": 12476,
       "published_at": "2026-12-08T14:00:19Z"
     },
     {
-      "video_id": "fidmMVZVhlY",
-      "title": "The Unsolved Mystery of Eels!  #Shorts #Eels #Mystery #ScienceFacts #Ocean",
-      "channel": "Overthinker",
-      "views": 86106,
-      "likes": 888,
-      "published_at": "2026-12-17T13:30:39Z"
+      "video_id": "phS8Lecix4o",
+      "title": "Math's hardest problem, visualised #shorts #maths #mathematics",
+      "channel": "Trivial",
+      "views": 260531,
+      "likes": 2670,
+      "published_at": "2026-12-08T18:00:08Z"
     },
     {
       "video_id": "IRVwn4p1UTY",
       "title": "Who Created the Universe? 🌌 #Universe #Space #God #Science #Cosmos",
       "channel": "RAJ",
-      "views": 84410,
-      "likes": 2096,
+      "views": 92955,
+      "likes": 2233,
       "published_at": "2026-12-07T12:00:28Z"
+    },
+    {
+      "video_id": "fidmMVZVhlY",
+      "title": "The Unsolved Mystery of Eels!  #Shorts #Eels #Mystery #ScienceFacts #Ocean",
+      "channel": "Overthinker",
+      "views": 86913,
+      "likes": 892,
+      "published_at": "2026-12-17T13:30:39Z"
     },
     {
       "video_id": "zUgOeCfr0lA",
       "title": "Unsolved space mystery 💀😱 #spacefacts #earth #spaceexploration #universe",
       "channel": "cosmic dose",
-      "views": 29234,
+      "views": 29290,
       "likes": 0,
       "published_at": "2026-12-07T12:30:10Z"
     },
@@ -50,15 +50,23 @@
       "video_id": "d2eA9S0RTas",
       "title": "Who Created the Universe? 🌌 The Biggest Mystery Ever! #Universe #Space #BigBang #Cosmos #Science",
       "channel": "RAJ",
-      "views": 18273,
-      "likes": 515,
+      "views": 20403,
+      "likes": 559,
       "published_at": "2026-12-13T13:12:39Z"
+    },
+    {
+      "video_id": "f9X0CGrFKsc",
+      "title": "Jupiter: The Sun’s Secret Twin | Strip the Cosmos | Free Documentary Space",
+      "channel": "Free Documentary - Space",
+      "views": 17674,
+      "likes": 103,
+      "published_at": "2026-12-19T12:59:47Z"
     },
     {
       "video_id": "oaEdAjfVrAo",
       "title": "Unsolved mystery of space 🤯🌌 #shorts #space #youtubeshorts",
       "channel": "THE SPACE FACTS 77",
-      "views": 15584,
+      "views": 15598,
       "likes": 48,
       "published_at": "2026-12-10T12:33:49Z"
     },
@@ -66,25 +74,17 @@
       "video_id": "4HKDi5elTBU",
       "title": "Alien Ship Ya ...? 'Oumuamua Ka Unsolved Mystery 😱 #shorts #beyondreality #science #oumuamua  #space",
       "channel": "Beyond Reality - SciFi",
-      "views": 12210,
+      "views": 12212,
       "likes": 419,
       "published_at": "2026-12-02T14:00:19Z"
     },
     {
-      "video_id": "VXfiBSCp25U",
-      "title": "3200 Phaethon: The Mystery Behind The Geminid Meteor Shower! 🔭#Space #Shorts #Asteroid3200Phaethon",
-      "channel": "CDS Wallah",
-      "views": 11845,
-      "likes": 608,
-      "published_at": "2026-12-13T04:30:09Z"
-    },
-    {
-      "video_id": "f9X0CGrFKsc",
-      "title": "Jupiter: The Sun’s Secret Twin | Strip the Cosmos | Free Documentary Space",
-      "channel": "Free Documentary - Space",
-      "views": 6513,
-      "likes": 65,
-      "published_at": "2026-12-19T12:59:47Z"
+      "video_id": "lvVOamSIEo8",
+      "title": "The Unsolved Mystery of Cats: Worshipped, Burned, Never Tamed #Shorts",
+      "channel": "Doğukan Hakan",
+      "views": 11139,
+      "likes": 729,
+      "published_at": "2026-12-14T07:24:20Z"
     }
   ]
 }
