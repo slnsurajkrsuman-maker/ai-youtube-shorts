@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-21T09:44:29.823809+00:00",
+  "checked_at_utc": "2026-12-22T09:38:36.692586+00:00",
   "handle": "@unsolvedscience_suraj",
   "queries": [
     "unsolved science mysteries shorts",
@@ -7,60 +7,68 @@
   ],
   "outliers": [
     {
+      "video_id": "XosK6Ofxo5Y",
+      "title": "He Accidentally Solved One Of The Hardest Math Problems In History🤯🔢 #shorts",
+      "channel": "EliteMotivation",
+      "views": 614357,
+      "likes": 6045,
+      "published_at": "2026-12-04T03:12:51Z"
+    },
+    {
       "video_id": "Ww4aP4kRtAI",
       "title": "😱Ball Lightning Real or Just a Myth?| science #shorts #shortsfeed #news #facts #science #physics",
       "channel": "Xfacto",
-      "views": 562962,
-      "likes": 12476,
+      "views": 563390,
+      "likes": 12483,
       "published_at": "2026-12-08T14:00:19Z"
     },
     {
       "video_id": "phS8Lecix4o",
       "title": "Math's hardest problem, visualised #shorts #maths #mathematics",
       "channel": "Trivial",
-      "views": 260531,
-      "likes": 2670,
+      "views": 262267,
+      "likes": 2691,
       "published_at": "2026-12-08T18:00:08Z"
     },
     {
       "video_id": "IRVwn4p1UTY",
       "title": "Who Created the Universe? 🌌 #Universe #Space #God #Science #Cosmos",
       "channel": "RAJ",
-      "views": 92955,
-      "likes": 2233,
+      "views": 103870,
+      "likes": 2431,
       "published_at": "2026-12-07T12:00:28Z"
     },
     {
       "video_id": "fidmMVZVhlY",
       "title": "The Unsolved Mystery of Eels!  #Shorts #Eels #Mystery #ScienceFacts #Ocean",
       "channel": "Overthinker",
-      "views": 86913,
-      "likes": 892,
+      "views": 88191,
+      "likes": 899,
       "published_at": "2026-12-17T13:30:39Z"
     },
     {
       "video_id": "zUgOeCfr0lA",
       "title": "Unsolved space mystery 💀😱 #spacefacts #earth #spaceexploration #universe",
       "channel": "cosmic dose",
-      "views": 29290,
+      "views": 29344,
       "likes": 0,
       "published_at": "2026-12-07T12:30:10Z"
-    },
-    {
-      "video_id": "d2eA9S0RTas",
-      "title": "Who Created the Universe? 🌌 The Biggest Mystery Ever! #Universe #Space #BigBang #Cosmos #Science",
-      "channel": "RAJ",
-      "views": 20403,
-      "likes": 559,
-      "published_at": "2026-12-13T13:12:39Z"
     },
     {
       "video_id": "f9X0CGrFKsc",
       "title": "Jupiter: The Sun’s Secret Twin | Strip the Cosmos | Free Documentary Space",
       "channel": "Free Documentary - Space",
-      "views": 17674,
-      "likes": 103,
+      "views": 23778,
+      "likes": 140,
       "published_at": "2026-12-19T12:59:47Z"
+    },
+    {
+      "video_id": "d2eA9S0RTas",
+      "title": "Who Created the Universe? 🌌 The Biggest Mystery Ever! #Universe #Space #BigBang #Cosmos #Science",
+      "channel": "RAJ",
+      "views": 21987,
+      "likes": 592,
+      "published_at": "2026-12-13T13:12:39Z"
     },
     {
       "video_id": "oaEdAjfVrAo",
@@ -77,14 +85,6 @@
       "views": 12212,
       "likes": 419,
       "published_at": "2026-12-02T14:00:19Z"
-    },
-    {
-      "video_id": "lvVOamSIEo8",
-      "title": "The Unsolved Mystery of Cats: Worshipped, Burned, Never Tamed #Shorts",
-      "channel": "Doğukan Hakan",
-      "views": 11139,
-      "likes": 729,
-      "published_at": "2026-12-14T07:24:20Z"
     }
   ]
 }
