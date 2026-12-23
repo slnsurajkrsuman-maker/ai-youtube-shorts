@@ -133,6 +133,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-22T15:41:37.854931+00:00"
+    },
+    {
+      "topic_id": "sci_yawn_contagion",
+      "mode": "short",
+      "yt_title": "Why Looking at Someone Yawn Forces Your Brain to Copy It 🧠 #shorts #science",
+      "youtube_video_id": "WO0NA1ygy1M",
+      "youtube_url": "https://www.youtube.com/watch?v=WO0NA1ygy1M",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-23T01:00:08.662306+00:00"
     }
   ]
 }
