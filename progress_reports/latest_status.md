@@ -1,26 +1,26 @@
 # `@UnsolvedScience_Suraj` Daily Progress & Alarm Report
-- **Checked:** 2026-12-22 15:08 IST
+- **Checked:** 2026-12-23 15:08 IST
 - **Overall Status:** **OK**
 - **Adaptive Shorts Mode:** `2/day HOLD` (Shorts retention `69.19%` vs `70.0%` gate, engagement `7.54%`)
 - **Completed Today (IST):** `2` Shorts workflow runs
-- **Queue Depth:** `27` Shorts left (next: `sci_blue_light_2am`) | `7` Longs left (next: `ep_long_04_body_defenses`)
+- **Queue Depth:** `25` Shorts left (next: `sci_eye_floaters`) | `7` Longs left (next: `ep_long_04_body_defenses`)
 
 ## Alarms & Warnings
 - No workflow failures or critical alarms detected.
 
 ## Recent Workflow Runs (Last 26h)
-- `Daily Progress Report & Failure Alarm` — status=`in_progress`, conclusion=`None`, at=`2026-12-22T09:38:19Z`
-- `Auto-Clean Published Storage (3h Retention)` — status=`completed`, conclusion=`success`, at=`2026-12-22T07:49:33Z`
-- `Daily YouTube Shorts Cloud Automation` — status=`completed`, conclusion=`success`, at=`2026-12-22T04:21:41Z`
-- `Daily YouTube Shorts Cloud Automation` — status=`completed`, conclusion=`success`, at=`2026-12-22T00:53:54Z`
-- `Alternate-Day Long Science Video Automation` — status=`completed`, conclusion=`success`, at=`2026-12-21T22:36:20Z`
-- `Auto-Clean Published Storage (3h Retention)` — status=`completed`, conclusion=`success`, at=`2026-12-21T19:13:30Z`
-- `Daily YouTube Shorts Cloud Automation` — status=`completed`, conclusion=`success`, at=`2026-12-21T15:33:23Z`
-- `Daily YouTube Shorts Cloud Automation` — status=`completed`, conclusion=`success`, at=`2026-12-21T10:39:26Z`
+- `Daily Progress Report & Failure Alarm` — status=`in_progress`, conclusion=`None`, at=`2026-12-23T09:38:02Z`
+- `Auto-Clean Published Storage (3h Retention)` — status=`completed`, conclusion=`success`, at=`2026-12-23T07:50:16Z`
+- `Daily YouTube Shorts Cloud Automation` — status=`completed`, conclusion=`success`, at=`2026-12-23T04:23:24Z`
+- `Daily YouTube Shorts Cloud Automation` — status=`completed`, conclusion=`success`, at=`2026-12-23T00:54:43Z`
+- `Auto-Clean Published Storage (3h Retention)` — status=`completed`, conclusion=`success`, at=`2026-12-22T19:18:38Z`
+- `Daily YouTube Shorts Cloud Automation` — status=`completed`, conclusion=`success`, at=`2026-12-22T15:34:12Z`
+- `Daily YouTube Shorts Cloud Automation` — status=`completed`, conclusion=`success`, at=`2026-12-22T10:33:31Z`
+- `Daily Progress Report & Failure Alarm` — status=`completed`, conclusion=`success`, at=`2026-12-22T09:38:19Z`
 
 ## Latest Public YouTube Feed Entries
-- `zdAO2YBWqv4` — The Strange Brain Surge Scientists Recorded After Cardiac Arrest 🔬 #shorts #darkscience (2026-12-22T01:01:19+00:00)
-- `PzIsCNsA-HA` — 5 Ways Your Brain Warps Time (Proven By Neurology) (2026-12-21T22:57:44+00:00)
-- `vUVce56ky58` — Still Tired After Morning Coffee? Try This 15-Second Nerve Trick ⚡ #shorts #science (2026-12-21T15:39:31+00:00)
-- `r2kh4o_rc20` — Why 99% Miss This: Why Time Moves Slower at Your Feet Than Your Head ⏳ #shorts (2026-12-21T01:21:09+00:00)
-- `FG0yq2ZDnFY` — Why 99% Miss This: Why 99% Miss This: 5 Terrifying Glitches Your Brain (2026-12-20T22:53:23+00:00)
+- `WO0NA1ygy1M` — Why 99% Miss This: Why Looking at Someone Yawn Forces Your Brain to Copy It 🧠 #shorts (2026-12-23T01:00:38+00:00)
+- `1pYnFg4mBY4` — Why 99% Miss This: Tired Even After 8 Hours of Sleep? Stop This 15-Min #shorts (2026-12-22T15:41:59+00:00)
+- `zdAO2YBWqv4` — Why 99% Miss This: The Strange Brain Surge Scientists Recorded After #shorts (2026-12-22T01:01:19+00:00)
+- `PzIsCNsA-HA` — Why 99% Miss This: 5 Ways Your Brain Warps Time (Proven By Neurology) (2026-12-21T22:57:44+00:00)
+- `vUVce56ky58` — Why 99% Miss This: Still Tired After Morning Coffee? Try This 15-Second #shorts (2026-12-21T15:39:31+00:00)
