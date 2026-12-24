@@ -1,6 +1,18 @@
 {
   "version": 1,
   "note": "Permanent unique-visual deduplication ledger for monetization safety.",
-  "urls": [],
-  "sha1s": []
+  "urls": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/CE_Acting_Director_PJ_Lechleitner_speaks_to_fellow_principals_from_the_Five_Eyes_Law_Enforcement_Group_%28FELEG%29_at_the_Annual_Principals_Meeting_on_30_April_2024_-_15.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d0/A_Torture_Rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Sydney_Harbour_during_Vivid_Sydney.jpg/1920px-Sydney_Harbour_during_Vivid_Sydney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "https://upload.wikimedia.org/wikipedia/commons/2/23/Abbot_of_Watkungtaphao_in_Phu_Soidao_Waterfall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "https://upload.wikimedia.org/wikipedia/commons/8/85/Brendon_Urie_WWWY_2025_L_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  ],
+  "sha1s": [
+    "a88ad5a8a125462bb1f7e5be7c6da275df062b0f",
+    "aaa0fb322b11d92fe2d1c30d37bc1ed31d6bae3f",
+    "b19d7216981992576092437a19f719590c73e932",
+    "c9d9d65c37a039f7d2a438189f8e2fdc2a897971",
+    "ec1eec94a22d356f0fae8dcdf0bc31ef89340f68"
+  ]
 }
