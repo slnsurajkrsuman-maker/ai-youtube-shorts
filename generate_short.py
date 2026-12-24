@@ -45,6 +45,8 @@ def hf_cmd(*args: str) -> list[str]:
 
 sys.path.insert(0, SK_SCRIPTS)
 import hk_audio as A
+import gemini_tts as GTTS
+import unique_visuals as UV
 
 VOICE = "en-US-AndrewMultilingualNeural"
 SR = A.SR
@@ -172,8 +174,26 @@ async def build_audio(proj: str, cfg: dict):
     concat_files.append(lead_wav)
 
     voice = cfg.get("voice", VOICE)
+    gemini_beats: dict[int, tuple[str, list[dict], float]] = {}
+    if GTTS._get_api_keys():
+        g_wavs = [os.path.join(proj, f"assets/vo_parts/beat_{i}.wav") for i in range(len(cfg["beats"]))]
+        g_res = GTTS.synth_batch_gemini(
+            [b["text"] for b in cfg["beats"]],
+            g_wavs,
+            os.path.join(proj, "assets/vo_parts"),
+            voice_name=os.environ.get("GEMINI_TTS_VOICE", GTTS.DEFAULT_GEMINI_VOICE),
+            gain=1.0,
+            batch_tag=f"b_{cfg.get('id', 'short')}",
+        )
+        if g_res:
+            for i, (wp, (wds, d)) in enumerate(zip(g_wavs, g_res)):
+                gemini_beats[i] = (wp, wds, d)
+
     for idx, b in enumerate(cfg["beats"]):
-        wav_path, words, dur = await synth_beat(proj, idx, b, voice)
+        if idx in gemini_beats:
+            wav_path, words, dur = gemini_beats[idx]
+        else:
+            wav_path, words, dur = await synth_beat(proj, idx, b, voice)
         beat_start = cursor
         for w in words:
             all_words.append({
@@ -598,6 +618,33 @@ async def run_pipeline(cfg_path: str, out_dir: str):
                 shutil.copy2(os.path.join(src_dir, fn), os.path.join(proj, "assets", "scenes", fn))
     for fn in os.listdir(SHARED_FONTS):
         shutil.copy2(os.path.join(SHARED_FONTS, fn), os.path.join(proj, "assets", "fonts", fn))
+
+    try:
+        _uv_map = UV.fetch_unique_images(
+            cfg,
+            [b["text"] for b in cfg["beats"]],
+            os.path.join(proj, "assets", "scenes"),
+            os.path.join(ROOT, "used_visuals.json"),
+            orient="portrait",
+            niche="science",
+            skip_indices={5},
+        )
+        p1 = list(cfg.get("p1_imgs", ["", "", ""]))
+        while len(p1) < 3:
+            p1.append(p1[0] if p1 else "host_suraj.jpg")
+        p2 = list(cfg.get("p2_imgs", ["", ""]))
+        while len(p2) < 2:
+            p2.append(p2[0] if p2 else "host_suraj.jpg")
+        for _i in range(3):
+            if _i in _uv_map:
+                p1[_i] = _uv_map[_i]
+        for _i in range(2):
+            if (_i + 3) in _uv_map:
+                p2[_i] = _uv_map[_i + 3]
+        cfg["p1_imgs"] = p1
+        cfg["p2_imgs"] = p2
+    except Exception as _exc:
+        print(f"[WARN] unique_visuals skipped: {type(_exc).__name__}: {_exc}")
 
     total, words, beats = await build_audio(proj, cfg)
     write_composition(proj, cfg, total, words, beats)
