@@ -35,6 +35,8 @@ SHARED_FONTS = os.path.join(ROOT, "shared_assets", "fonts")
 
 sys.path.insert(0, SK_SCRIPTS)
 import hk_audio as A
+import gemini_tts as GTTS
+import unique_visuals as UV
 
 DEFAULT_VOICE = "en-US-AndrewMultilingualNeural"
 FPS = 30
@@ -127,8 +129,40 @@ async def build_audio_and_timeline(proj: str, cfg: dict):
     timeline = []
     cursor = 0.0
 
+    gemini_map: dict[int, tuple[str, list[dict], int, float]] = {}
+    if GTTS._get_api_keys():
+        vo_parts = os.path.join(proj, "assets/vo_parts")
+        os.makedirs(vo_parts, exist_ok=True)
+        for c_start in range(0, len(segments), 6):
+            chunk = segments[c_start : c_start + 6]
+            c_raw = [os.path.join(vo_parts, f"gem_{c_start + j:02d}.wav") for j in range(len(chunk))]
+            g_res = GTTS.synth_batch_gemini(
+                [s["text"] for s in chunk],
+                c_raw, vo_parts,
+                voice_name=os.environ.get("GEMINI_TTS_VOICE", GTTS.DEFAULT_GEMINI_VOICE),
+                gain=1.0,
+                batch_tag=f"long_{cfg.get('id', 'ep')}_c{c_start}",
+            )
+            if not g_res:
+                break
+            for j, (seg_cfg, raw_wav, (words, raw_dur)) in enumerate(zip(chunk, c_raw, g_res)):
+                gi = c_start + j
+                pause_after = float(seg_cfg.get("pause_after", 0.25))
+                n_frames = max(60, int(math.ceil((raw_dur + pause_after) * FPS)))
+                exact_dur = n_frames / float(FPS)
+                exact_gap = max(0.02, exact_dur - raw_dur)
+                pad_wav = os.path.join(vo_parts, f"seg_{gi:02d}_pad.wav")
+                subprocess.run(
+                    ["ffmpeg", "-y", "-v", "error", "-i", raw_wav, "-af", f"apad=pad_dur={exact_gap:.6f}", "-t", f"{exact_dur:.6f}", "-ac", "1", "-ar", str(SR), pad_wav],
+                    check=True,
+                )
+                gemini_map[gi] = (pad_wav, words, n_frames, exact_dur)
+
     for idx, b in enumerate(segments):
-        pad_wav, words, n_frames, exact_dur = await synth_subbeat(proj, idx, b, voice)
+        if idx in gemini_map:
+            pad_wav, words, n_frames, exact_dur = gemini_map[idx]
+        else:
+            pad_wav, words, n_frames, exact_dur = await synth_subbeat(proj, idx, b, voice)
         concat_files.append(pad_wav)
         local_words = []
         for w in words:
@@ -498,7 +532,23 @@ async def run_pipeline(cfg_path: str, out_dir: str, tts_only: bool = False, rend
         for fn in os.listdir(SHARED_FONTS):
             shutil.copy2(os.path.join(SHARED_FONTS, fn), os.path.join(proj, "assets/fonts", fn))
 
-    timeline_json = os.path.join(proj, "assets/timeline.json")
+    if not render_only:
+        try:
+            _uv_map = UV.fetch_unique_images(
+                cfg,
+                [s.get("text", "") for s in cfg.get("segments", [])],
+                os.path.join(proj, "assets/scenes"),
+                os.path.join(ROOT, "used_visuals.json"),
+                orient="landscape",
+                niche="science",
+            )
+            for _si, _fname in _uv_map.items():
+                if 0 <= _si < len(cfg["segments"]):
+                    cfg["segments"][_si]["img"] = _fname
+        except Exception as _exc:
+            print(f"[WARN] unique_visuals (long) skipped: {type(_exc).__name__}: {_exc}")
+
+        timeline_json = os.path.join(proj, "assets/timeline.json")
     master_wav = os.path.join(proj, "assets/master_audio.wav")
     if render_only:
         with open(timeline_json, encoding="utf-8") as f:
