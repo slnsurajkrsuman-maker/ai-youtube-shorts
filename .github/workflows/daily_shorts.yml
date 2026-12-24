@@ -63,6 +63,9 @@ jobs:
       - name: Generate Short & Upload to YouTube (Public)
         if: steps.gate.outputs.should_run == 'true'
         env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_TTS_VOICE: Charon
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -85,7 +88,7 @@ jobs:
         run: |
           git config user.name "shorts-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add cloud_topics_state.json published_registry.json
+          git add cloud_topics_state.json published_registry.json used_visuals.json
           git commit -m "chore: update generated short topic state & published registry" || echo "No state change"
           git push || echo "Skip push if no changes"
 
